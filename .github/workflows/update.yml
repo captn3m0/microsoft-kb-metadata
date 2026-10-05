@@ -14,6 +14,8 @@ jobs:
     outputs:
       updated: ${{ steps.commit.outputs.changes_detected }}
     steps:
+    - name: Record start time
+      run: echo "RUN_START=$(date +%s)" >> "$GITHUB_ENV"
     - uses: actions/checkout@v4
       with:
         ref: ${{ github.head_ref }}
@@ -35,6 +37,36 @@ jobs:
         commit_message: Update KB Data
         commit_author: 'github-actions[bot] <github-actions[bot]@users.noreply.github.com>'
         file_pattern: "data.json discovery.txt"
+    - name: Push metrics
+      if: ${{ !cancelled() && github.event_name == 'schedule' }}
+      env:
+        JOB_STATUS: ${{ job.status }}
+        GRAFANA_INFLUX_URL: ${{ vars.GRAFANA_INFLUX_URL }}
+        GRAFANA_INFLUX_USER: ${{ vars.GRAFANA_INFLUX_USER }}
+        GRAFANA_INFLUX_TOKEN: ${{ secrets.GRAFANA_INFLUX_TOKEN }}
+      run: |
+        repo="${GITHUB_REPOSITORY#*/}"
+        {
+          if [ -f data.json ]; then
+            prev=$(git show "$GITHUB_SHA:data.json" 2>/dev/null | jq length 2>/dev/null) || true
+            urls=$(grep -c . discovery.txt 2>/dev/null) || true
+            # latest_age_days ignores dates that are malformed, pre-1995 or in the future (bad_dates)
+            jq -r --arg repo "$repo" --arg today "$(date -u +%F)" --arg month_ago "$(date -u -d '30 days ago' +%F)" \
+              --argjson prev "${prev:-null}" --argjson urls "${urls:-0}" '
+              def epoch: strptime("%Y-%m-%d") | mktime;
+              [.[].date | select(type == "string" and test("^(199[5-9]|20[0-9]{2})-[01][0-9]-[0-3][0-9]$") and . <= $today)] as $ok
+              | ($ok | max) as $latest
+              | "kb,repo=\($repo) articles=\(length),added=\(if $prev then length - $prev else 0 end),discovery_urls=\($urls),released_30d=\([$ok[] | select(. >= $month_ago)] | length),bad_dates=\(length - ($ok | length))"
+                + (if $latest then ",latest_age_days=\((($today | epoch) - ($latest | epoch)) / 86400 | floor)" else "" end)
+            ' data.json 2>/dev/null || true
+          fi
+          echo "scrape_run,repo=$repo success=$([ "$JOB_STATUS" = success ] && echo 1 || echo 0),duration_seconds=$(( $(date +%s) - RUN_START )),changed=$([ "$(git rev-parse HEAD)" != "$GITHUB_SHA" ] && echo 1 || echo 0)"
+        } > "$RUNNER_TEMP/metrics.txt"
+        cat "$RUNNER_TEMP/metrics.txt"
+        [ -n "$GRAFANA_INFLUX_TOKEN" ] || exit 0
+        curl -fsS --max-time 10 -u "$GRAFANA_INFLUX_USER:$GRAFANA_INFLUX_TOKEN" \
+          --data-binary "@$RUNNER_TEMP/metrics.txt" "$GRAFANA_INFLUX_URL/api/v1/push/influx/write" \
+          || echo "::warning::Could not push metrics"
   publish:
     needs: update
     if: github.event_name == 'schedule' && needs.jobs.outputs.updated == 'true'
