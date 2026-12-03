@@ -40,12 +40,34 @@ def parse_redirect(kb_id, slug):
             "url": f"https://support.microsoft.com/help/{kb_id}"
         }
 
+def parse_release_date(session, kb_id):
+    url = f"https://support.microsoft.com/help/{kb_id}"
+    with session.get(url, timeout=20) as response:
+        soup = BeautifulSoup(response.text, features="html5lib")
+        meta = soup.find('meta', attrs={'name': 'release-date'})
+        if meta and meta.get('content'):
+            return datetime.datetime.strptime(meta['content'], "%m/%d/%Y").strftime("%Y-%m-%d")
+
 def get_url_slug(session, kb_id):
     url = f"https://support.microsoft.com/help/{kb_id}"
     response = session.head(url, allow_redirects=False, timeout=5)
     if 'location' in response.headers:
         l = response.headers['location']
         return l.split('/')[-1]
+
+def parse_slugless(session, kb_id, slug):
+    # newer servicing URLs carry no date in the slug, read it from the page
+    if not re.search(r'kb\d{6,7}', slug):
+        return None
+    date = parse_release_date(session, kb_id)
+    if date is None:
+        return None
+    return {
+        "date": date,
+        "uuid": None,
+        "slug": slug,
+        "url": f"https://support.microsoft.com/help/{kb_id}"
+    }
 
 def update_mapping(session, kb_ids):
     print(f"Total Count: {len(kb_ids)}")
@@ -61,6 +83,8 @@ def update_mapping(session, kb_ids):
             slug = get_url_slug(session, kb_id)
             if slug:
                 new_data = parse_redirect(kb_id, slug)
+                if not new_data:
+                    new_data = parse_slugless(session, kb_id, slug)
                 if new_data:
                     updated = True
                     kb[kb_id] = new_data
