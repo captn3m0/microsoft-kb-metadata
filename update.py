@@ -94,6 +94,8 @@ def parse_release_date(session, kb_id, page_url=None):
         return datetime.datetime.strptime(" ".join(m.groups()).replace(",", ""), "%B %d %Y").strftime("%Y-%m-%d")
 
 MAX_CONSECUTIVE_BLOCKS = 25
+# stop resolving after this long so data.json is saved before the job timeout
+DEADLINE = time.time() + float(os.environ.get("KB_MAX_MINUTES", "40")) * 60
 
 class Blocked(Exception):
     pass
@@ -306,6 +308,9 @@ def update_mapping(session, kb_ids):
         i=i+1
         if kb_id in kb:
             continue
+        if time.time() > DEADLINE:
+            print("::warning::time budget reached, saving progress")
+            break
         SOURCES[source]["requested"] += 1
         slug = new_data = None
         via_archive = False
