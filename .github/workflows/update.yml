@@ -73,7 +73,7 @@ jobs:
           || echo "::warning::Could not push metrics"
   publish:
     needs: update
-    if: github.event_name == 'schedule' && needs.update.outputs.updated == 'true'
+    if: ${{ !cancelled() && needs.update.result == 'success' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -93,10 +93,15 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          tag=$(date +'%Y.%m.%d')
+          tag="v$(date -u +'%Y.%m.%d')"
           count=$(jq length data.json)
-          gh release create "$tag" data.db data.csv data.json \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "Microsoft KB Metadata - $tag" \
-            --notes "Microsoft KB Metadata Release $tag"$'\n\n'"KB Count: $count" \
-            --latest
+          notes="Microsoft KB Metadata Release $tag"$'\n\n'"KB Count: $count"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release upload "$tag" data.db data.csv data.json --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$tag" data.db data.csv data.json \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "Microsoft KB Metadata - $tag" \
+              --notes "$notes" \
+              --latest
+          fi
