@@ -1,6 +1,7 @@
 import json
 import re
 import datetime
+from collections import Counter, defaultdict
 from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
@@ -48,9 +49,25 @@ def parse_release_date(session, kb_id):
         if meta and meta.get('content'):
             return datetime.datetime.strptime(meta['content'], "%m/%d/%Y").strftime("%Y-%m-%d")
 
+STATUS = Counter()
+SOURCES = defaultdict(Counter)
+
+def write_stats():
+    lines = ["# Request stats", "", "| Status | Count |", "|---|---|"]
+    for code, n in sorted(STATUS.items()):
+        lines.append(f"| {code} | {n} |")
+    lines += ["", "## Sources by requests", "",
+              "| Source | Requested | Added | No redirect | Unparsed |", "|---|---|---|---|---|"]
+    top = sorted(SOURCES.items(), key=lambda x: -x[1]["requested"])[:50]
+    for url, c in top:
+        lines.append(f"| {url} | {c['requested']} | {c['added']} | {c['no_redirect']} | {c['unparsed']} |")
+    with open('stats.md', 'w') as f:
+        f.write("\n".join(lines) + "\n")
+
 def get_url_slug(session, kb_id):
     url = f"https://support.microsoft.com/help/{kb_id}"
     response = session.head(url, allow_redirects=False, timeout=5)
+    STATUS[str(response.status_code)] += 1
     # a blocked or throttled run must fail, not look like "no new KBs"
     if response.status_code in (403, 429):
         raise RuntimeError(f"HTTP {response.status_code} for {url}, aborting")
@@ -73,6 +90,7 @@ def parse_slugless(session, kb_id, slug):
     }
 
 def update_mapping(session, kb_ids):
+    # kb_ids maps each KB id to the discovery URL that mentioned it
     print(f"Total Count: {len(kb_ids)}")
     kb = None
     updated = False
@@ -80,9 +98,10 @@ def update_mapping(session, kb_ids):
         kb = json.load(f)
 
     i = 0
-    for kb_id in kb_ids:
+    for kb_id, source in kb_ids.items():
         i=i+1
         if kb_id not in kb:
+            SOURCES[source]["requested"] += 1
             slug = get_url_slug(session, kb_id)
             if slug:
                 new_data = parse_redirect(kb_id, slug)
@@ -91,7 +110,12 @@ def update_mapping(session, kb_ids):
                 if new_data:
                     updated = True
                     kb[kb_id] = new_data
+                    SOURCES[source]["added"] += 1
                     print(f"Status: {i}/{len(kb_ids)}")
+                else:
+                    SOURCES[source]["unparsed"] += 1
+            else:
+                SOURCES[source]["no_redirect"] += 1
 
     if updated:
         with open('data.json', 'w') as f:
@@ -113,7 +137,7 @@ def skippable(url):
     return False
 
 if __name__ == "__main__":
-    kbs = []
+    kbs = {}
     s = Session()
     retries = Retry(
         total=3,
@@ -128,5 +152,8 @@ if __name__ == "__main__":
             if skippable(url):
                 continue
             for kb_id in fetch_kb_mentions(s, url):
-                kbs.append(kb_id)
-    update_mapping(s, kbs)
+                kbs.setdefault(kb_id, url)
+    try:
+        update_mapping(s, kbs)
+    finally:
+        write_stats()

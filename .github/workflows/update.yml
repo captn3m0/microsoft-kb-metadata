@@ -32,6 +32,9 @@ jobs:
         sort -uo discovery.txt discovery.txt
         uv sync --all-extras --dev
         uv run update.py
+    - name: Request stats summary
+      if: ${{ !cancelled() && hashFiles('stats.md') != '' }}
+      run: cat stats.md >> "$GITHUB_STEP_SUMMARY"
     - uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
       id: commit
       with:
