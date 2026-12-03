@@ -42,6 +42,8 @@ def parse_redirect(kb_id, slug):
             "url": f"https://support.microsoft.com/help/{kb_id}"
         }
 
+TITLE_DATE_REGEX = r'(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}), (\d{4})'
+
 def parse_release_date(session, kb_id):
     url = f"https://support.microsoft.com/help/{kb_id}"
     with session.get(url, timeout=20) as response:
@@ -49,6 +51,10 @@ def parse_release_date(session, kb_id):
         meta = soup.find('meta', attrs={'name': 'release-date'})
         if meta and meta.get('content'):
             return datetime.datetime.strptime(meta['content'], "%m/%d/%Y").strftime("%Y-%m-%d")
+        # ms.date is the last edit, so use the date in the title instead
+        m = re.search(TITLE_DATE_REGEX, soup.title.get_text() if soup.title else "")
+        if m:
+            return datetime.datetime.strptime(" ".join(m.groups()).replace(",", ""), "%B %d %Y").strftime("%Y-%m-%d")
 
 MAX_CONSECUTIVE_BLOCKS = 25
 
@@ -82,7 +88,7 @@ def get_url_slug(session, kb_id):
 
 def parse_slugless(session, kb_id, slug):
     # newer servicing URLs carry no date in the slug, read it from the page
-    if not re.search(r'kb\d{6,7}', slug):
+    if kb_id not in slug.lower():
         return None
     date = parse_release_date(session, kb_id)
     if date is None:
