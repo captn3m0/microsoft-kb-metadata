@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
   schedule:
-    - cron: '7 18 * * *'
+    - cron: '7 * * * *'
 jobs:
   update:
     permissions:
@@ -11,6 +11,7 @@ jobs:
       packages: write
     name: Update data
     runs-on: ubuntu-latest
+    timeout-minutes: 50
     outputs:
       updated: ${{ steps.commit.outputs.changes_detected }}
     steps:
