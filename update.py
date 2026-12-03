@@ -51,6 +51,9 @@ def parse_release_date(session, kb_id):
 def get_url_slug(session, kb_id):
     url = f"https://support.microsoft.com/help/{kb_id}"
     response = session.head(url, allow_redirects=False, timeout=5)
+    # a blocked or throttled run must fail, not look like "no new KBs"
+    if response.status_code in (403, 429):
+        raise RuntimeError(f"HTTP {response.status_code} for {url}, aborting")
     if 'location' in response.headers:
         l = response.headers['location']
         return l.split('/')[-1]
