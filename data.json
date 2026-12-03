@@ -26176,5 +26176,1571 @@
     "uuid": null,
     "slug": "5002904",
     "url": "https://support.microsoft.com/help/5002904"
+  },
+  "5133453": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "5133453",
+    "url": "https://support.microsoft.com/help/5133453"
+  },
+  "5128895": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "5128895",
+    "url": "https://support.microsoft.com/help/5128895"
+  },
+  "5129955": {
+    "date": "2026-10-02",
+    "uuid": null,
+    "slug": "5129955",
+    "url": "https://support.microsoft.com/help/5129955"
+  },
+  "5121608": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5121608",
+    "url": "https://support.microsoft.com/help/5121608"
+  },
+  "5121573": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5121573",
+    "url": "https://support.microsoft.com/help/5121573"
+  },
+  "5103212": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "5103212",
+    "url": "https://support.microsoft.com/help/5103212"
+  },
+  "5136489": {
+    "date": "2026-11-13",
+    "uuid": null,
+    "slug": "kb5136489-windows-server-2025-update",
+    "url": "https://support.microsoft.com/help/5136489"
+  },
+  "5136487": {
+    "date": "2026-11-13",
+    "uuid": null,
+    "slug": "kb5136487-windows-server-2022-update",
+    "url": "https://support.microsoft.com/help/5136487"
+  },
+  "5136483": {
+    "date": "2026-11-13",
+    "uuid": null,
+    "slug": "kb5136483-windows-11-22h2-23h2-update",
+    "url": "https://support.microsoft.com/help/5136483"
+  },
+  "5135582": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5135582-windows-8-1-standalone-cbs",
+    "url": "https://support.microsoft.com/help/5135582"
+  },
+  "5135580": {
+    "date": "2026-11-06",
+    "uuid": null,
+    "slug": "kb5135580-windows-server-2012-standalone-cbs",
+    "url": "https://support.microsoft.com/help/5135580"
+  },
+  "5135557": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5135557-ntlm-signing-security-improvements",
+    "url": "https://support.microsoft.com/help/5135557"
+  },
+  "5135386": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5135386-windows-server-2025-standalone-cbs-hotpatch",
+    "url": "https://support.microsoft.com/help/5135386"
+  },
+  "5135385": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5135385-windows-11-24h2-25h2-26h2-standalone-cbs-hotpatch",
+    "url": "https://support.microsoft.com/help/5135385"
+  },
+  "5134133": {
+    "date": "2026-10-26",
+    "uuid": null,
+    "slug": "kb5134133-windows-11-24h2-25h2-26h2-update",
+    "url": "https://support.microsoft.com/help/5134133"
+  },
+  "5134130": {
+    "date": "2026-10-26",
+    "uuid": null,
+    "slug": "kb5134130-windows-11-23h2-update",
+    "url": "https://support.microsoft.com/help/5134130"
+  },
+  "5134124": {
+    "date": "2026-10-26",
+    "uuid": null,
+    "slug": "kb5134124-windows-10-1809-update",
+    "url": "https://support.microsoft.com/help/5134124"
+  },
+  "5134123": {
+    "date": "2026-10-26",
+    "uuid": null,
+    "slug": "kb5134123-windows-10-1607-update",
+    "url": "https://support.microsoft.com/help/5134123"
+  },
+  "5132815": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132815-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132815"
+  },
+  "5132814": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132814-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132814"
+  },
+  "5132813": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132813-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132813"
+  },
+  "5132812": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132812-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132812"
+  },
+  "5132811": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132811-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132811"
+  },
+  "5132810": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132810-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132810"
+  },
+  "5132798": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132798-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132798"
+  },
+  "5132797": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132797-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132797"
+  },
+  "5132796": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132796-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132796"
+  },
+  "5132795": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132795-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132795"
+  },
+  "5132792": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132792-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132792"
+  },
+  "5132791": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132791-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132791"
+  },
+  "5132790": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132790-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132790"
+  },
+  "5132789": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132789-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132789"
+  },
+  "5132788": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132788-windows-11-24h2-25h2-26h2-ml-model",
+    "url": "https://support.microsoft.com/help/5132788"
+  },
+  "5132741": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132741-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132741"
+  },
+  "5132740": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132740-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132740"
+  },
+  "5132739": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132739-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132739"
+  },
+  "5132738": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132738-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132738"
+  },
+  "5132737": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132737-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132737"
+  },
+  "5132736": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5132736-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5132736"
+  },
+  "5132265": {
+    "date": "2026-11-19",
+    "uuid": null,
+    "slug": "kb5132265-windows-11-26h1-update",
+    "url": "https://support.microsoft.com/help/5132265"
+  },
+  "5132061": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5132061-windows-11-24h2-25h2-26h2-security-update",
+    "url": "https://support.microsoft.com/help/5132061"
+  },
+  "5132059": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5132059-windows-11-26h1-security-update",
+    "url": "https://support.microsoft.com/help/5132059"
+  },
+  "5132057": {
+    "date": "2026-11-19",
+    "uuid": null,
+    "slug": "kb5132057-windows-11-25h2-26h2-update",
+    "url": "https://support.microsoft.com/help/5132057"
+  },
+  "5132043": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "november-kb5132043-windows-11-24h2-25h2-26h2-security-update",
+    "url": "https://support.microsoft.com/help/5132043"
+  },
+  "5131291": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5131291-windows-10-1607-security-update",
+    "url": "https://support.microsoft.com/help/5131291"
+  },
+  "5131090": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5131090-windows-server-2022-security-update",
+    "url": "https://support.microsoft.com/help/5131090"
+  },
+  "5131087": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5131087-windows-11-23h2-security-update",
+    "url": "https://support.microsoft.com/help/5131087"
+  },
+  "5131085": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5131085-windows-10-1809-security-update",
+    "url": "https://support.microsoft.com/help/5131085"
+  },
+  "5131080": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "kb5131080-windows-server-2025-security-update",
+    "url": "https://support.microsoft.com/help/5131080"
+  },
+  "5131077": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "november-kb5131077-windows-server-2025-hotpatch-update",
+    "url": "https://support.microsoft.com/help/5131077"
+  },
+  "5130994": {
+    "date": "2026-10-06",
+    "uuid": null,
+    "slug": "kb5130994-rd-web-access-fails-to-load",
+    "url": "https://support.microsoft.com/help/5130994"
+  },
+  "5129957": {
+    "date": "2026-10-02",
+    "uuid": null,
+    "slug": "5129957",
+    "url": "https://support.microsoft.com/help/5129957"
+  },
+  "5129956": {
+    "date": "2026-10-02",
+    "uuid": null,
+    "slug": "5129956",
+    "url": "https://support.microsoft.com/help/5129956"
+  },
+  "5129244": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129244-windows-server-2012-standalone-cbs",
+    "url": "https://support.microsoft.com/help/5129244"
+  },
+  "5129243": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129243-windows-8-1-standalone-cbs",
+    "url": "https://support.microsoft.com/help/5129243"
+  },
+  "5129242": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129242-windows-11-23h2-update",
+    "url": "https://support.microsoft.com/help/5129242"
+  },
+  "5129241": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129241-windows-11-24h2-25h2-security-update",
+    "url": "https://support.microsoft.com/help/5129241"
+  },
+  "5129239": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129239-windows-10-1607-update",
+    "url": "https://support.microsoft.com/help/5129239"
+  },
+  "5129238": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129238-windows-10-1809-update",
+    "url": "https://support.microsoft.com/help/5129238"
+  },
+  "5129237": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129237-windows-server-2022-update",
+    "url": "https://support.microsoft.com/help/5129237"
+  },
+  "5129235": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129235-windows-server-2025-update",
+    "url": "https://support.microsoft.com/help/5129235"
+  },
+  "5129195": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129195-windows-11-24h2-25h2-security-update",
+    "url": "https://support.microsoft.com/help/5129195"
+  },
+  "5129194": {
+    "date": "2026-09-14",
+    "uuid": null,
+    "slug": "kb5129194-windows-11-26h1-security-update",
+    "url": "https://support.microsoft.com/help/5129194"
+  },
+  "5128897": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "5128897",
+    "url": "https://support.microsoft.com/help/5128897"
+  },
+  "5128896": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "5128896",
+    "url": "https://support.microsoft.com/help/5128896"
+  },
+  "5127936": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5127936-windows-11-25h2-26h2-update",
+    "url": "https://support.microsoft.com/help/5127936"
+  },
+  "5127653": {
+    "date": "2026-10-28",
+    "uuid": null,
+    "slug": "kb5127653-windows-11-26h1-update",
+    "url": "https://support.microsoft.com/help/5127653"
+  },
+  "5127648": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5127648-windows-11-24h2-25h2-26h2-security-update",
+    "url": "https://support.microsoft.com/help/5127648"
+  },
+  "5127646": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5127646-windows-11-26h1-security-update",
+    "url": "https://support.microsoft.com/help/5127646"
+  },
+  "5126868": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5126868-windows-10-1607-security-update",
+    "url": "https://support.microsoft.com/help/5126868"
+  },
+  "5126836": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5126836-windows-8-1-mr",
+    "url": "https://support.microsoft.com/help/5126836"
+  },
+  "5126835": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5126835-windows-server-2012-mr",
+    "url": "https://support.microsoft.com/help/5126835"
+  },
+  "5126655": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5126655-windows-server-2022-security-update",
+    "url": "https://support.microsoft.com/help/5126655"
+  },
+  "5126653": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5126653-windows-11-23h2-security-update",
+    "url": "https://support.microsoft.com/help/5126653"
+  },
+  "5126651": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5126651-windows-10-1809-security-update",
+    "url": "https://support.microsoft.com/help/5126651"
+  },
+  "5126646": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "kb5126646-windows-server-2025-security-update",
+    "url": "https://support.microsoft.com/help/5126646"
+  },
+  "5125075": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5125075-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5125075"
+  },
+  "5124896": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124896-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124896"
+  },
+  "5124895": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124895-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124895"
+  },
+  "5124893": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124893-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124893"
+  },
+  "5124892": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124892-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124892"
+  },
+  "5124891": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124891-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124891"
+  },
+  "5124890": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124890-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124890"
+  },
+  "5124889": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124889-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124889"
+  },
+  "5124888": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124888-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124888"
+  },
+  "5124887": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124887-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124887"
+  },
+  "5124886": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5124886-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5124886"
+  },
+  "5124012": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5124012-windows-11-26h1-security-update",
+    "url": "https://support.microsoft.com/help/5124012"
+  },
+  "5124010": {
+    "date": "2026-09-22",
+    "uuid": null,
+    "slug": "kb5124010-windows-11-24h2-25h2-update",
+    "url": "https://support.microsoft.com/help/5124010"
+  },
+  "5124008": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5124008-windows-11-24h2-25h2-security-update",
+    "url": "https://support.microsoft.com/help/5124008"
+  },
+  "5124006": {
+    "date": "2026-09-22",
+    "uuid": null,
+    "slug": "kb5124006-windows-11-26h1-update",
+    "url": "https://support.microsoft.com/help/5124006"
+  },
+  "5123778": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5123778-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5123778"
+  },
+  "5123774": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5123774-windows-11-26h1-ml-model",
+    "url": "https://support.microsoft.com/help/5123774"
+  },
+  "5123099": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5123099-windows-10-1607-security-update",
+    "url": "https://support.microsoft.com/help/5123099"
+  },
+  "5123066": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5123066-windows-8-1-mr",
+    "url": "https://support.microsoft.com/help/5123066"
+  },
+  "5123065": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5123065-windows-server-2012-mr",
+    "url": "https://support.microsoft.com/help/5123065"
+  },
+  "5122882": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5122882-windows-server-2022-security-update",
+    "url": "https://support.microsoft.com/help/5122882"
+  },
+  "5122880": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5122880-windows-11-22h2-23h2-security-update",
+    "url": "https://support.microsoft.com/help/5122880"
+  },
+  "5122876": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5122876-windows-10-1809-security-update",
+    "url": "https://support.microsoft.com/help/5122876"
+  },
+  "5122871": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "kb5122871-windows-server-2025-security-update",
+    "url": "https://support.microsoft.com/help/5122871"
+  },
+  "5121986": {
+    "date": "2026-07-21",
+    "uuid": null,
+    "slug": "kb5121986-windows-server-update-service-sync-operations-issues-and-timeouts",
+    "url": "https://support.microsoft.com/help/5121986"
+  },
+  "5121768": {
+    "date": "2026-07-18",
+    "uuid": null,
+    "slug": "kb5121768-hotpatch-out-of-band",
+    "url": "https://support.microsoft.com/help/5121768"
+  },
+  "5121767": {
+    "date": "2026-07-18",
+    "uuid": null,
+    "slug": "kb5121767-out-of-band",
+    "url": "https://support.microsoft.com/help/5121767"
+  },
+  "5121575": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5121575",
+    "url": "https://support.microsoft.com/help/5121575"
+  },
+  "5121574": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5121574",
+    "url": "https://support.microsoft.com/help/5121574"
+  },
+  "5121003": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5121003-windows-11-24h2-25h2-security-update",
+    "url": "https://support.microsoft.com/help/5121003"
+  },
+  "5121000": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5121000-windows-11-26h1-security-update",
+    "url": "https://support.microsoft.com/help/5121000"
+  },
+  "5120998": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5120998-windows-11-24h2-25h2-update",
+    "url": "https://support.microsoft.com/help/5120998"
+  },
+  "5120996": {
+    "date": "2026-08-27",
+    "uuid": null,
+    "slug": "kb5120996-windows-11-26h1-update",
+    "url": "https://support.microsoft.com/help/5120996"
+  },
+  "5120994": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120994-windows-11-24h2-25h2-security-update",
+    "url": "https://support.microsoft.com/help/5120994"
+  },
+  "5120418": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120418-windows-10-1607-security-update",
+    "url": "https://support.microsoft.com/help/5120418"
+  },
+  "5120249": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120249-windows-10-21h2-22h2-security-update",
+    "url": "https://support.microsoft.com/help/5120249"
+  },
+  "5120242": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120242-windows-server-2022-security-update",
+    "url": "https://support.microsoft.com/help/5120242"
+  },
+  "5120240": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120240-windows-11-23h2-security-update",
+    "url": "https://support.microsoft.com/help/5120240"
+  },
+  "5120238": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120238-windows-10-1809-security-update",
+    "url": "https://support.microsoft.com/help/5120238"
+  },
+  "5120233": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120233-windows-server-2025-security-update",
+    "url": "https://support.microsoft.com/help/5120233"
+  },
+  "5120229": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120229-windows-server-2022-security-update",
+    "url": "https://support.microsoft.com/help/5120229"
+  },
+  "5120228": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "kb5120228-windows-server-2025-security-update",
+    "url": "https://support.microsoft.com/help/5120228"
+  },
+  "5103226": {
+    "date": "2026-06-23",
+    "uuid": null,
+    "slug": "kb5103226-amd-vitis-ai-execution-provider-update-version-2-2606-1-0-2324f65b-1d8c-4990-844f-80803f5ad4f5",
+    "url": "https://support.microsoft.com/help/5103226"
+  },
+  "5103225": {
+    "date": "2026-06-23",
+    "uuid": null,
+    "slug": "kb5103225-intel-openvino-execution-provider-update-version-2-2606-1-0-2c64dc10-6590-46d9-a7bd-6a650fb1e228",
+    "url": "https://support.microsoft.com/help/5103225"
+  },
+  "5103223": {
+    "date": "2026-06-23",
+    "uuid": null,
+    "slug": "kb5103223-amd-migraphx-execution-provider-update-version-2-2606-1-0-05db4d75-7db4-40f0-9d67-ce9880a11ecc",
+    "url": "https://support.microsoft.com/help/5103223"
+  },
+  "5103222": {
+    "date": "2026-06-23",
+    "uuid": null,
+    "slug": "kb5103222-intel-openvino-execution-provider-update-version-2-2606-1-0-ad0fdd96-c409-42c6-b9ed-077fb491d86d",
+    "url": "https://support.microsoft.com/help/5103222"
+  },
+  "5103221": {
+    "date": "2026-06-23",
+    "uuid": null,
+    "slug": "kb5103221-nvidia-tensorrt-rtx-execution-provider-update-version-2-2606-3-0-aebfc094-1a4e-4500-ab70-122f43fff691",
+    "url": "https://support.microsoft.com/help/5103221"
+  },
+  "5103216": {
+    "date": "2026-06-23",
+    "uuid": null,
+    "slug": "kb5103216-nvidia-tensorrt-rtx-execution-provider-update-version-2-2606-3-0-54664684-9d63-44e4-8341-a595ac6a306c",
+    "url": "https://support.microsoft.com/help/5103216"
+  },
+  "5103211": {
+    "date": "2026-06-23",
+    "uuid": null,
+    "slug": "kb5103211-image-processing-ai-component-update-version-1-2605-856-0-for-qualcomm-powered-systems-ffa3b464-53de-4c46-adaa-b3235839b775",
+    "url": "https://support.microsoft.com/help/5103211"
+  },
+  "5103210": {
+    "date": "2026-06-23",
+    "uuid": null,
+    "slug": "kb5103210-image-processing-ai-component-update-version-1-2605-856-0-for-intel-powered-systems-441c2e74-0f56-4a7f-b287-41f80031dc94",
+    "url": "https://support.microsoft.com/help/5103210"
+  },
+  "5096578": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096578-image-processing-ai-component-update-version-1-2604-515-0-for-intel-powered-systems-57b75471-2956-44a3-9f46-fcf443fffd71",
+    "url": "https://support.microsoft.com/help/5096578"
+  },
+  "5096577": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096577-image-processing-ai-component-update-version-1-2604-515-0-for-amd-powered-systems-b9ff4309-27bd-4ad5-8897-f42ee49bdc17",
+    "url": "https://support.microsoft.com/help/5096577"
+  },
+  "5096576": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096576-image-transform-ai-component-update-version-1-2604-515-0-bb7ac808-0354-4592-8a6a-e35895496b5a",
+    "url": "https://support.microsoft.com/help/5096576"
+  },
+  "5096575": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096575-phi-silica-j32-ai-component-update-version-1-2604-515-0-for-qualcomm-powered-systems-c7a119a0-a380-4ebe-bc40-ac025e922980",
+    "url": "https://support.microsoft.com/help/5096575"
+  },
+  "5096574": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096574-image-processing-ai-component-update-version-1-2605-856-0-for-qualcomm-powered-systems-a1cb7c49-d335-4609-8f51-fb9c3ddf5e15",
+    "url": "https://support.microsoft.com/help/5096574"
+  },
+  "5096573": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096573-phi-silica-ai-component-update-version-1-2604-515-0-for-qualcomm-powered-systems-63bebc06-8aee-4f75-8c9d-f7fb13456139",
+    "url": "https://support.microsoft.com/help/5096573"
+  },
+  "5096572": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096572-phi-silica-ai-component-update-version-1-2604-515-0-for-intel-powered-systems-ea28d324-a87a-435d-8e12-28768446b3ca",
+    "url": "https://support.microsoft.com/help/5096572"
+  },
+  "5096571": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096571-image-processing-ai-component-update-version-1-2605-856-0-for-intel-powered-systems-6eded5b6-0310-4c50-a3bd-a6124e6b3c29",
+    "url": "https://support.microsoft.com/help/5096571"
+  },
+  "5096570": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096570-phi-silica-ai-component-update-version-1-2604-515-0-for-amd-powered-systems-b4b26c4a-e9c5-4bcf-a7b6-7af1b2e313d7",
+    "url": "https://support.microsoft.com/help/5096570"
+  },
+  "5096569": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096569-image-processing-ai-component-update-version-1-2605-856-0-for-amd-powered-systems-7af9f4b7-b15a-4fde-91e0-1a70b2a5a770",
+    "url": "https://support.microsoft.com/help/5096569"
+  },
+  "5096568": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096568-phi-silica-ai-component-update-version-1-2605-856-0-for-qualcomm-powered-systems-4953bf2c-b5eb-455d-be1f-40a8af70517b",
+    "url": "https://support.microsoft.com/help/5096568"
+  },
+  "5096567": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096567-phi-silica-ai-component-update-version-1-2605-856-0-for-intel-powered-systems-30a5adfc-6711-4587-8aa3-2bd0294c5f99",
+    "url": "https://support.microsoft.com/help/5096567"
+  },
+  "5096566": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096566-phi-silica-ai-component-update-version-1-2605-856-0-for-amd-powered-systems-2b46bedc-e972-4013-ac66-9ad8cce30454",
+    "url": "https://support.microsoft.com/help/5096566"
+  },
+  "5096143": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096143-amd-migraphx-execution-provider-update-version-2-2605-1-0-a77531fe-ea49-4c28-91f5-d100d2f118fb",
+    "url": "https://support.microsoft.com/help/5096143"
+  },
+  "5096142": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096142-nvidia-tensorrt-rtx-execution-provider-update-version-2-2605-1-0-1ea6753b-d560-4f0e-9c3c-c5f02a113c73",
+    "url": "https://support.microsoft.com/help/5096142"
+  },
+  "5096141": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096141-amd-migraphx-execution-provider-update-version-2-2605-1-0-add63e71-f9be-4ed5-b4a1-c123d37cb724",
+    "url": "https://support.microsoft.com/help/5096141"
+  },
+  "5096140": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096140-intel-openvino-execution-provider-update-version-2-2605-1-0-475af67e-ea08-4fc3-b121-8798b2c8737f",
+    "url": "https://support.microsoft.com/help/5096140"
+  },
+  "5096139": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096139-nvidia-tensorrt-rtx-execution-provider-update-version-2-2605-1-0-0727d0dd-2575-4bfa-8ba1-34a16e6c901b",
+    "url": "https://support.microsoft.com/help/5096139"
+  },
+  "5096138": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096138-intel-openvino-execution-provider-update-version-2-2605-1-0-0f5a67e4-eafe-462d-8301-ee0cbc880928",
+    "url": "https://support.microsoft.com/help/5096138"
+  },
+  "5096137": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096137-qualcomm-qnn-execution-provider-update-2-2605-2-0-dac79565-2ae2-4d2d-89dd-3d0bf2c5b92a",
+    "url": "https://support.microsoft.com/help/5096137"
+  },
+  "5096136": {
+    "date": "2026-05-26",
+    "uuid": null,
+    "slug": "kb5096136-amd-vitis-ai-execution-provider-update-version-2-2605-2-0-17264cce-7072-4b04-96a6-9600410be976",
+    "url": "https://support.microsoft.com/help/5096136"
+  },
+  "5090934": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5090934-phi-silica-ai-component-update-version-1-2604-515-0-for-intel-powered-systems-0000ad06-99a5-4df0-a361-e30ffea31216",
+    "url": "https://support.microsoft.com/help/5090934"
+  },
+  "5089869": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089869-image-processing-ai-component-update-version-1-2603-373-0-for-amd-powered-systems-901b9221-163f-4aa8-9c99-aad8753979f8",
+    "url": "https://support.microsoft.com/help/5089869"
+  },
+  "5089867": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089867-image-transform-ai-component-update-version-1-2603-373-0-2d808dd9-9872-4c2d-98b1-a7ec9b282ae7",
+    "url": "https://support.microsoft.com/help/5089867"
+  },
+  "5089866": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089866-phi-silica-ai-component-update-version-1-2603-373-0-for-qualcomm-powered-systems-6b666d2e-c8ec-4003-a83a-d3d9fd1e2126",
+    "url": "https://support.microsoft.com/help/5089866"
+  },
+  "5089865": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089865-phi-silica-ai-component-update-version-1-2603-373-0-for-intel-powered-systems-ef5b1649-e3ad-4ad2-876c-61b06915c549",
+    "url": "https://support.microsoft.com/help/5089865"
+  },
+  "5089864": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089864-phi-silica-ai-component-update-version-1-2603-373-0-for-amd-powered-systems-ef257882-f466-4fb9-b93c-33dcc58ec940",
+    "url": "https://support.microsoft.com/help/5089864"
+  },
+  "5089618": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089618-qualcomm-qnn-execution-provider-update-2-2604-2-0-2e285667-e63d-4f90-b921-97373223fba1",
+    "url": "https://support.microsoft.com/help/5089618"
+  },
+  "5089617": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089617-qualcomm-qnn-execution-provider-update-2-2604-2-0-479c525e-ba2f-4076-acc4-b152c4cf2b00",
+    "url": "https://support.microsoft.com/help/5089617"
+  },
+  "5089175": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089175-amd-vitis-ai-execution-provider-update-version-2-2604-1-0-4375fa92-0d28-433b-aaa7-8ec789aeab5f",
+    "url": "https://support.microsoft.com/help/5089175"
+  },
+  "5089174": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089174-nvidia-tensorrt-rtx-execution-provider-update-version-2-2604-1-0-8719c573-f007-440a-a095-8f62e8312b5e",
+    "url": "https://support.microsoft.com/help/5089174"
+  },
+  "5089173": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089173-intel-openvino-execution-provider-update-version-2-2604-1-0-6f0941d7-cabb-4bbf-84ce-b65950dd1675",
+    "url": "https://support.microsoft.com/help/5089173"
+  },
+  "5089171": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089171-amd-migraphx-execution-provider-update-version-2-2604-1-0-a7b79edd-8bd2-4197-92e7-1a2cdf62406d",
+    "url": "https://support.microsoft.com/help/5089171"
+  },
+  "5089170": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089170-intel-openvino-execution-provider-update-version-2-2604-1-0-f4681e72-cfb4-4df7-b73a-d7df8f1bc5ec",
+    "url": "https://support.microsoft.com/help/5089170"
+  },
+  "5089169": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089169-amd-vitis-ai-execution-provider-update-version-2-2604-1-0-e0506fda-1dfd-45a1-ba4a-1b742e4d661d",
+    "url": "https://support.microsoft.com/help/5089169"
+  },
+  "5089168": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089168-nvidia-tensorrt-rtx-execution-provider-update-version-2-2604-1-0-b8799007-b534-4962-93c2-d9a51f7cd648",
+    "url": "https://support.microsoft.com/help/5089168"
+  },
+  "5089167": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089167-amd-migraphx-execution-provider-update-version-2-2604-1-0-c2bb9f1c-418f-4b94-8f5b-82b4c9baa930",
+    "url": "https://support.microsoft.com/help/5089167"
+  },
+  "5084176": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5084176-phi-silica-ai-component-update-version-1-2603-373-0-for-intel-powered-systems-008edc1a-d6cc-4280-b67c-8330e2fb9662",
+    "url": "https://support.microsoft.com/help/5084176"
+  },
+  "5084175": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5084175-phi-silica-ai-component-update-version-1-2603-373-0-for-qualcomm-powered-systems-866401c0-19fb-4a73-828e-ef070fef02e9",
+    "url": "https://support.microsoft.com/help/5084175"
+  },
+  "5084174": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5084174-image-transform-ai-component-update-version-1-2603-373-0-ef61090a-f0b4-4471-b067-33a5088e345d",
+    "url": "https://support.microsoft.com/help/5084174"
+  },
+  "5084173": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5084173-image-processing-ai-component-update-version-1-2603-373-0-for-amd-powered-systems-a80effe9-6703-4a45-8158-2ffcff546866",
+    "url": "https://support.microsoft.com/help/5084173"
+  },
+  "5084172": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5084172-image-processing-ai-component-update-version-1-2603-373-0-for-intel-powered-systems-caf29d4d-ed48-44b5-b753-f78a0ccb8121",
+    "url": "https://support.microsoft.com/help/5084172"
+  },
+  "5084171": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5084171-image-processing-ai-component-update-version-1-2603-373-0-for-qualcomm-powered-systems-1602370f-022c-4f48-ac20-d76038a37a12",
+    "url": "https://support.microsoft.com/help/5084171"
+  },
+  "5084167": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5084167-phi-silica-ai-component-update-version-1-2603-373-0-for-amd-powered-systems-9a039487-1860-4198-bad1-90de9adf9bb7",
+    "url": "https://support.microsoft.com/help/5084167"
+  },
+  "5083516": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083516-phi-silica-j32-ai-component-update-version-1-2602-1451-0-for-qualcomm-powered-systems-0b0ac553-9b5a-4203-9364-8c7fa0664d64",
+    "url": "https://support.microsoft.com/help/5083516"
+  },
+  "5083515": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083515-phi-silica-ai-component-update-version-1-2602-1451-0-for-amd-powered-systems-058009c2-d404-4659-aa33-0cbacc66cb96",
+    "url": "https://support.microsoft.com/help/5083515"
+  },
+  "5083514": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083514-phi-silica-ai-component-update-version-1-2602-1451-0-for-intel-powered-systems-bd5927e2-8d75-4fc5-a953-e0407b476739",
+    "url": "https://support.microsoft.com/help/5083514"
+  },
+  "5083513": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083513-phi-silica-ai-component-update-version-1-2602-1451-0-for-qualcomm-powered-systems-e1ee9e76-92cb-4128-944b-45cbc4cd4471",
+    "url": "https://support.microsoft.com/help/5083513"
+  },
+  "5083512": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083512-image-transform-ai-component-update-version-1-2602-1451-0-6484c884-874f-4c1f-9b4b-c2f0432f8d15",
+    "url": "https://support.microsoft.com/help/5083512"
+  },
+  "5083511": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083511-image-processing-ai-component-update-version-1-2602-1451-0-for-amd-powered-systems-4a732cb5-a0db-4b34-94fb-0217f110c62d",
+    "url": "https://support.microsoft.com/help/5083511"
+  },
+  "5083510": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083510-image-processing-ai-component-update-version-1-2602-1451-0-for-intel-powered-systems-9ac4f1e0-1f26-4060-9fe6-49dde29bffc1",
+    "url": "https://support.microsoft.com/help/5083510"
+  },
+  "5083509": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083509-image-processing-ai-component-update-version-1-2602-1451-0-for-qualcomm-powered-systems-16eea07d-656c-454f-b00f-e1208a707219",
+    "url": "https://support.microsoft.com/help/5083509"
+  },
+  "5083466": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083466-intel-openvino-execution-provider-update-version-2-2603-1-0-c3cf6c1e-ffbb-4453-abea-a077b0d2b2c0",
+    "url": "https://support.microsoft.com/help/5083466"
+  },
+  "5083465": {
+    "date": "2026-03-26",
+    "uuid": null,
+    "slug": "kb5083465-amd-migraphx-execution-provider-update-version-2-2603-1-0-360f53f4-e60f-4bab-a7eb-2daa1536d669",
+    "url": "https://support.microsoft.com/help/5083465"
+  },
+  "5079267": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079267-phi-silica-ai-component-update-version-1-2601-1273-0-for-amd-powered-systems-00a5cf4c-d69c-4033-9164-bd484ce77ee4",
+    "url": "https://support.microsoft.com/help/5079267"
+  },
+  "5079262": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079262-image-processing-ai-component-update-version-1-2601-1273-0-for-intel-powered-systems-fbbebe11-9121-437a-b94e-520007a6d4b6",
+    "url": "https://support.microsoft.com/help/5079262"
+  },
+  "5079260": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079260-amd-vitis-ai-execution-provider-update-1-8-53-0-028b3ab6-b2be-4ccc-8ace-365dec10512e",
+    "url": "https://support.microsoft.com/help/5079260"
+  },
+  "5079259": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079259-nvidia-tensorrt-rtx-execution-provider-update-1-8-24-0-1ec8ac6e-8ea3-4c9b-8eac-3d66c14bed84",
+    "url": "https://support.microsoft.com/help/5079259"
+  },
+  "5079258": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079258-amd-vitis-ai-execution-provider-update-1-8-53-0-e6135a03-7fa1-43f2-a6de-53f2bb37c209",
+    "url": "https://support.microsoft.com/help/5079258"
+  },
+  "5079257": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079257-nvidia-tensorrt-rtx-execution-provider-update-1-8-24-0-a7c79ead-9e08-4259-9ec6-8d4675f12986",
+    "url": "https://support.microsoft.com/help/5079257"
+  },
+  "5079256": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079256-phi-silica-ai-component-update-version-1-2602-1451-0-for-amd-powered-systems-d80ca168-2378-4c93-a495-3be5e1ad5552",
+    "url": "https://support.microsoft.com/help/5079256"
+  },
+  "5079255": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079255-phi-silica-ai-component-update-version-1-2602-1451-0-for-intel-powered-systems-01ca2874-97ba-4f56-b555-87ff7d0eeae1",
+    "url": "https://support.microsoft.com/help/5079255"
+  },
+  "5079254": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079254-phi-silica-ai-component-update-version-1-2602-1451-0-for-qualcomm-powered-systems-bea8724d-d8fa-4192-8a99-5b17d788e7ae",
+    "url": "https://support.microsoft.com/help/5079254"
+  },
+  "5079253": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079253-image-transform-ai-component-update-version-1-2602-1451-0-999dc7e9-79af-4d21-983e-9643c80a960a",
+    "url": "https://support.microsoft.com/help/5079253"
+  },
+  "5079252": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079252-image-processing-ai-component-update-version-1-2602-1451-0-for-amd-powered-systems-3c064567-5a92-4d5c-a30c-3860af92d1f1",
+    "url": "https://support.microsoft.com/help/5079252"
+  },
+  "5079251": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079251-image-processing-ai-component-update-version-1-2602-1451-0-for-intel-powered-systems-0c197c27-46cf-4839-9dbb-7118262b95b0",
+    "url": "https://support.microsoft.com/help/5079251"
+  },
+  "5079250": {
+    "date": "2026-02-24",
+    "uuid": null,
+    "slug": "kb5079250-image-processing-ai-component-update-version-1-2602-1451-0-for-qualcomm-powered-systems-d17376c4-bec9-4fe7-85d3-61ca0153d192",
+    "url": "https://support.microsoft.com/help/5079250"
+  },
+  "5078982": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078982-amd-vitis-ai-execution-provider-update-1-8-50-0-2adc8be7-27f6-4523-ba1e-be63ec10f66f",
+    "url": "https://support.microsoft.com/help/5078982"
+  },
+  "5078981": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078981-nvidia-tensorrt-rtx-execution-provider-update-1-8-22-0-d48eece4-2568-45b2-8d38-6e14e185cab1",
+    "url": "https://support.microsoft.com/help/5078981"
+  },
+  "5078980": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078980-amd-migraphx-execution-provider-update-1-8-43-0-ee5ea136-9c48-41ca-9488-182b5f820a52",
+    "url": "https://support.microsoft.com/help/5078980"
+  },
+  "5078979": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078979-intel-openvino-execution-provider-update-1-8-63-0-44d1b3fc-3eff-499a-a07d-acc8c4c8c266",
+    "url": "https://support.microsoft.com/help/5078979"
+  },
+  "5078978": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078978-qualcomm-qnn-execution-provider-update-1-8-30-0-a775bf2a-eb50-4fb4-a6fe-5f3ef5579eb3",
+    "url": "https://support.microsoft.com/help/5078978"
+  },
+  "5078977": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078977-image-processing-ai-component-update-1-2511-1196-0-for-qualcomm-powered-systems-05d4ce33-3c74-4e09-99e8-ce2e84da88df",
+    "url": "https://support.microsoft.com/help/5078977"
+  },
+  "5078976": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078976-image-processing-ai-component-update-1-2511-1196-0-for-intel-powered-systems-857e54a0-542b-4b08-a530-9ea878273774",
+    "url": "https://support.microsoft.com/help/5078976"
+  },
+  "5078975": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078975-image-processing-ai-component-update-1-2511-1196-0-for-amd-powered-systems-346cec4b-00c9-4446-a3b2-e58fad87fc1b",
+    "url": "https://support.microsoft.com/help/5078975"
+  },
+  "5078974": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078974-image-transform-ai-component-update-version-1-2511-1196-0-060adfa5-b435-4277-b92c-4c008ea6e319",
+    "url": "https://support.microsoft.com/help/5078974"
+  },
+  "5078973": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078973-phi-silica-ai-component-update-version-1-2511-1196-0-for-qualcomm-powered-systems-f97f23ca-36ea-4052-b568-733966e6f0e2",
+    "url": "https://support.microsoft.com/help/5078973"
+  },
+  "5078972": {
+    "date": "2026-02-10",
+    "uuid": null,
+    "slug": "kb5078972-phi-silica-ai-component-update-version-1-2511-1196-0-for-amd-powered-systems-e9e08572-2a62-45c4-bb15-34a7c1f9e64a",
+    "url": "https://support.microsoft.com/help/5078972"
+  },
+  "5077535": {
+    "date": "2026-01-29",
+    "uuid": null,
+    "slug": "kb5077535-phi-silica-ai-component-update-version-1-2601-1268-0-for-amd-powered-systems-8784390c-7275-4fc4-92be-44a90b5be8bc",
+    "url": "https://support.microsoft.com/help/5077535"
+  },
+  "5077534": {
+    "date": "2026-01-29",
+    "uuid": null,
+    "slug": "kb5077534-phi-silica-ai-component-update-version-1-2601-1268-0-for-qualcomm-powered-systems-91c5807a-c3db-4db0-828e-d91265fd21b8",
+    "url": "https://support.microsoft.com/help/5077534"
+  },
+  "5077533": {
+    "date": "2026-01-29",
+    "uuid": null,
+    "slug": "kb5077533-image-transform-ai-component-update-version-1-2601-1268-0-f90d4a04-6cf5-4716-a5b7-d5888635a40e",
+    "url": "https://support.microsoft.com/help/5077533"
+  },
+  "5077532": {
+    "date": "2026-01-29",
+    "uuid": null,
+    "slug": "kb5077532-image-processing-ai-component-update-1-2601-1268-0-for-amd-powered-systems-f7c39be1-9c0c-4bb4-b618-21f5261802d4",
+    "url": "https://support.microsoft.com/help/5077532"
+  },
+  "5077531": {
+    "date": "2026-01-29",
+    "uuid": null,
+    "slug": "kb5077531-image-processing-ai-component-update-1-2601-1268-0-for-intel-powered-systems-03d98970-09ab-4f9b-a9de-56ae5a89de72",
+    "url": "https://support.microsoft.com/help/5077531"
+  },
+  "5077527": {
+    "date": "2026-01-29",
+    "uuid": null,
+    "slug": "kb5077527-amd-migraphx-execution-provider-update-1-8-43-0-25ec05ce-b61b-4278-8812-592d3054c435",
+    "url": "https://support.microsoft.com/help/5077527"
+  },
+  "5072653": {
+    "date": "2025-11-17",
+    "uuid": null,
+    "slug": "kb5072653-extended-security-updates-esu-licensing-preparation-package-for-windows-10-8c8b215c-d2af-44dc-b712-1ec403842cdc",
+    "url": "https://support.microsoft.com/help/5072653"
+  },
+  "5072639": {
+    "date": "2025-11-20",
+    "uuid": null,
+    "slug": "kb5072639-image-processing-ai-component-update-1-2511-1196-0-for-intel-powered-systems-bf163ecc-56f0-4c88-8afb-2bc3d4d50276",
+    "url": "https://support.microsoft.com/help/5072639"
+  },
+  "5072638": {
+    "date": "2025-11-20",
+    "uuid": null,
+    "slug": "kb5072638-image-processing-ai-component-update-1-2511-1196-0-for-qualcomm-powered-systems-bbbdc6b7-9606-4252-ad63-85afa158ee8b",
+    "url": "https://support.microsoft.com/help/5072638"
+  },
+  "5072095": {
+    "date": "2025-11-20",
+    "uuid": null,
+    "slug": "kb5072095-qualcomm-qnn-execution-provider-update-1-8-21-0-75da837e-6409-4c8d-bac5-37cb9733890d",
+    "url": "https://support.microsoft.com/help/5072095"
+  },
+  "5072094": {
+    "date": "2025-11-20",
+    "uuid": null,
+    "slug": "kb5072094-intel-openvino-execution-provider-update-1-8-26-0-00f4ff46-3a11-4c1f-a264-47b8aa11a1f5",
+    "url": "https://support.microsoft.com/help/5072094"
+  },
+  "5072093": {
+    "date": "2025-11-20",
+    "uuid": null,
+    "slug": "kb5072093-amd-migraphx-execution-provider-update-1-8-35-0-7ef5d2db-a228-43eb-89d6-ddbb62fc5fb0",
+    "url": "https://support.microsoft.com/help/5072093"
+  },
+  "5071603": {
+    "date": "2025-11-20",
+    "uuid": null,
+    "slug": "kb5071603-image-transform-ai-component-update-version-1-2511-1196-0-3b92a8b7-10cf-4e7b-8d87-d0a93474f618",
+    "url": "https://support.microsoft.com/help/5071603"
+  },
+  "5070605": {
+    "date": "2025-10-28",
+    "uuid": null,
+    "slug": "kb5070605-amd-vitis-ai-execution-provider-update-1-8-26-0-e00c755e-13d6-45c7-8bae-363c096f8ac3",
+    "url": "https://support.microsoft.com/help/5070605"
+  },
+  "5070604": {
+    "date": "2025-10-28",
+    "uuid": null,
+    "slug": "kb5070604-intel-openvino-execution-provider-update-1-8-18-0-add0d112-c306-4611-a76d-2451274ab929",
+    "url": "https://support.microsoft.com/help/5070604"
+  },
+  "5068004": {
+    "date": "2025-09-23",
+    "uuid": null,
+    "slug": "kb5068004-nvidia-tensorrt-rtx-execution-provider-update-1-8-14-0-2f9a4133-13c6-4aea-8dd6-1b91d8e98b51",
+    "url": "https://support.microsoft.com/help/5068004"
+  },
+  "5068002": {
+    "date": "2025-09-23",
+    "uuid": null,
+    "slug": "kb5068002-amd-vitis-ai-execution-provider-update-1-8-25-0-009d051e-2579-4173-91ba-f74e7435ffcf",
+    "url": "https://support.microsoft.com/help/5068002"
+  },
+  "5067994": {
+    "date": "2025-09-23",
+    "uuid": null,
+    "slug": "kb5067994-qualcomm-qnn-execution-provider-update-1-8-13-0-ac6ef24b-df10-4bde-b6da-128f033ae828",
+    "url": "https://support.microsoft.com/help/5067994"
+  },
+  "5067990": {
+    "date": "2025-09-23",
+    "uuid": null,
+    "slug": "kb5067990-intel-openvino-execution-provider-update-1-8-15-0-81b3f538-6bf8-452b-8f66-f92e9095d32a",
+    "url": "https://support.microsoft.com/help/5067990"
+  },
+  "5067467": {
+    "date": "2025-09-29",
+    "uuid": null,
+    "slug": "kb5067467-phi-silica-ai-component-update-version-1-2509-1022-0-for-amd-powered-systems-6d5bb48c-f6ee-48e9-a7f4-504d5bf55163",
+    "url": "https://support.microsoft.com/help/5067467"
+  },
+  "5067463": {
+    "date": "2025-09-29",
+    "uuid": null,
+    "slug": "kb5067463-image-processing-ai-component-update-1-2509-1022-0-for-amd-powered-systems-a6e7d52e-0dce-4e07-88f1-51ae02b003ab",
+    "url": "https://support.microsoft.com/help/5067463"
+  },
+  "5066124": {
+    "date": "2025-08-29",
+    "uuid": null,
+    "slug": "kb5066124-image-transform-ai-component-update-version-1-2508-906-0-50714946-6703-4ec1-b54d-bcdfc1b00515",
+    "url": "https://support.microsoft.com/help/5066124"
+  },
+  "5066123": {
+    "date": "2025-08-29",
+    "uuid": null,
+    "slug": "kb5066123-image-processing-ai-component-update-1-2508-906-0-for-amd-powered-systems-c6de4d9c-3d9b-44dc-97e9-1b13b55fea16",
+    "url": "https://support.microsoft.com/help/5066123"
+  },
+  "5066122": {
+    "date": "2025-08-29",
+    "uuid": null,
+    "slug": "kb5066122-image-processing-ai-component-update-1-2508-906-0-for-intel-powered-systems-6349c9f4-92d8-447d-ba97-0c1c6f77c8dc",
+    "url": "https://support.microsoft.com/help/5066122"
+  },
+  "5066121": {
+    "date": "2025-08-29",
+    "uuid": null,
+    "slug": "kb5066121-image-processing-ai-component-update-1-2508-906-0-for-qualcomm-powered-systems-67f8ac23-e0dd-4661-99a1-6df22c8b2529",
+    "url": "https://support.microsoft.com/help/5066121"
+  },
+  "5065504": {
+    "date": "2025-08-12",
+    "uuid": null,
+    "slug": "kb5065504-phi-silica-ai-component-update-version-1-2507-797-0-for-intel-powered-systems-67b845df-be7b-40de-a549-88902b1979d0",
+    "url": "https://support.microsoft.com/help/5065504"
+  },
+  "5065503": {
+    "date": "2025-08-12",
+    "uuid": null,
+    "slug": "kb5065503-phi-silica-ai-component-update-version-1-2507-797-0-for-qualcomm-powered-systems-d5df17a6-a280-434c-b040-d34d13d91e16",
+    "url": "https://support.microsoft.com/help/5065503"
+  },
+  "5065502": {
+    "date": "2025-08-12",
+    "uuid": null,
+    "slug": "kb5065502-image-transform-ai-component-update-version-1-2507-797-0-fdcd3b45-a8aa-46ee-8360-6444306b38c2",
+    "url": "https://support.microsoft.com/help/5065502"
+  },
+  "5065501": {
+    "date": "2025-08-12",
+    "uuid": null,
+    "slug": "kb5065501-image-processing-ai-component-update-1-2507-797-0-for-amd-powered-systems-f58d15ce-5b0c-4fbf-b11e-36006b5b2b2c",
+    "url": "https://support.microsoft.com/help/5065501"
+  },
+  "5065500": {
+    "date": "2025-08-12",
+    "uuid": null,
+    "slug": "kb5065500-image-processing-ai-component-update-version-1-2507-797-0-for-intel-powered-systems-f7efa2fc-f2b4-4277-b34c-c4cc0de6f710",
+    "url": "https://support.microsoft.com/help/5065500"
+  },
+  "5065499": {
+    "date": "2025-08-12",
+    "uuid": null,
+    "slug": "kb5065499-image-processing-ai-component-update-version-1-2507-797-0-for-qualcomm-powered-systems-49123aa2-452f-4b66-8819-e618f8d7d957",
+    "url": "https://support.microsoft.com/help/5065499"
+  },
+  "5064650": {
+    "date": "2025-07-22",
+    "uuid": null,
+    "slug": "kb5064650-phi-silica-ai-component-update-version-1-2507-793-0-for-amd-powered-systems-687c84b1-af4a-414a-a4a7-ca62b3dc0a59",
+    "url": "https://support.microsoft.com/help/5064650"
+  },
+  "5064649": {
+    "date": "2025-07-22",
+    "uuid": null,
+    "slug": "kb5064649-phi-silica-ai-component-update-version-1-2507-793-0-for-intel-powered-systems-e442e334-928b-4844-a260-b71a16d3d044",
+    "url": "https://support.microsoft.com/help/5064649"
+  },
+  "5064648": {
+    "date": "2025-07-22",
+    "uuid": null,
+    "slug": "kb5064648-phi-silica-ai-component-update-version-1-2507-793-0-for-qualcomm-powered-systems-914ad0e1-caab-4e43-bec3-a6a120a4782d",
+    "url": "https://support.microsoft.com/help/5064648"
+  },
+  "5064647": {
+    "date": "2025-07-22",
+    "uuid": null,
+    "slug": "kb5064647-image-transform-ai-component-update-version-1-2507-793-0-ab4705d0-adc7-4a5b-bede-5d702295e530",
+    "url": "https://support.microsoft.com/help/5064647"
+  },
+  "5064646": {
+    "date": "2025-07-22",
+    "uuid": null,
+    "slug": "kb5064646-image-processing-ai-component-update-1-2507-793-0-for-amd-powered-systems-1e223901-530d-4096-897d-a54f5a2b602c",
+    "url": "https://support.microsoft.com/help/5064646"
+  },
+  "5064645": {
+    "date": "2025-07-22",
+    "uuid": null,
+    "slug": "kb5064645-image-processing-ai-component-update-version-1-2507-793-0-for-intel-powered-systems-97701f98-0677-4ddf-bdad-3ff32464ad2d",
+    "url": "https://support.microsoft.com/help/5064645"
+  },
+  "5064644": {
+    "date": "2025-07-22",
+    "uuid": null,
+    "slug": "kb5064644-image-processing-ai-component-update-version-1-2507-793-0-for-qualcomm-powered-systems-bcb60808-1933-43fd-87ec-cba33becbf38",
+    "url": "https://support.microsoft.com/help/5064644"
+  },
+  "5063136": {
+    "date": "2025-06-24",
+    "uuid": null,
+    "slug": "kb5063136-image-transform-ai-component-update-version-1-2506-707-0-8dc06f51-6a97-4632-ba4e-b6721b292899",
+    "url": "https://support.microsoft.com/help/5063136"
+  },
+  "5063132": {
+    "date": "2025-06-24",
+    "uuid": null,
+    "slug": "kb5063132-image-processing-ai-component-update-version-1-2506-707-0-for-amd-powered-systems-ed16202d-6071-4675-832c-06868a7ed142",
+    "url": "https://support.microsoft.com/help/5063132"
+  },
+  "5063131": {
+    "date": "2025-06-24",
+    "uuid": null,
+    "slug": "kb5063131-image-processing-ai-component-update-version-1-2506-707-0-for-intel-powered-systems-41f24f83-e112-4503-8386-86b8068065b2",
+    "url": "https://support.microsoft.com/help/5063131"
+  },
+  "5002945": {
+    "date": "2026-11-10",
+    "uuid": null,
+    "slug": "5002945",
+    "url": "https://support.microsoft.com/help/5002945"
+  },
+  "5002927": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "5002927",
+    "url": "https://support.microsoft.com/help/5002927"
+  },
+  "5002906": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002906",
+    "url": "https://support.microsoft.com/help/5002906"
+  },
+  "5002905": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002905",
+    "url": "https://support.microsoft.com/help/5002905"
+  },
+  "5002901": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002901",
+    "url": "https://support.microsoft.com/help/5002901"
+  },
+  "5002900": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002900",
+    "url": "https://support.microsoft.com/help/5002900"
+  },
+  "5002896": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002896",
+    "url": "https://support.microsoft.com/help/5002896"
+  },
+  "5002894": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002894",
+    "url": "https://support.microsoft.com/help/5002894"
+  },
+  "5002893": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002893",
+    "url": "https://support.microsoft.com/help/5002893"
+  },
+  "5002892": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "5002892",
+    "url": "https://support.microsoft.com/help/5002892"
+  },
+  "5002891": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "5002891",
+    "url": "https://support.microsoft.com/help/5002891"
+  },
+  "5002885": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "5002885",
+    "url": "https://support.microsoft.com/help/5002885"
+  },
+  "5002883": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "5002883",
+    "url": "https://support.microsoft.com/help/5002883"
+  },
+  "5002882": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "5002882",
+    "url": "https://support.microsoft.com/help/5002882"
+  },
+  "5002646": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5002646",
+    "url": "https://support.microsoft.com/help/5002646"
+  },
+  "5002273": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "5002273",
+    "url": "https://support.microsoft.com/help/5002273"
   }
 }
