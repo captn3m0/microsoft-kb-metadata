@@ -155,6 +155,21 @@ def catalog_months(today=None):
         y, m = (y, m - 1) if m > 1 else (y - 1, 12)
     return months
 
+def catalog_arch(title):
+    t = title.lower()
+    if "arm64" in t:
+        return "arm64"
+    if "x64" in t or "64-bit" in t:
+        return "x64"
+    if "x86" in t or "32-bit" in t:
+        return "x86"
+    if "itanium" in t:
+        return "ia64"
+    return "any"
+
+# order of preference for the single uuid field
+ARCH_PREFERENCE = ["x64", "any", "x86", "arm64", "ia64"]
+
 def catalog_page(session, query, page):
     throttle("catalog", CATALOG_DELAY)
     r = session.get("https://www.catalog.update.microsoft.com/Search.aspx",
@@ -175,7 +190,7 @@ def catalog_page(session, query, page):
             date = datetime.datetime.strptime(cells[4], "%m/%d/%Y").strftime("%Y-%m-%d")
         except ValueError:
             continue
-        rows.append((kb.group(1), date, tr["id"].split("_")[0]))
+        rows.append((kb.group(1), date, tr["id"].split("_")[0], catalog_arch(cells[1])))
     return rows
 
 def catalog_queries(today=None):
@@ -193,26 +208,54 @@ def catalog_discover(session, today=None):
             except (RequestException, Blocked) as e:
                 print(f"::warning::catalog {query}: {e}")
                 return CATALOG
-            for kb_id, date, guid in rows:
+            for kb_id, date, guid, arch in rows:
                 # keep the earliest date, as later ones are revisions
-                entry = CATALOG.setdefault(kb_id, {"date": date, "guids": []})
+                entry = CATALOG.setdefault(kb_id, {"date": date, "arch": {}})
                 entry["date"] = min(entry["date"], date)
-                entry["guids"].append(guid)
-            if not rows or all(d < cutoff for _, d, _ in rows):
+                entry["arch"].setdefault(arch, set()).add(guid)
+            if not rows or all(r[1] < cutoff for r in rows):
                 break
     return CATALOG
 
+def catalog_uuids(kb_id):
+    # uuid_<arch> lists every catalog update id for that architecture
+    c = CATALOG.get(kb_id)
+    if not c:
+        return {}
+    return {f"uuid_{arch}": sorted(ids) for arch, ids in sorted(c["arch"].items())}
+
+def catalog_preferred_uuid(kb_id):
+    c = CATALOG.get(kb_id)
+    for arch in ARCH_PREFERENCE:
+        if c and arch in c["arch"]:
+            return sorted(c["arch"][arch])[0]
+
 def catalog_entry(kb_id):
-    # a catalog-only record: no slug or uuid as Microsoft was not asked
+    # a catalog-only record: no slug as Microsoft was not asked
     c = CATALOG.get(kb_id)
     if not c:
         return None
     return {
         "date": c["date"],
-        "uuid": None,
+        "uuid": catalog_preferred_uuid(kb_id),
         "slug": None,
-        "url": f"https://support.microsoft.com/help/{kb_id}"
+        "url": f"https://support.microsoft.com/help/{kb_id}",
+        **catalog_uuids(kb_id),
     }
+
+def apply_catalog_uuids(kb):
+    # add the catalog ids to entries we hold already, never replacing an article uuid
+    n = 0
+    for kb_id, entry in kb.items():
+        extra = catalog_uuids(kb_id)
+        if not extra:
+            continue
+        before = dict(entry)
+        entry.update(extra)
+        if not entry.get("uuid"):
+            entry["uuid"] = catalog_preferred_uuid(kb_id)
+        n += entry != before
+    return n
 
 def archive_resolve(session, kb_id):
     # read-only lookup of an existing Wayback snapshot of Microsoft's redirect
@@ -307,6 +350,8 @@ def update_mapping(session, kb_ids):
         else:
             SOURCES[source]["no_redirect"] += 1
 
+    if apply_catalog_uuids(kb):
+        updated = True
     if updated:
         with open('data.json', 'w') as f:
             f.write(json.dumps(kb, indent=2))
