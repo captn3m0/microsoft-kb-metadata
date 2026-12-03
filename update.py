@@ -10,9 +10,9 @@ from curl_cffi import requests
 from curl_cffi.requests.exceptions import RequestException
 
 # minimum seconds between requests to support.microsoft.com, plus up to 50% jitter
-REQUEST_DELAY = float(os.environ.get("KB_REQUEST_DELAY", "0.5"))
+REQUEST_DELAY = float(os.environ.get("KB_REQUEST_DELAY", "3.0"))
 # the Wayback Machine is a fallback when Microsoft blocks us, so it is used gently
-ARCHIVE_DELAY = float(os.environ.get("KB_ARCHIVE_DELAY", "1.0"))
+ARCHIVE_DELAY = float(os.environ.get("KB_ARCHIVE_DELAY", "2.0"))
 MAX_ARCHIVE_LOOKUPS = int(os.environ.get("KB_MAX_ARCHIVE_LOOKUPS", "300"))
 _last_request = {}
 archive_lookups = 0
