@@ -42,6 +42,7 @@ def throttle(key="live", delay=None):
     _last_request[key] = time.monotonic()
 
 SKIPPABLE_REGEX = r"(vulnerabilityresearchadvisories|securitybulletinsummaries|securitybulletins|securityadvisories)\/(199[89]|20[01][0-9]|202[0-4])"
+GUID_REGEX = r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
 DATE_REGEX = r'(?:(?<!\d)(?P<year>(?:199|20)\d{2})-)?(?P<month>january|february|march|april|may|june|july|august|september|october|november|december)-(?P<date>\d+)(?:-(?P<year2>\d{4})-)?'
 
 def parse_redirect(kb_id, slug):
@@ -65,7 +66,8 @@ def parse_redirect(kb_id, slug):
         date = datetime.datetime.strptime(date_s, "%d %B %Y").strftime("%Y-%m-%d")
         return {
             "date": date,
-            "uuid": slug[-36:],
+            # only older slugs end in the article guid
+            "uuid": slug[-36:] if re.match(GUID_REGEX, slug[-36:]) else None,
             "slug": slug,
             "url": f"https://support.microsoft.com/help/{kb_id}"
         }
