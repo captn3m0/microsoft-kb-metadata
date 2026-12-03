@@ -18,7 +18,18 @@ MAX_ARCHIVE_LOOKUPS = int(os.environ.get("KB_MAX_ARCHIVE_LOOKUPS", "300"))
 CATALOG_DELAY = float(os.environ.get("KB_CATALOG_DELAY", "2.0"))
 CATALOG_DAYS = int(os.environ.get("KB_CATALOG_DAYS", "90"))
 CATALOG_MAX_PAGES = int(os.environ.get("KB_CATALOG_MAX_PAGES", "40"))
-CATALOG_QUERIES = ["Cumulative Update {ym}", "Security Monthly Quality Rollup {ym}", "Security Only Quality Update {ym}"]
+# monthly Windows titles carry YYYY-MM, so these are searched once per month in the window
+CATALOG_MONTHLY = ["Cumulative Update {ym}", "Security Monthly Quality Rollup {ym}",
+                   "Security Only Quality Update {ym}", "Servicing Stack Update {ym}"]
+# other products have no month in the title, results are newest first so a page or two is enough
+CATALOG_STATIC = [
+    "Security Update for Microsoft Office", "Security Update for Microsoft Word",
+    "Security Update for Microsoft Excel", "Security Update for Microsoft Outlook",
+    "Security Update for Microsoft PowerPoint", "Security Update for Microsoft Access",
+    "Security Update for Microsoft Visio", "Security Update for SharePoint",
+    "Security Update for Exchange Server", "Security Update for Microsoft SQL Server",
+    "Cumulative Update for SQL Server",
+]
 _last_request = {}
 archive_lookups = 0
 CATALOG = {}
@@ -167,25 +178,28 @@ def catalog_page(session, query, page):
         rows.append((kb.group(1), date, tr["id"].split("_")[0]))
     return rows
 
+def catalog_queries(today=None):
+    queries = [t.format(ym=ym) for ym in catalog_months(today) for t in CATALOG_MONTHLY]
+    return queries + CATALOG_STATIC
+
 def catalog_discover(session, today=None):
     # results are newest first, so stop paging once a page is entirely older than the window
     today = today or datetime.date.today()
     cutoff = (today - datetime.timedelta(days=CATALOG_DAYS)).isoformat()
-    for ym in catalog_months(today):
-        for template in CATALOG_QUERIES:
-            for page in range(CATALOG_MAX_PAGES):
-                try:
-                    rows = catalog_page(session, template.format(ym=ym), page)
-                except (RequestException, Blocked) as e:
-                    print(f"::warning::catalog {template.format(ym=ym)}: {e}")
-                    return CATALOG
-                for kb_id, date, guid in rows:
-                    # keep the earliest date, as later ones are revisions
-                    entry = CATALOG.setdefault(kb_id, {"date": date, "guids": []})
-                    entry["date"] = min(entry["date"], date)
-                    entry["guids"].append(guid)
-                if not rows or all(d < cutoff for _, d, _ in rows):
-                    break
+    for query in catalog_queries(today):
+        for page in range(CATALOG_MAX_PAGES):
+            try:
+                rows = catalog_page(session, query, page)
+            except (RequestException, Blocked) as e:
+                print(f"::warning::catalog {query}: {e}")
+                return CATALOG
+            for kb_id, date, guid in rows:
+                # keep the earliest date, as later ones are revisions
+                entry = CATALOG.setdefault(kb_id, {"date": date, "guids": []})
+                entry["date"] = min(entry["date"], date)
+                entry["guids"].append(guid)
+            if not rows or all(d < cutoff for _, d, _ in rows):
+                break
     return CATALOG
 
 def catalog_entry(kb_id):
