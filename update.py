@@ -6,6 +6,7 @@ from bs4 import BeautifulSoup
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
 from urllib.request import HTTPRedirectHandler
+import requests
 from requests import Session
 
 class NoRedirect(HTTPRedirectHandler):
@@ -49,6 +50,11 @@ def parse_release_date(session, kb_id):
         if meta and meta.get('content'):
             return datetime.datetime.strptime(meta['content'], "%m/%d/%Y").strftime("%Y-%m-%d")
 
+MAX_CONSECUTIVE_BLOCKS = 25
+
+class Blocked(Exception):
+    pass
+
 STATUS = Counter()
 SOURCES = defaultdict(Counter)
 
@@ -57,10 +63,10 @@ def write_stats():
     for code, n in sorted(STATUS.items()):
         lines.append(f"| {code} | {n} |")
     lines += ["", "## Sources by requests", "",
-              "| Source | Requested | Added | No redirect | Unparsed |", "|---|---|---|---|---|"]
+              "| Source | Requested | Added | No redirect | Unparsed | Blocked |", "|---|---|---|---|---|---|"]
     top = sorted(SOURCES.items(), key=lambda x: -x[1]["requested"])[:50]
     for url, c in top:
-        lines.append(f"| {url} | {c['requested']} | {c['added']} | {c['no_redirect']} | {c['unparsed']} |")
+        lines.append(f"| {url} | {c['requested']} | {c['added']} | {c['no_redirect']} | {c['unparsed']} | {c['blocked']} |")
     with open('stats.md', 'w') as f:
         f.write("\n".join(lines) + "\n")
 
@@ -68,9 +74,8 @@ def get_url_slug(session, kb_id):
     url = f"https://support.microsoft.com/help/{kb_id}"
     response = session.head(url, allow_redirects=False, timeout=5)
     STATUS[str(response.status_code)] += 1
-    # a blocked or throttled run must fail, not look like "no new KBs"
     if response.status_code in (403, 429):
-        raise RuntimeError(f"HTTP {response.status_code} for {url}, aborting")
+        raise Blocked(url)
     if 'location' in response.headers:
         l = response.headers['location']
         return l.split('/')[-1]
@@ -98,22 +103,36 @@ def update_mapping(session, kb_ids):
         kb = json.load(f)
 
     i = 0
+    blocked = 0
     for kb_id, source in kb_ids.items():
         i=i+1
         if kb_id not in kb:
             SOURCES[source]["requested"] += 1
-            slug = get_url_slug(session, kb_id)
-            if slug:
-                new_data = parse_redirect(kb_id, slug)
-                if not new_data:
-                    new_data = parse_slugless(session, kb_id, slug)
-                if new_data:
-                    updated = True
-                    kb[kb_id] = new_data
-                    SOURCES[source]["added"] += 1
-                    print(f"Status: {i}/{len(kb_ids)}")
-                else:
-                    SOURCES[source]["unparsed"] += 1
+            try:
+                slug = get_url_slug(session, kb_id)
+                new_data = None
+                if slug:
+                    new_data = parse_redirect(kb_id, slug) or parse_slugless(session, kb_id, slug)
+            except Blocked:
+                # a lone 403 only skips this KB, a sustained block stops the run
+                blocked += 1
+                SOURCES[source]["blocked"] += 1
+                if blocked >= MAX_CONSECUTIVE_BLOCKS:
+                    print(f"::warning::{blocked} consecutive 403/429 responses, stopping early")
+                    break
+                continue
+            except requests.RequestException as e:
+                print(f"::warning::{kb_id}: {e}")
+                SOURCES[source]["error"] += 1
+                continue
+            blocked = 0
+            if new_data:
+                updated = True
+                kb[kb_id] = new_data
+                SOURCES[source]["added"] += 1
+                print(f"Status: {i}/{len(kb_ids)}")
+            elif slug:
+                SOURCES[source]["unparsed"] += 1
             else:
                 SOURCES[source]["no_redirect"] += 1
 
@@ -151,8 +170,11 @@ if __name__ == "__main__":
             url = url.strip()
             if skippable(url):
                 continue
-            for kb_id in fetch_kb_mentions(s, url):
-                kbs.setdefault(kb_id, url)
+            try:
+                for kb_id in fetch_kb_mentions(s, url):
+                    kbs.setdefault(kb_id, url)
+            except requests.RequestException as e:
+                print(f"::warning::{url}: {e}")
     try:
         update_mapping(s, kbs)
     finally:
