@@ -28011,7 +28011,7 @@
       "ecfce98b-324a-473b-8c6a-f6ed024329c4"
     ],
     "uuid_x64": [
-      "991fc501-95ee-4587-bd22-824ba4208f5b"
+      "84d8dd32-6250-435c-8884-133c1daa4464"
     ]
   },
   "5121000": {
@@ -32475,5 +32475,23 @@
     "uuid_any": [
       "bf6bcad2-a077-4f91-8ec2-6e32cfc3f063"
     ]
+  },
+  "5121609": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5121609",
+    "url": "https://support.microsoft.com/help/5121609"
+  },
+  "5089872": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089872-image-processing-ai-component-update-version-1-2603-373-0-for-qualcomm-powered-systems-edd0b1b4-74ed-47e1-a78e-54398582cf75",
+    "url": "https://support.microsoft.com/help/5089872"
+  },
+  "5089871": {
+    "date": "2026-04-28",
+    "uuid": null,
+    "slug": "kb5089871-image-processing-ai-component-update-version-1-2603-373-0-for-intel-powered-systems-fcbaef07-8e96-400f-a01f-495df04fe766",
+    "url": "https://support.microsoft.com/help/5089871"
   }
 }
