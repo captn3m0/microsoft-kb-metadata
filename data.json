@@ -26116,5 +26116,65 @@
     "uuid": null,
     "slug": "5002644",
     "url": "https://support.microsoft.com/help/5002644"
+  },
+  "5128898": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "5128898",
+    "url": "https://support.microsoft.com/help/5128898"
+  },
+  "5129958": {
+    "date": "2026-10-02",
+    "uuid": null,
+    "slug": "5129958",
+    "url": "https://support.microsoft.com/help/5129958"
+  },
+  "5121611": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5121611",
+    "url": "https://support.microsoft.com/help/5121611"
+  },
+  "5121576": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5121576",
+    "url": "https://support.microsoft.com/help/5121576"
+  },
+  "5103215": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "5103215",
+    "url": "https://support.microsoft.com/help/5103215"
+  },
+  "5002912": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5002912",
+    "url": "https://support.microsoft.com/help/5002912"
+  },
+  "5002813": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002813",
+    "url": "https://support.microsoft.com/help/5002813"
+  },
+  "5002913": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5002913",
+    "url": "https://support.microsoft.com/help/5002913"
+  },
+  "5002832": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "5002832",
+    "url": "https://support.microsoft.com/help/5002832"
+  },
+  "5002904": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5002904",
+    "url": "https://support.microsoft.com/help/5002904"
   }
 }
