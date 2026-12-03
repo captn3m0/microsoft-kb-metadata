@@ -1,17 +1,24 @@
 import json
+import os
+import random
 import re
+import time
 import datetime
 from collections import Counter, defaultdict
 from bs4 import BeautifulSoup
-from requests.adapters import HTTPAdapter
-from urllib3.util import Retry
-from urllib.request import HTTPRedirectHandler
-import requests
-from requests import Session
+from curl_cffi import requests
+from curl_cffi.requests.exceptions import RequestException
 
-class NoRedirect(HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        return None
+# minimum seconds between requests to support.microsoft.com, plus up to 50% jitter
+REQUEST_DELAY = float(os.environ.get("KB_REQUEST_DELAY", "0.5"))
+_last_request = 0.0
+
+def throttle():
+    global _last_request
+    wait = _last_request + REQUEST_DELAY * random.uniform(1, 1.5) - time.monotonic()
+    if wait > 0:
+        time.sleep(wait)
+    _last_request = time.monotonic()
 
 SKIPPABLE_REGEX = r"(vulnerabilityresearchadvisories|securitybulletinsummaries|securitybulletins|securityadvisories)\/(199[89]|20[01][0-9]|202[0-4])"
 DATE_REGEX = r'(?:(?<!\d)(?P<year>(?:199|20)\d{2})-)?(?P<month>january|february|march|april|may|june|july|august|september|october|november|december)-(?P<date>\d+)(?:-(?P<year2>\d{4})-)?'
@@ -46,15 +53,19 @@ TITLE_DATE_REGEX = r'(January|February|March|April|May|June|July|August|Septembe
 
 def parse_release_date(session, kb_id):
     url = f"https://support.microsoft.com/help/{kb_id}"
-    with session.get(url, timeout=20) as response:
-        soup = BeautifulSoup(response.text, features="html5lib")
-        meta = soup.find('meta', attrs={'name': 'release-date'})
-        if meta and meta.get('content'):
-            return datetime.datetime.strptime(meta['content'], "%m/%d/%Y").strftime("%Y-%m-%d")
-        # ms.date is the last edit, so use the date in the title instead
-        m = re.search(TITLE_DATE_REGEX, soup.title.get_text() if soup.title else "")
-        if m:
-            return datetime.datetime.strptime(" ".join(m.groups()).replace(",", ""), "%B %d %Y").strftime("%Y-%m-%d")
+    throttle()
+    response = session.get(url, timeout=20)
+    STATUS[str(response.status_code)] += 1
+    if response.status_code in (403, 429):
+        raise Blocked(url)
+    soup = BeautifulSoup(response.text, features="html5lib")
+    meta = soup.find('meta', attrs={'name': 'release-date'})
+    if meta and meta.get('content'):
+        return datetime.datetime.strptime(meta['content'], "%m/%d/%Y").strftime("%Y-%m-%d")
+    # ms.date is the last edit, so use the date in the title instead
+    m = re.search(TITLE_DATE_REGEX, soup.title.get_text() if soup.title else "")
+    if m:
+        return datetime.datetime.strptime(" ".join(m.groups()).replace(",", ""), "%B %d %Y").strftime("%Y-%m-%d")
 
 MAX_CONSECUTIVE_BLOCKS = 25
 
@@ -78,8 +89,17 @@ def write_stats():
 
 def get_url_slug(session, kb_id):
     url = f"https://support.microsoft.com/help/{kb_id}"
-    response = session.head(url, allow_redirects=False, timeout=5)
-    STATUS[str(response.status_code)] += 1
+    for attempt in range(3):
+        throttle()
+        response = session.head(url, allow_redirects=False, timeout=10)
+        STATUS[str(response.status_code)] += 1
+        if response.status_code == 429 and attempt < 2:
+            # honour Retry-After, capped, before one more try
+            time.sleep(min(int(response.headers.get('retry-after', 10) or 10), 60))
+        elif response.status_code in (502, 503, 504) and attempt < 2:
+            time.sleep(2 ** attempt)
+        else:
+            break
     if response.status_code in (403, 429):
         raise Blocked(url)
     if 'location' in response.headers:
@@ -127,7 +147,7 @@ def update_mapping(session, kb_ids):
                     print(f"::warning::{blocked} consecutive 403/429 responses, stopping early")
                     break
                 continue
-            except requests.RequestException as e:
+            except RequestException as e:
                 print(f"::warning::{kb_id}: {e}")
                 SOURCES[source]["error"] += 1
                 continue
@@ -147,13 +167,13 @@ def update_mapping(session, kb_ids):
             f.write(json.dumps(kb, indent=2))
 
 def fetch_kb_mentions(session, url):
-    with session.get(url, timeout=10) as response:
-        soup = BeautifulSoup(response.text, features="html5lib")
-        for content_div in soup.find_all('div', class_='content'):
-            for a in content_div.find_all('a', href=True):
-                l = a['href']
-                if l.startswith('https://support.microsoft.com/kb/') or l.startswith('https://support.microsoft.com/help/'):
-                    yield l.split('/')[4]
+    response = session.get(url, timeout=10)
+    soup = BeautifulSoup(response.text, features="html5lib")
+    for content_div in soup.find_all('div', class_='content'):
+        for a in content_div.find_all('a', href=True):
+            l = a['href']
+            if l.startswith('https://support.microsoft.com/kb/') or l.startswith('https://support.microsoft.com/help/'):
+                yield l.split('/')[4]
 
 def skippable(url):
     m = re.search(SKIPPABLE_REGEX, url)
@@ -163,14 +183,7 @@ def skippable(url):
 
 if __name__ == "__main__":
     kbs = {}
-    s = Session()
-    retries = Retry(
-        total=3,
-        backoff_factor=0.1,
-        status_forcelist=[502, 503, 504],
-        allowed_methods={'GET'},
-    )
-    s.mount('https://', HTTPAdapter(max_retries=retries))
+    s = requests.Session(impersonate="chrome")
     with open('discovery.txt', 'r') as f:
         for url in f.readlines():
             url = url.strip()
@@ -179,7 +192,7 @@ if __name__ == "__main__":
             try:
                 for kb_id in fetch_kb_mentions(s, url):
                     kbs.setdefault(kb_id, url)
-            except requests.RequestException as e:
+            except RequestException as e:
                 print(f"::warning::{url}: {e}")
     try:
         update_mapping(s, kbs)
