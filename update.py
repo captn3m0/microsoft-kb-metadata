@@ -12,7 +12,7 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 SKIPPABLE_REGEX = r"(vulnerabilityresearchadvisories|securitybulletinsummaries|securitybulletins|securityadvisories)\/(199[89]|20[01][0-9]|202[0-4])"
-DATE_REGEX = r'(?:(?P<year>\d{4})-)?(?P<month>january|february|march|april|may|june|july|august|september|october|november|december)-(?P<date>\d+)(?:-(?P<year2>\d{4})-)?'
+DATE_REGEX = r'(?:(?<!\d)(?P<year>\d{4})-)?(?P<month>january|february|march|april|may|june|july|august|september|october|november|december)-(?P<date>\d+)(?:-(?P<year2>\d{4})-)?'
 
 def parse_redirect(kb_id, slug):
     m = re.search(DATE_REGEX, slug)
