@@ -13,6 +13,8 @@ mapping to other projects.
 ## wip
 
 The code currently auto-discovers new security updates and office release URLs.
+It also searches the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/) for recent monthly
+Windows updates, and uses it for the release date when support.microsoft.com blocks requests.
 
 ## license
 

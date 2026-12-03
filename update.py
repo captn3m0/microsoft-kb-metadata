@@ -14,8 +14,14 @@ REQUEST_DELAY = float(os.environ.get("KB_REQUEST_DELAY", "3.0"))
 # the Wayback Machine is a fallback when Microsoft blocks us, so it is used gently
 ARCHIVE_DELAY = float(os.environ.get("KB_ARCHIVE_DELAY", "2.0"))
 MAX_ARCHIVE_LOOKUPS = int(os.environ.get("KB_MAX_ARCHIVE_LOOKUPS", "300"))
+# the Update Catalog is a separate host with its own throttle
+CATALOG_DELAY = float(os.environ.get("KB_CATALOG_DELAY", "2.0"))
+CATALOG_DAYS = int(os.environ.get("KB_CATALOG_DAYS", "90"))
+CATALOG_MAX_PAGES = int(os.environ.get("KB_CATALOG_MAX_PAGES", "40"))
+CATALOG_QUERIES = ["Cumulative Update {ym}", "Security Monthly Quality Rollup {ym}", "Security Only Quality Update {ym}"]
 _last_request = {}
 archive_lookups = 0
+CATALOG = {}
 
 def throttle(key="live", delay=None):
     delay = REQUEST_DELAY if delay is None else delay
@@ -87,10 +93,10 @@ def write_stats():
     for code, n in sorted(STATUS.items()):
         lines.append(f"| {code} | {n} |")
     lines += ["", "## Sources by requests", "",
-              "| Source | Requested | Added | Via archive | No redirect | Unparsed | Blocked |", "|---|---|---|---|---|---|---|"]
+              "| Source | Requested | Added | Via catalog | Via archive | No redirect | Unparsed | Blocked |", "|---|---|---|---|---|---|---|---|"]
     top = sorted(SOURCES.items(), key=lambda x: -x[1]["requested"])[:50]
     for url, c in top:
-        lines.append(f"| {url} | {c['requested']} | {c['added']} | {c['via_archive']} | {c['no_redirect']} | {c['unparsed']} | {c['blocked']} |")
+        lines.append(f"| {url} | {c['requested']} | {c['added']} | {c['via_catalog']} | {c['via_archive']} | {c['no_redirect']} | {c['unparsed']} | {c['blocked']} |")
     with open('stats.md', 'w') as f:
         f.write("\n".join(lines) + "\n")
 
@@ -124,6 +130,73 @@ def parse_slugless(session, kb_id, slug, page_url=None):
         "date": date,
         "uuid": None,
         "slug": slug,
+        "url": f"https://support.microsoft.com/help/{kb_id}"
+    }
+
+def catalog_months(today=None):
+    # every YYYY-MM that overlaps the lookback window, newest first
+    today = today or datetime.date.today()
+    start = today - datetime.timedelta(days=CATALOG_DAYS)
+    months = []
+    y, m = today.year, today.month
+    while (y, m) >= (start.year, start.month):
+        months.append(f"{y}-{m:02d}")
+        y, m = (y, m - 1) if m > 1 else (y - 1, 12)
+    return months
+
+def catalog_page(session, query, page):
+    throttle("catalog", CATALOG_DELAY)
+    r = session.get("https://www.catalog.update.microsoft.com/Search.aspx",
+                    params={"q": query, "p": page}, timeout=30)
+    STATUS["catalog-" + str(r.status_code)] += 1
+    if r.status_code in (403, 429):
+        raise Blocked(query)
+    if r.status_code != 200:
+        return []
+    soup = BeautifulSoup(r.text, features="html5lib")
+    rows = []
+    for tr in soup.find_all("tr", id=re.compile(r"_R\d+$")):
+        cells = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+        kb = re.search(r"KB(\d{6,7})", cells[1]) if len(cells) > 4 else None
+        if not kb or cells[3].lower().startswith("driver"):
+            continue
+        try:
+            date = datetime.datetime.strptime(cells[4], "%m/%d/%Y").strftime("%Y-%m-%d")
+        except ValueError:
+            continue
+        rows.append((kb.group(1), date, tr["id"].split("_")[0]))
+    return rows
+
+def catalog_discover(session, today=None):
+    # results are newest first, so stop paging once a page is entirely older than the window
+    today = today or datetime.date.today()
+    cutoff = (today - datetime.timedelta(days=CATALOG_DAYS)).isoformat()
+    for ym in catalog_months(today):
+        for template in CATALOG_QUERIES:
+            for page in range(CATALOG_MAX_PAGES):
+                try:
+                    rows = catalog_page(session, template.format(ym=ym), page)
+                except (RequestException, Blocked) as e:
+                    print(f"::warning::catalog {template.format(ym=ym)}: {e}")
+                    return CATALOG
+                for kb_id, date, guid in rows:
+                    # keep the earliest date, as later ones are revisions
+                    entry = CATALOG.setdefault(kb_id, {"date": date, "guids": []})
+                    entry["date"] = min(entry["date"], date)
+                    entry["guids"].append(guid)
+                if not rows or all(d < cutoff for _, d, _ in rows):
+                    break
+    return CATALOG
+
+def catalog_entry(kb_id):
+    # a catalog-only record: no slug or uuid as Microsoft was not asked
+    c = CATALOG.get(kb_id)
+    if not c:
+        return None
+    return {
+        "date": c["date"],
+        "uuid": None,
+        "slug": None,
         "url": f"https://support.microsoft.com/help/{kb_id}"
     }
 
@@ -188,19 +261,24 @@ def update_mapping(session, kb_ids):
         except Blocked:
             blocked += 1
             SOURCES[source]["blocked"] += 1
-            if archive_lookups >= MAX_ARCHIVE_LOOKUPS:
-                if blocked >= MAX_CONSECUTIVE_BLOCKS:
-                    print(f"::warning::{blocked} consecutive 403/429 responses and the archive budget is used up, stopping early")
-                    break
-                continue
-            new_data = archive_resolve(session, kb_id)
-            via_archive = True
-            if not new_data:
-                SOURCES[source]["no_archive"] += 1
+            if blocked == MAX_CONSECUTIVE_BLOCKS:
+                print(f"::warning::{blocked} consecutive 403/429 responses, no more direct requests this run")
+            # the catalog costs nothing here, the archive is limited by a budget
+            if kb_id not in CATALOG:
+                if archive_lookups >= MAX_ARCHIVE_LOOKUPS:
+                    continue
+                new_data = archive_resolve(session, kb_id)
+                via_archive = True
+                if not new_data:
+                    SOURCES[source]["no_archive"] += 1
         except RequestException as e:
             print(f"::warning::{kb_id}: {e}")
             SOURCES[source]["error"] += 1
             continue
+        if not new_data and kb_id in CATALOG:
+            new_data = catalog_entry(kb_id)
+            via_archive = False
+            SOURCES[source]["via_catalog"] += 1
         if new_data:
             updated = True
             kb[kb_id] = new_data
@@ -247,6 +325,8 @@ if __name__ == "__main__":
                     kbs.setdefault(kb_id, url)
             except RequestException as e:
                 print(f"::warning::{url}: {e}")
+    for kb_id in catalog_discover(s):
+        kbs.setdefault(kb_id, "catalog")
     try:
         update_mapping(s, kbs)
     finally:
