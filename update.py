@@ -34,6 +34,7 @@ BACKFILL_STATE = "backfill.json"
 _last_request = {}
 archive_lookups = 0
 CATALOG = {}
+CAPPED = set()
 
 def throttle(key="live", delay=None):
     delay = REQUEST_DELAY if delay is None else delay
@@ -218,7 +219,10 @@ def catalog_query(session, query, cutoff=""):
             entry["date"] = min(entry["date"], date)
             entry["arch"].setdefault(arch, set()).add(guid)
         if not rows or all(r[1] < cutoff for r in rows):
-            break
+            return True
+    # the catalog stops at 1000 results, so anything past that is unseen
+    print(f"::warning::catalog {query}: hit the {CATALOG_MAX_PAGES} page cap, results may be truncated")
+    CAPPED.add(query)
     return True
 
 def catalog_discover(session, today=None):
@@ -253,7 +257,8 @@ def backfill(session):
     for query in pending:
         if not catalog_query(session, query):
             break
-        done.add(query)
+        if query not in CAPPED:
+            done.add(query)
     with open('data.json') as f:
         kb = json.load(f)
     changed = apply_catalog_uuids(kb)
