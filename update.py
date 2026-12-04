@@ -30,11 +30,25 @@ CATALOG_STATIC = [
     "Security Update for Exchange Server", "Security Update for Microsoft SQL Server",
     "Cumulative Update for SQL Server",
 ]
+# products beyond Windows and Office, searched once without a version suffix
+CATALOG_EXTRA = [
+    "Security Update for Microsoft .NET Framework", "Windows Malicious Software Removal Tool",
+    "Update for Windows Defender Antivirus", "Security Update for Windows Server",
+    "Feature update to Windows", "Security Update for Microsoft Edge",
+]
 BACKFILL_STATE = "backfill.json"
 _last_request = {}
 archive_lookups = 0
 CATALOG = {}
 CAPPED = set()
+PAGES_FILE = "pages.json"
+PENDING_FILE = "pending.json"
+REFRESH_FILE = "refresh.json"
+SITEMAPS = ["https://learn.microsoft.com/_sitemaps/officeupdates_en-us_1.xml",
+            "https://learn.microsoft.com/_sitemaps/security-updates_en-us_1.xml"]
+# catalog-only entries get their release date from the support page, this many per run
+MAX_REFRESH = int(os.environ.get("KB_MAX_REFRESH", "150"))
+REFRESH_DAYS = 30
 
 def throttle(key="live", delay=None):
     delay = REQUEST_DELAY if delay is None else delay
@@ -201,7 +215,7 @@ def catalog_page(session, query, page):
 
 def catalog_queries(today=None):
     queries = [t.format(ym=ym) for ym in catalog_months(today) for t in CATALOG_MONTHLY]
-    return queries + CATALOG_STATIC
+    return queries + CATALOG_STATIC + CATALOG_EXTRA
 
 def catalog_query(session, query, cutoff=""):
     # pages one query into CATALOG, True once it is exhausted or older than the cutoff
@@ -245,7 +259,7 @@ def backfill_queries(today=None):
     versions = ["2007", "2010", "2013", "2016", "2019"]
     # the Office queries exceed the 1000 result cap, so they are split by edition too
     editions = [f"Security Update for Microsoft Office {v} {e}" for v in versions for e in ("32-Bit Edition", "64-Bit Edition")]
-    return queries + CATALOG_STATIC + [f"{q} {v}" for q in CATALOG_STATIC for v in versions] + editions
+    return queries + CATALOG_STATIC + [f"{q} {v}" for q in CATALOG_STATIC for v in versions] + editions + CATALOG_EXTRA
 
 def backfill(session):
     # works through the query plan across runs, remembering finished queries in backfill.json
@@ -348,6 +362,46 @@ def kb_sort_key(item):
     # newest KBs have the largest numbers, so they are fetched first
     return -int(item[0]) if item[0].isdigit() else 0
 
+def load_json(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+def save_json(path, data):
+    with open(path, 'w') as f:
+        f.write(json.dumps(data, indent=1, sort_keys=True))
+
+def refresh_catalog_only(session, kb):
+    # catalog dates can be revisions, so ask the support page for the real release date
+    state = load_json(REFRESH_FILE, {})
+    cutoff = (datetime.date.today() - datetime.timedelta(days=REFRESH_DAYS)).isoformat()
+    todo = [k for k, e in sorted(kb.items(), key=kb_sort_key) if e.get("slug") is None and state.get(k, "") < cutoff]
+    changed = blocked = 0
+    for kb_id in todo[:MAX_REFRESH]:
+        if time.time() > DEADLINE or blocked >= MAX_CONSECUTIVE_BLOCKS:
+            break
+        try:
+            slug = get_url_slug(session, kb_id)
+            new = slug and (parse_redirect(kb_id, slug) or parse_slugless(session, kb_id, slug))
+            blocked = 0
+        except Blocked:
+            blocked += 1
+            continue
+        except RequestException as e:
+            print(f"::warning::refresh {kb_id}: {e}")
+            continue
+        state[kb_id] = datetime.date.today().isoformat()
+        if new:
+            entry = kb[kb_id]
+            entry["date"], entry["slug"], entry["url"] = new["date"], new["slug"], new["url"]
+            entry["uuid"] = new["uuid"] or entry.get("uuid")
+            changed += 1
+    save_json(REFRESH_FILE, state)
+    print(f"Refreshed {changed} of {len(todo)} catalog-only entries")
+    return changed
+
 def update_mapping(session, kb_ids):
     # kb_ids maps each KB id to the discovery URL that mentioned it
     print(f"Total Count: {len(kb_ids)}")
@@ -413,6 +467,8 @@ def update_mapping(session, kb_ids):
 
     if apply_catalog_uuids(kb):
         updated = True
+    if refresh_catalog_only(session, kb):
+        updated = True
     if updated:
         with open('data.json', 'w') as f:
             f.write(json.dumps(kb, indent=2))
@@ -432,6 +488,15 @@ def skippable(url):
         return True
     return False
 
+def sitemap_pages(session):
+    # url -> lastmod for every page in the learn sitemaps
+    pages = {}
+    for sitemap in SITEMAPS:
+        r = session.get(sitemap, timeout=60)
+        r.raise_for_status()
+        pages.update(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]*)</lastmod>", r.text))
+    return pages
+
 if __name__ == "__main__":
     kbs = {}
     s = requests.Session(impersonate="chrome")
@@ -442,18 +507,37 @@ if __name__ == "__main__":
             write_stats()
         raise SystemExit
     with open('discovery.txt', 'r') as f:
-        for url in f.readlines():
-            url = url.strip()
-            if skippable(url):
-                continue
-            try:
-                for kb_id in fetch_kb_mentions(s, url):
-                    kbs.setdefault(kb_id, url)
-            except RequestException as e:
-                print(f"::warning::{url}: {e}")
+        known = {u.strip() for u in f if u.strip()}
+    try:
+        lastmod = sitemap_pages(s)
+    except RequestException as e:
+        print(f"::warning::sitemaps: {e}")
+        lastmod = {}
+    urls = sorted(known | set(lastmod))
+    with open('discovery.txt', 'w') as f:
+        f.write("".join(u + "\n" for u in urls))
+    # pages unchanged since they were last read cannot have new KBs
+    pages = load_json(PAGES_FILE, {})
+    for url in urls:
+        if skippable(url) or (url in pages and pages[url] == lastmod.get(url, pages[url])):
+            continue
+        if time.time() > DEADLINE:
+            break
+        try:
+            for kb_id in fetch_kb_mentions(s, url):
+                kbs.setdefault(kb_id, url)
+            pages[url] = lastmod.get(url, "")
+        except RequestException as e:
+            print(f"::warning::{url}: {e}")
+    save_json(PAGES_FILE, pages)
+    # KBs seen earlier that never resolved are retried even if their page is unchanged
+    for kb_id, source in load_json(PENDING_FILE, {}).items():
+        kbs.setdefault(kb_id, source)
     for kb_id in catalog_discover(s):
         kbs.setdefault(kb_id, "catalog")
     try:
         update_mapping(s, kbs)
     finally:
+        done = load_json('data.json', {})
+        save_json(PENDING_FILE, {k: v for k, v in kbs.items() if k not in done and v != "catalog"})
         write_stats()
