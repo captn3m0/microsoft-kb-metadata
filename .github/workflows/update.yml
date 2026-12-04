@@ -8,7 +8,6 @@ on:
   push:
   schedule:
     - cron: '7 18 * * *'
-    - cron: '37 * * * *'
 # runs commit to main, so they must not overlap
 concurrency:
   group: update-data
@@ -28,12 +27,8 @@ jobs:
       run: echo "RUN_START=$(date +%s)" >> "$GITHUB_ENV"
     - name: Select mode
       env:
-        SCHEDULE: ${{ github.event.schedule }}
         INPUT_MODE: ${{ inputs.mode }}
-      run: |
-        mode="${INPUT_MODE:-normal}"
-        if [ "$SCHEDULE" = "37 * * * *" ]; then mode=backfill; fi
-        echo "KB_MODE=$mode" >> "$GITHUB_ENV"
+      run: echo "KB_MODE=${INPUT_MODE:-normal}" >> "$GITHUB_ENV"
     # credentials must persist for git-auto-commit to push
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 # zizmor: ignore[artipacked]
       with:
