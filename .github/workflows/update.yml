@@ -9,6 +9,10 @@ on:
   schedule:
     - cron: '7 18 * * *'
     - cron: '37 * * * *'
+# runs commit to main, so they must not overlap
+concurrency:
+  group: update-data
+  cancel-in-progress: false
 jobs:
   update:
     permissions:
