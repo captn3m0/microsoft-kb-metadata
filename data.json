@@ -17354,7 +17354,13 @@
     "date": "2013-01-11",
     "uuid": "d4693c8c-7c92-4379-a51d-02521ffa935d",
     "slug": "description-of-the-security-update-for-office-2013-january-11-2022-kb5002124-d4693c8c-7c92-4379-a51d-02521ffa935d",
-    "url": "https://support.microsoft.com/help/5002124"
+    "url": "https://support.microsoft.com/help/5002124",
+    "uuid_x64": [
+      "f93f8cc4-49fe-40d1-891a-f17f9e46bec8"
+    ],
+    "uuid_x86": [
+      "cedaff9a-aa0f-4b0f-b54c-7d50d8e2d86e"
+    ]
   },
   "3062760": {
     "date": "2015-06-09",
@@ -17414,7 +17420,13 @@
     "date": "2013-12-14",
     "uuid": "84005c4a-9bfe-4da6-bd66-240c5c468c7c",
     "slug": "description-of-the-security-update-for-office-2013-december-14-2021-kb5002104-84005c4a-9bfe-4da6-bd66-240c5c468c7c",
-    "url": "https://support.microsoft.com/help/5002104"
+    "url": "https://support.microsoft.com/help/5002104",
+    "uuid_x64": [
+      "c640220b-1457-446e-afff-37557acb97af"
+    ],
+    "uuid_x86": [
+      "e8da3cf1-caa4-4ead-8a63-696f969bdace"
+    ]
   },
   "3172512": {
     "date": "2017-09-05",
@@ -17438,7 +17450,13 @@
     "date": "2013-04-13",
     "uuid": "64284f69-f116-9fa0-61ba-21b0d26d842f",
     "slug": "description-of-the-security-update-for-office-2013-april-13-2021-kb3178639-64284f69-f116-9fa0-61ba-21b0d26d842f",
-    "url": "https://support.microsoft.com/help/3178639"
+    "url": "https://support.microsoft.com/help/3178639",
+    "uuid_x64": [
+      "643fca9e-01d0-4005-8303-8148ee6a535c"
+    ],
+    "uuid_x86": [
+      "27d8d5d3-d927-40e9-9b18-1f7312d53da5"
+    ]
   },
   "3101503": {
     "date": "2016-07-05",
@@ -17450,13 +17468,25 @@
     "date": "2013-09-12",
     "uuid": "13274341-2cba-a5c1-343a-492311e42dfb",
     "slug": "description-of-the-security-update-for-office-2013-september-12-2017-13274341-2cba-a5c1-343a-492311e42dfb",
-    "url": "https://support.microsoft.com/help/3213564"
+    "url": "https://support.microsoft.com/help/3213564",
+    "uuid_x64": [
+      "4fd64ff4-a299-496b-8ea5-7f9d59e7a655"
+    ],
+    "uuid_x86": [
+      "c5c55355-94c5-4b3d-ab8d-f6f73b415de0"
+    ]
   },
   "3203392": {
     "date": "2013-06-13",
     "uuid": "ce00c604-55c1-b55b-b73e-28758c02d40e",
     "slug": "description-of-the-security-update-for-office-2013-june-13-2017-ce00c604-55c1-b55b-b73e-28758c02d40e",
-    "url": "https://support.microsoft.com/help/3203392"
+    "url": "https://support.microsoft.com/help/3203392",
+    "uuid_x64": [
+      "9b381afd-d208-4656-af2f-ed194f534c67"
+    ],
+    "uuid_x86": [
+      "05552d1c-0850-4eb2-b83a-f06805c2066a"
+    ]
   },
   "2345322": {
     "date": "2010-10-12",
@@ -17501,7 +17531,13 @@
     "date": "2013-06-13",
     "uuid": "a8561376-b592-e620-bdd1-7191171bd164",
     "slug": "description-of-the-security-update-for-office-2013-june-13-2017-a8561376-b592-e620-bdd1-7191171bd164",
-    "url": "https://support.microsoft.com/help/3162051"
+    "url": "https://support.microsoft.com/help/3162051",
+    "uuid_x64": [
+      "56485db1-eba1-4c3f-b2f9-9c97fc6e1957"
+    ],
+    "uuid_x86": [
+      "7b7ec474-8302-4b67-9aaa-f0f212c5bd25"
+    ]
   },
   "2647518": {
     "date": "2012-03-14",
@@ -17525,19 +17561,37 @@
     "date": "2013-01-09",
     "uuid": "f493e283-db73-82be-9952-1abf611c3573",
     "slug": "description-of-the-security-update-for-office-2013-january-9-2018-f493e283-db73-82be-9952-1abf611c3573",
-    "url": "https://support.microsoft.com/help/4011580"
+    "url": "https://support.microsoft.com/help/4011580",
+    "uuid_x64": [
+      "ebc8011d-42fa-4c0f-a721-a1058ae2f256"
+    ],
+    "uuid_x86": [
+      "5be7b76f-1340-49fd-824d-333eacc27cb2"
+    ]
   },
   "3162047": {
     "date": "2013-11-14",
     "uuid": "2bc2840b-5bd7-2def-198e-563e883dec94",
     "slug": "description-of-the-security-update-for-office-2013-november-14-2017-2bc2840b-5bd7-2def-198e-563e883dec94",
-    "url": "https://support.microsoft.com/help/3162047"
+    "url": "https://support.microsoft.com/help/3162047",
+    "uuid_x64": [
+      "fdcad7b9-5a39-4655-a4bd-16dd1b76ec6f"
+    ],
+    "uuid_x86": [
+      "05554e42-4fae-4158-b291-00629d6b04cd"
+    ]
   },
   "3178643": {
     "date": "2013-04-13",
     "uuid": "0b385587-1fc3-651a-036f-37a3501a1061",
     "slug": "description-of-the-security-update-for-office-2013-april-13-2021-kb3178643-0b385587-1fc3-651a-036f-37a3501a1061",
-    "url": "https://support.microsoft.com/help/3178643"
+    "url": "https://support.microsoft.com/help/3178643",
+    "uuid_x64": [
+      "995773b5-9599-4671-b7c0-177f5563f419"
+    ],
+    "uuid_x86": [
+      "d4510f37-49b4-4f53-ba7c-69b53431956c"
+    ]
   },
   "5002488": {
     "date": "2013-09-12",
@@ -17591,7 +17645,13 @@
     "date": "2013-12-09",
     "uuid": "53de38b1-98cb-bb4c-e920-10ec8454fede",
     "slug": "ms14-082-description-of-the-security-update-for-microsoft-office-2013-december-9-2014-53de38b1-98cb-bb4c-e920-10ec8454fede",
-    "url": "https://support.microsoft.com/help/2726958"
+    "url": "https://support.microsoft.com/help/2726958",
+    "uuid_x64": [
+      "9618bca0-b1fc-491a-ad71-a2f4720f2d10"
+    ],
+    "uuid_x86": [
+      "f1eef8f7-e7ed-4aac-93d4-1776e4c69dda"
+    ]
   },
   "2760371": {
     "date": "2014-10-14",
@@ -17621,7 +17681,13 @@
     "date": "2013-02-08",
     "uuid": "a2403f8c-f06f-3329-5e95-66bcc865e189",
     "slug": "description-of-the-security-update-for-office-2013-february-8-2022-kb3172514-a2403f8c-f06f-3329-5e95-66bcc865e189",
-    "url": "https://support.microsoft.com/help/3172514"
+    "url": "https://support.microsoft.com/help/3172514",
+    "uuid_x64": [
+      "c87442aa-7879-4d79-a2f5-dfb2fd948937"
+    ],
+    "uuid_x86": [
+      "d493d236-6d0c-4739-aac9-5ee77f9cdf68"
+    ]
   },
   "4462203": {
     "date": "2019-04-02",
@@ -17633,13 +17699,25 @@
     "date": "2013-03-14",
     "uuid": "9a38f15c-898e-4247-86a7-15b0c2d278b9",
     "slug": "description-of-the-security-update-for-office-2013-march-14-2023-kb5002198-9a38f15c-898e-4247-86a7-15b0c2d278b9",
-    "url": "https://support.microsoft.com/help/5002198"
+    "url": "https://support.microsoft.com/help/5002198",
+    "uuid_x64": [
+      "3ec94072-b987-4430-b49a-88112a0234a0"
+    ],
+    "uuid_x86": [
+      "d52fa936-2af7-46c3-99df-016f042620ae"
+    ]
   },
   "5002148": {
     "date": "2013-04-12",
     "uuid": "79e16706-a7dd-491f-ae72-2d6c6f9d5a7e",
     "slug": "description-of-the-security-update-for-office-2013-april-12-2022-kb5002148-79e16706-a7dd-491f-ae72-2d6c6f9d5a7e",
-    "url": "https://support.microsoft.com/help/5002148"
+    "url": "https://support.microsoft.com/help/5002148",
+    "uuid_x64": [
+      "7f7f79cc-1fe1-4a8a-a7f8-e82b2244aea7"
+    ],
+    "uuid_x86": [
+      "e784601f-f101-4a18-848d-3e9626008ead"
+    ]
   },
   "4022226": {
     "date": "2018-08-07",
@@ -17651,7 +17729,13 @@
     "date": "2013-08-11",
     "uuid": "335ea163-8ea5-e6ff-fa84-546a481f0a87",
     "slug": "ms15-081-description-of-the-security-update-for-office-2013-august-11-2015-335ea163-8ea5-e6ff-fa84-546a481f0a87",
-    "url": "https://support.microsoft.com/help/3039798"
+    "url": "https://support.microsoft.com/help/3039798",
+    "uuid_x64": [
+      "151ef106-d75b-4846-a81f-8f750dfd6e27"
+    ],
+    "uuid_x86": [
+      "3fc417be-d16a-462a-8a54-4b46fce3217b"
+    ]
   },
   "3114946": {
     "date": "2016-05-03",
@@ -17663,13 +17747,25 @@
     "date": "2013-03-08",
     "uuid": "5cae4eea-498b-8d9e-287f-f52d23ad7d89",
     "slug": "ms16-029-description-of-the-security-update-for-infopath-2013-march-8-2016-5cae4eea-498b-8d9e-287f-f52d23ad7d89",
-    "url": "https://support.microsoft.com/help/3114833"
+    "url": "https://support.microsoft.com/help/3114833",
+    "uuid_x64": [
+      "384ee945-50a4-44c6-b4b9-b6ef63eb9382"
+    ],
+    "uuid_x86": [
+      "fd2895d0-e15b-49d4-bb3f-56c2394a61df"
+    ]
   },
   "3054793": {
     "date": "2013-11-10",
     "uuid": "627b9f5f-e874-08cc-7ebf-417902f5ba3b",
     "slug": "ms15-116-description-of-the-security-update-for-infopath-2013-november-10-2015-627b9f5f-e874-08cc-7ebf-417902f5ba3b",
-    "url": "https://support.microsoft.com/help/3054793"
+    "url": "https://support.microsoft.com/help/3054793",
+    "uuid_x64": [
+      "7e59eb5e-82fa-4df1-9aa3-0bb01066c64b"
+    ],
+    "uuid_x86": [
+      "7a575d77-d0c7-482d-b2c7-7de4f89e55af"
+    ]
   },
   "3213536": {
     "date": "2017-09-05",
@@ -17777,13 +17873,25 @@
     "date": "2011-09-13",
     "uuid": "7b6bf967-b3d6-689e-db13-467529aab850",
     "slug": "ms11-072-description-of-the-security-update-for-office-2010-oart-dll-september-13-2011-7b6bf967-b3d6-689e-db13-467529aab850",
-    "url": "https://support.microsoft.com/help/2553091"
+    "url": "https://support.microsoft.com/help/2553091",
+    "uuid_x64": [
+      "e8b7a0b5-1350-414a-82ca-74b3a11d756b"
+    ],
+    "uuid_x86": [
+      "8534003f-d85a-4275-933c-ebd3f87cefc2"
+    ]
   },
   "2553096": {
     "date": "2011-09-13",
     "uuid": "cd017b64-c9ca-1561-7111-651c10d5581a",
     "slug": "ms11-072-description-of-the-security-update-for-office-2010-oartconv-dll-september-13-2011-cd017b64-c9ca-1561-7111-651c10d5581a",
-    "url": "https://support.microsoft.com/help/2553096"
+    "url": "https://support.microsoft.com/help/2553096",
+    "uuid_x64": [
+      "ad43b627-b2c6-4b26-beef-02bdb1c4a5fe"
+    ],
+    "uuid_x86": [
+      "9ddecc59-f32a-4bb2-8fa4-bf2a922bb1f7"
+    ]
   },
   "2553095": {
     "date": "2010-09-13",
@@ -17861,7 +17969,13 @@
     "date": "2013-05-08",
     "uuid": "64f36270-9d76-6cee-7392-1e0174d464b4",
     "slug": "description-of-the-security-update-for-infopath-2013-may-8-2018-64f36270-9d76-6cee-7392-1e0174d464b4",
-    "url": "https://support.microsoft.com/help/3162075"
+    "url": "https://support.microsoft.com/help/3162075",
+    "uuid_x64": [
+      "aa812b0d-209c-4f42-a973-7e6ca551a44d"
+    ],
+    "uuid_x86": [
+      "6b8efdc8-721f-4f24-ae0d-64e9b5b115e7"
+    ]
   },
   "4484289": {
     "date": "2020-05-05",
@@ -17873,19 +17987,31 @@
     "date": "2013-05-13",
     "uuid": "a968aeef-25b1-6800-f7c3-46526a70ca8e",
     "slug": "ms14-024-description-of-the-security-update-for-office-2013-may-13-2014-a968aeef-25b1-6800-f7c3-46526a70ca8e",
-    "url": "https://support.microsoft.com/help/2760272"
+    "url": "https://support.microsoft.com/help/2760272",
+    "uuid_x64": [
+      "3c6d70c0-6f22-424e-a98a-fd89fc622ecd"
+    ],
+    "uuid_x86": [
+      "2deb7b23-6521-4380-b605-7f61dd4872b4"
+    ]
   },
   "3039794": {
     "date": "2013-01-12",
     "uuid": "abe61764-58ac-8c26-1786-ee189c64317f",
     "slug": "ms16-004-description-of-the-security-update-for-office-2013-january-12-2016-abe61764-58ac-8c26-1786-ee189c64317f",
-    "url": "https://support.microsoft.com/help/3039794"
+    "url": "https://support.microsoft.com/help/3039794",
+    "uuid_x86": [
+      "80906c3d-91ba-4d8e-a06e-5c29e16fa2e4"
+    ]
   },
   "2880502": {
     "date": "2013-05-13",
     "uuid": "1f5248e9-94ba-3ec7-21e3-fb09491b24ab",
     "slug": "ms14-024-description-of-the-security-update-for-office-2013-may-13-2014-1f5248e9-94ba-3ec7-21e3-fb09491b24ab",
-    "url": "https://support.microsoft.com/help/2880502"
+    "url": "https://support.microsoft.com/help/2880502",
+    "uuid_x86": [
+      "4e9eb297-9dd8-44a4-855e-1fe2b716edac"
+    ]
   },
   "3172523": {
     "date": "2017-04-04",
@@ -17897,25 +18023,49 @@
     "date": "2013-11-08",
     "uuid": "555b590e-a943-436e-ada3-463e23a0f872",
     "slug": "description-of-the-security-update-for-office-2013-november-8-2022-kb3191875-555b590e-a943-436e-ada3-463e23a0f872",
-    "url": "https://support.microsoft.com/help/3191875"
+    "url": "https://support.microsoft.com/help/3191875",
+    "uuid_x64": [
+      "c12363ed-1707-459c-8794-46346e333c42"
+    ],
+    "uuid_x86": [
+      "2f53ba74-b89d-478b-8cff-95f8a5d0f2de"
+    ]
   },
   "5002477": {
     "date": "2013-09-12",
     "uuid": "5ec79599-2618-4fcc-8164-341fc841c0e6",
     "slug": "description-of-the-security-update-for-office-2013-september-12-2023-kb5002477-5ec79599-2618-4fcc-8164-341fc841c0e6",
-    "url": "https://support.microsoft.com/help/5002477"
+    "url": "https://support.microsoft.com/help/5002477",
+    "uuid_x64": [
+      "c3fefde1-cdf9-4abd-b345-37773643c5a8"
+    ],
+    "uuid_x86": [
+      "2bd622c6-65b7-4dc8-8b23-3e30d802791d"
+    ]
   },
   "5002439": {
     "date": "2013-08-08",
     "uuid": "f44d9e22-b020-496e-9f21-baa34d4f352e",
     "slug": "description-of-the-security-update-for-office-2013-august-8-2023-kb5002439-f44d9e22-b020-496e-9f21-baa34d4f352e",
-    "url": "https://support.microsoft.com/help/5002439"
+    "url": "https://support.microsoft.com/help/5002439",
+    "uuid_x64": [
+      "a1a79a2f-01a0-4b67-b7cf-fe25c2dc73ec"
+    ],
+    "uuid_x86": [
+      "66c68b71-6715-4864-bb67-385b05f9412b"
+    ]
   },
   "4462142": {
     "date": "2013-08-09",
     "uuid": "82d64dd3-7a1f-fa43-75bf-39494a6656c9",
     "slug": "description-of-the-security-update-for-office-2013-august-9-2022-kb4462142-82d64dd3-7a1f-fa43-75bf-39494a6656c9",
-    "url": "https://support.microsoft.com/help/4462142"
+    "url": "https://support.microsoft.com/help/4462142",
+    "uuid_x64": [
+      "caee175d-ab0f-4d97-a011-027ad4c0021c"
+    ],
+    "uuid_x86": [
+      "0fd50368-63d0-456c-b5d1-959d23cafc60"
+    ]
   },
   "4522242": {
     "date": "2019-10-01",
@@ -18099,7 +18249,13 @@
     "date": "2013-01-08",
     "uuid": "33fec3e2-f3e4-3247-198a-a7321f451932",
     "slug": "description-of-the-security-update-for-office-2013-january-8-2019-33fec3e2-f3e4-3247-198a-a7321f451932",
-    "url": "https://support.microsoft.com/help/3172522"
+    "url": "https://support.microsoft.com/help/3172522",
+    "uuid_x64": [
+      "a5724217-a7d1-4d74-bd6c-d62a1ece86d6"
+    ],
+    "uuid_x86": [
+      "fda15612-32c6-47b0-be68-41c17798edce"
+    ]
   },
   "4018378": {
     "date": "2018-07-03",
@@ -18111,7 +18267,13 @@
     "date": "2013-08-11",
     "uuid": "86ac393b-640d-78f4-9198-022a9cadf521",
     "slug": "ms15-081-description-of-the-security-update-for-office-2013-august-11-2015-86ac393b-640d-78f4-9198-022a9cadf521",
-    "url": "https://support.microsoft.com/help/3054816"
+    "url": "https://support.microsoft.com/help/3054816",
+    "uuid_x64": [
+      "e2e0d6e4-e5a3-49d3-9667-4a3cab93dfcb"
+    ],
+    "uuid_x86": [
+      "6035203d-1269-44ef-aba2-c8df220e1e92"
+    ]
   },
   "2889863": {
     "date": "2015-06-09",
@@ -18141,13 +18303,25 @@
     "date": "2013-07-11",
     "uuid": "1dd3337e-b415-407e-a482-c5ebabb87407",
     "slug": "description-of-the-security-update-for-office-2013-july-11-2023-kb5001952-1dd3337e-b415-407e-a482-c5ebabb87407",
-    "url": "https://support.microsoft.com/help/5001952"
+    "url": "https://support.microsoft.com/help/5001952",
+    "uuid_x64": [
+      "bab362bf-f780-4d01-adaf-f5f511cb43c7"
+    ],
+    "uuid_x86": [
+      "34ceedbc-a890-4cfa-a3bb-0cab51656237"
+    ]
   },
   "4464542": {
     "date": "2013-05-11",
     "uuid": "538d05ed-a92a-af0b-6070-d3c26231e777",
     "slug": "description-of-the-security-update-for-office-2013-may-11-2021-kb4464542-538d05ed-a92a-af0b-6070-d3c26231e777",
-    "url": "https://support.microsoft.com/help/4464542"
+    "url": "https://support.microsoft.com/help/4464542",
+    "uuid_x64": [
+      "a9109b17-929a-4c01-8eb6-27206a32e790"
+    ],
+    "uuid_x86": [
+      "34f45500-53dc-4840-9593-0ee36163a605"
+    ]
   },
   "3039720": {
     "date": "2015-10-13",
@@ -18219,7 +18393,13 @@
     "date": "2013-08-08",
     "uuid": "b2f7d43e-2786-3ca5-5a98-014c80cc8f3e",
     "slug": "description-of-the-security-update-for-onenote-2013-august-8-2023-kb4022167-b2f7d43e-2786-3ca5-5a98-014c80cc8f3e",
-    "url": "https://support.microsoft.com/help/4022167"
+    "url": "https://support.microsoft.com/help/4022167",
+    "uuid_x64": [
+      "4d044ba9-f346-48e3-b566-978d517ec64a"
+    ],
+    "uuid_x86": [
+      "03936f52-8af9-4e18-84d8-2eadc31a1afc"
+    ]
   },
   "3085565": {
     "date": "2016-07-05",
@@ -18243,13 +18423,25 @@
     "date": "2013-07-10",
     "uuid": "78732bdd-22c8-c19e-6b69-67007af59f65",
     "slug": "description-of-the-security-update-for-office-2013-july-10-2018-78732bdd-22c8-c19e-6b69-67007af59f65",
-    "url": "https://support.microsoft.com/help/4022188"
+    "url": "https://support.microsoft.com/help/4022188",
+    "uuid_x64": [
+      "ccd706c5-b50d-4a60-a7a5-7faffcb2acd0"
+    ],
+    "uuid_x86": [
+      "8bbb3e3b-25ab-4dbd-acae-e9388f7cd322"
+    ]
   },
   "4011253": {
     "date": "2013-05-08",
     "uuid": "c8e4c3cc-d88b-bd7f-e449-befaa8ebef39",
     "slug": "description-of-the-security-update-for-office-2013-may-8-2018-c8e4c3cc-d88b-bd7f-e449-befaa8ebef39",
-    "url": "https://support.microsoft.com/help/4011253"
+    "url": "https://support.microsoft.com/help/4011253",
+    "uuid_x64": [
+      "b71ff1eb-061b-4c24-844d-2299f9781ec9"
+    ],
+    "uuid_x86": [
+      "8b281059-0bd2-4a71-a000-52e14cd8c08f"
+    ]
   },
   "3054783": {
     "date": "2015-06-09",
@@ -18261,13 +18453,25 @@
     "date": "2013-07-10",
     "uuid": "a4a9c8d5-2281-d818-2b3d-7adb1fbd387b",
     "slug": "description-of-the-security-update-for-office-2013-july-10-2018-a4a9c8d5-2281-d818-2b3d-7adb1fbd387b",
-    "url": "https://support.microsoft.com/help/4022189"
+    "url": "https://support.microsoft.com/help/4022189",
+    "uuid_x64": [
+      "ca3251cb-fc7b-439e-97eb-36a325c5f92b"
+    ],
+    "uuid_x86": [
+      "9a9be884-7507-41a6-b4cd-539528c4dbf3"
+    ]
   },
   "4011254": {
     "date": "2013-05-08",
     "uuid": "6c584c9b-1e63-7a28-ec1b-161b9b92735f",
     "slug": "description-of-the-security-update-for-office-2013-may-8-2018-6c584c9b-1e63-7a28-ec1b-161b9b92735f",
-    "url": "https://support.microsoft.com/help/4011254"
+    "url": "https://support.microsoft.com/help/4011254",
+    "uuid_x64": [
+      "091f2ee1-af8a-4fc8-bbaf-94d2c5534c43"
+    ],
+    "uuid_x86": [
+      "0f8f9b69-90b7-4a3d-bfc2-d1989e81ad6a"
+    ]
   },
   "4475562": {
     "date": "2019-09-03",
@@ -18279,13 +18483,25 @@
     "date": "2013-09-14",
     "uuid": "c0eccc0b-46e5-6a39-ef33-2b88657e1bf5",
     "slug": "description-of-the-security-update-for-office-2013-september-14-2021-kb4484108-c0eccc0b-46e5-6a39-ef33-2b88657e1bf5",
-    "url": "https://support.microsoft.com/help/4484108"
+    "url": "https://support.microsoft.com/help/4484108",
+    "uuid_x64": [
+      "0ac93fea-4a8d-4956-95ab-da96d9a73d80"
+    ],
+    "uuid_x86": [
+      "766d3d19-665a-4019-ad05-856274f8fe4d"
+    ]
   },
   "4018375": {
     "date": "2013-07-09",
     "uuid": "46d730c5-1ec5-fe29-ea88-4c0f978a2fe4",
     "slug": "description-of-the-security-update-for-office-2013-july-9-2019-46d730c5-1ec5-fe29-ea88-4c0f978a2fe4",
-    "url": "https://support.microsoft.com/help/4018375"
+    "url": "https://support.microsoft.com/help/4018375",
+    "uuid_x64": [
+      "0cadba9d-795d-4c68-a941-33bd0f4167f4"
+    ],
+    "uuid_x86": [
+      "158c74f0-a837-4cb5-8e7e-f8f24ce280c2"
+    ]
   },
   "3039778": {
     "date": "2015-10-13",
@@ -18297,7 +18513,13 @@
     "date": "2016-07-09",
     "uuid": "806081ae-e012-0324-9a3f-5eebdc65603e",
     "slug": "description-of-the-security-update-for-office-2016-july-9-2019-806081ae-e012-0324-9a3f-5eebdc65603e",
-    "url": "https://support.microsoft.com/help/4464534"
+    "url": "https://support.microsoft.com/help/4464534",
+    "uuid_x64": [
+      "d74299bc-69fe-4d3a-82f6-1c03a287aab8"
+    ],
+    "uuid_x86": [
+      "baf86212-c63b-4693-a25d-8305b9c4c15e"
+    ]
   },
   "2964736": {
     "date": "2012-06-10",
@@ -18321,13 +18543,22 @@
     "date": "2013-03-08",
     "uuid": "a86aa888-552a-ace5-2909-15108f0a8160",
     "slug": "ms16-029-description-of-the-security-update-for-office-2013-march-8-2016-a86aa888-552a-ace5-2909-15108f0a8160",
-    "url": "https://support.microsoft.com/help/3039746"
+    "url": "https://support.microsoft.com/help/3039746",
+    "uuid_x86": [
+      "ff846b95-64c8-46e5-9606-662e3c016db0"
+    ]
   },
   "2910941": {
     "date": "2013-02-10",
     "uuid": "94cec574-0777-d92c-d0fb-359bf1b899c3",
     "slug": "ms15-013-description-of-the-security-update-for-microsoft-office-2013-february-10-2015-94cec574-0777-d92c-d0fb-359bf1b899c3",
-    "url": "https://support.microsoft.com/help/2910941"
+    "url": "https://support.microsoft.com/help/2910941",
+    "uuid_x64": [
+      "d984e1a9-a28f-4039-ba6b-3602c05ecd7b"
+    ],
+    "uuid_x86": [
+      "d360af24-395c-4741-aa59-ddd1b91a806f"
+    ]
   },
   "4092455": {
     "date": "2019-03-05",
@@ -18339,7 +18570,13 @@
     "date": "2013-07-11",
     "uuid": "728d1416-b370-58fa-e164-7551d61fef0b",
     "slug": "description-of-the-security-update-for-office-2013-july-11-2023-kb4464506-728d1416-b370-58fa-e164-7551d61fef0b",
-    "url": "https://support.microsoft.com/help/4464506"
+    "url": "https://support.microsoft.com/help/4464506",
+    "uuid_x64": [
+      "66531a73-2a9c-47a1-9d59-455c66eb2385"
+    ],
+    "uuid_x86": [
+      "21dadf9e-e356-49b2-901a-49b7c05b7795"
+    ]
   },
   "3115404": {
     "date": "2016-08-02",
@@ -18387,19 +18624,37 @@
     "date": "2016-03-14",
     "uuid": "7602041d-c2e5-4ba2-af44-3e55dbbd2fc7",
     "slug": "description-of-the-security-update-for-office-2016-march-14-2023-kb5002197-7602041d-c2e5-4ba2-af44-3e55dbbd2fc7",
-    "url": "https://support.microsoft.com/help/5002197"
+    "url": "https://support.microsoft.com/help/5002197",
+    "uuid_x64": [
+      "70ffe0f6-bf6f-4c14-a351-86e8c78dd44f"
+    ],
+    "uuid_x86": [
+      "08e91e46-f4ed-4b90-99c6-6c12012f5d1f"
+    ]
   },
   "5002143": {
     "date": "2016-04-12",
     "uuid": "fc2032e9-b064-457e-90ee-c1770737c7cd",
     "slug": "description-of-the-security-update-for-office-2016-april-12-2022-kb5002143-fc2032e9-b064-457e-90ee-c1770737c7cd",
-    "url": "https://support.microsoft.com/help/5002143"
+    "url": "https://support.microsoft.com/help/5002143",
+    "uuid_x64": [
+      "639c5809-9d51-4059-9e64-f5152a317d5a"
+    ],
+    "uuid_x86": [
+      "650bf14b-6d4a-423e-8e32-465448d2e669"
+    ]
   },
   "3085538": {
     "date": "2016-10-13",
     "uuid": "bc431b3f-8935-55e2-1135-e335191bec84",
     "slug": "ms15-081-description-of-the-security-update-for-office-2016-october-13-2015-bc431b3f-8935-55e2-1135-e335191bec84",
-    "url": "https://support.microsoft.com/help/3085538"
+    "url": "https://support.microsoft.com/help/3085538",
+    "uuid_x64": [
+      "69500f2f-aec8-47ae-8133-bced4c2f62af"
+    ],
+    "uuid_x86": [
+      "9588214a-3a06-4b11-bbe2-df605d2127fc"
+    ]
   },
   "3191929": {
     "date": "2017-06-06",
@@ -18423,7 +18678,10 @@
     "date": "2016-01-12",
     "uuid": "d8691423-609c-9739-5d8c-9c2df9bbff6c",
     "slug": "ms16-004-description-of-the-security-update-for-office-2016-january-12-2016-d8691423-609c-9739-5d8c-9c2df9bbff6c",
-    "url": "https://support.microsoft.com/help/2920727"
+    "url": "https://support.microsoft.com/help/2920727",
+    "uuid_x86": [
+      "0ff3c0f4-9033-4cb0-8bdd-206e882c66a8"
+    ]
   },
   "3178666": {
     "date": "2017-04-04",
@@ -18435,13 +18693,25 @@
     "date": "2016-11-08",
     "uuid": "1839c985-1e3c-d131-5c51-19c81cd1eb40",
     "slug": "description-of-the-security-update-for-office-2016-november-8-2022-kb3191869-1839c985-1e3c-d131-5c51-19c81cd1eb40",
-    "url": "https://support.microsoft.com/help/3191869"
+    "url": "https://support.microsoft.com/help/3191869",
+    "uuid_x64": [
+      "06351195-d8ea-467e-a4f0-9db0128723d3"
+    ],
+    "uuid_x86": [
+      "aca465f6-096b-41ce-9625-620b891f0518"
+    ]
   },
   "5002620": {
     "date": "2016-07-09",
     "uuid": "6b34a888-85a3-4a7d-8219-480ff12b82fe",
     "slug": "description-of-the-security-update-for-office-2016-july-9-2024-kb5002620-6b34a888-85a3-4a7d-8219-480ff12b82fe",
-    "url": "https://support.microsoft.com/help/5002620"
+    "url": "https://support.microsoft.com/help/5002620",
+    "uuid_x64": [
+      "3f1f0fd9-3070-4c75-baca-5eb61ed3f5d5"
+    ],
+    "uuid_x86": [
+      "033ac3db-a5ca-4a34-816b-f6e21c710048"
+    ]
   },
   "2544641": {
     "date": "2011-10-11",
@@ -18519,13 +18789,25 @@
     "date": "2013-08-08",
     "uuid": "7a38877a-ee60-4206-8380-188110e94925",
     "slug": "description-of-the-security-update-for-project-2013-august-8-2023-kb4484489-7a38877a-ee60-4206-8380-188110e94925",
-    "url": "https://support.microsoft.com/help/4484489"
+    "url": "https://support.microsoft.com/help/4484489",
+    "uuid_x64": [
+      "af60012c-42f4-40c0-b9d7-63943f0ef41a"
+    ],
+    "uuid_x86": [
+      "fa6dce32-accf-4d47-b1ff-803e629f8ac8"
+    ]
   },
   "4484450": {
     "date": "2013-07-14",
     "uuid": "c4305167-2582-4438-3a5c-ab4cf3d48bd8",
     "slug": "description-of-the-security-update-for-project-2013-july-14-2020-c4305167-2582-4438-3a5c-ab4cf3d48bd8",
-    "url": "https://support.microsoft.com/help/4484450"
+    "url": "https://support.microsoft.com/help/4484450",
+    "uuid_x64": [
+      "01fe227d-9734-4646-acfd-05ffca051ff3"
+    ],
+    "uuid_x86": [
+      "f3ec1af2-69e9-47b4-afe9-b9efe8f969d9"
+    ]
   },
   "4011677": {
     "date": "2019-05-07",
@@ -18537,7 +18819,13 @@
     "date": "2013-05-13",
     "uuid": "73d86f64-7592-19e9-e7a2-57141d101103",
     "slug": "ms14-023-description-of-the-security-update-for-office-proofing-tools-2013-may-13-2014-73d86f64-7592-19e9-e7a2-57141d101103",
-    "url": "https://support.microsoft.com/help/2880463"
+    "url": "https://support.microsoft.com/help/2880463",
+    "uuid_x64": [
+      "248c4c0e-c760-40ff-a8d8-c4ae26d06edb"
+    ],
+    "uuid_x86": [
+      "8ae9cf7c-658c-4b4e-82d6-7180fa911fcb"
+    ]
   },
   "3023049": {
     "date": "2016-06-07",
@@ -18555,13 +18843,25 @@
     "date": "2013-08-08",
     "uuid": "bcc985b4-c5a6-4784-895b-b1c94809fec6",
     "slug": "description-of-the-security-update-for-publisher-2013-august-8-2023-kb5002391-bcc985b4-c5a6-4784-895b-b1c94809fec6",
-    "url": "https://support.microsoft.com/help/5002391"
+    "url": "https://support.microsoft.com/help/5002391",
+    "uuid_x64": [
+      "c23f98a3-5ca0-4ed4-bdda-1b96923c8900"
+    ],
+    "uuid_x86": [
+      "b4b3e1e3-34e3-4044-b19c-d0cd93ffaec8"
+    ]
   },
   "5002213": {
     "date": "2013-04-11",
     "uuid": "16536d3e-c059-483e-92d5-d84e5ab35d6b",
     "slug": "description-of-the-security-update-for-publisher-2013-april-11-2023-kb5002213-16536d3e-c059-483e-92d5-d84e5ab35d6b",
-    "url": "https://support.microsoft.com/help/5002213"
+    "url": "https://support.microsoft.com/help/5002213",
+    "uuid_x64": [
+      "e433a8cf-34f5-4dba-a6fb-377f57a10cf0"
+    ],
+    "uuid_x86": [
+      "4d76578f-cafa-4799-b699-934034c98d3d"
+    ]
   },
   "3172471": {
     "date": "2018-03-06",
@@ -18573,7 +18873,13 @@
     "date": "2013-07-11",
     "uuid": "22a31bd9-f8e8-4db9-8368-853b5fb396ad",
     "slug": "description-of-the-security-update-for-office-2013-july-11-2023-kb5002069-22a31bd9-f8e8-4db9-8368-853b5fb396ad",
-    "url": "https://support.microsoft.com/help/5002069"
+    "url": "https://support.microsoft.com/help/5002069",
+    "uuid_x64": [
+      "f764f655-ef81-4868-b01b-0699e6bb5a8b"
+    ],
+    "uuid_x86": [
+      "4b7b64d3-d5eb-4611-a387-a164d70ca44f"
+    ]
   },
   "5001969": {
     "date": "2021-12-01",
@@ -18678,7 +18984,13 @@
     "date": "2013-10-12",
     "uuid": "db221ecf-83a9-2546-9003-058814078bc1",
     "slug": "description-of-the-security-update-for-office-2013-october-12-2021-kb4018332-db221ecf-83a9-2546-9003-058814078bc1",
-    "url": "https://support.microsoft.com/help/4018332"
+    "url": "https://support.microsoft.com/help/4018332",
+    "uuid_x64": [
+      "f9aee290-aafc-4d15-8afb-85758db11664"
+    ],
+    "uuid_x86": [
+      "fb7d351b-ce1f-4836-9b10-e60d9663a89d"
+    ]
   },
   "4011155": {
     "date": "2018-08-07",
@@ -18792,13 +19104,25 @@
     "date": "2016-02-13",
     "uuid": "6a886179-73ca-4ed9-bbe3-2883cb235751",
     "slug": "description-of-the-security-update-for-office-2016-february-13-2024-kb5002519-6a886179-73ca-4ed9-bbe3-2883cb235751",
-    "url": "https://support.microsoft.com/help/5002519"
+    "url": "https://support.microsoft.com/help/5002519",
+    "uuid_x64": [
+      "eafd2057-5aa6-4e24-937d-b0c8f4f8636e"
+    ],
+    "uuid_x86": [
+      "0bdf9d9f-8721-4cc0-abee-d382b7462463"
+    ]
   },
   "5002100": {
     "date": "2016-09-12",
     "uuid": "2965dcfd-8ecd-4104-8265-9ccff9a91d60",
     "slug": "description-of-the-security-update-for-office-2016-september-12-2023-kb5002100-2965dcfd-8ecd-4104-8265-9ccff9a91d60",
-    "url": "https://support.microsoft.com/help/5002100"
+    "url": "https://support.microsoft.com/help/5002100",
+    "uuid_x64": [
+      "d268d6ac-3a9e-4491-856d-6fce434798d5"
+    ],
+    "uuid_x86": [
+      "3165a6a3-cf72-41d1-8e9c-7a3627f7835e"
+    ]
   },
   "4022133": {
     "date": "2018-05-01",
@@ -18810,13 +19134,25 @@
     "date": "2016-08-09",
     "uuid": "7f31741d-9109-c2b3-8cd6-5286e316f987",
     "slug": "description-of-the-security-update-for-office-2016-august-9-2022-kb4462148-7f31741d-9109-c2b3-8cd6-5286e316f987",
-    "url": "https://support.microsoft.com/help/4462148"
+    "url": "https://support.microsoft.com/help/4462148",
+    "uuid_x64": [
+      "7889c843-3968-47e9-900c-c92bb3ca9905"
+    ],
+    "uuid_x86": [
+      "bd23d7a2-aefb-47d2-bdc1-d9fc3a92e340"
+    ]
   },
   "4022162": {
     "date": "2016-01-08",
     "uuid": "713f6a4a-f170-786a-d4a8-bcb6dd96080e",
     "slug": "description-of-the-security-update-for-office-2016-january-8-2019-713f6a4a-f170-786a-d4a8-bcb6dd96080e",
-    "url": "https://support.microsoft.com/help/4022162"
+    "url": "https://support.microsoft.com/help/4022162",
+    "uuid_x64": [
+      "d8ed371c-d7db-402d-9b58-0360295e0d50"
+    ],
+    "uuid_x86": [
+      "c2d1cb7f-5171-4919-9026-55e2c2fdcd0b"
+    ]
   },
   "4022193": {
     "date": "2018-06-05",
@@ -18840,19 +19176,37 @@
     "date": "2016-07-11",
     "uuid": "c3dcd1d0-55ce-62fa-e27e-30a5f60acc8a",
     "slug": "description-of-the-security-update-for-office-2016-july-11-2023-kb4493154-c3dcd1d0-55ce-62fa-e27e-30a5f60acc8a",
-    "url": "https://support.microsoft.com/help/4493154"
+    "url": "https://support.microsoft.com/help/4493154",
+    "uuid_x64": [
+      "ade030bc-0165-42e1-b6b8-6baecfc2712c"
+    ],
+    "uuid_x86": [
+      "ab59f6f2-2c4c-4570-9834-b620fa7fbd94"
+    ]
   },
   "4011628": {
     "date": "2016-04-10",
     "uuid": "e2353eff-fbea-d551-19e1-1836adf7b57d",
     "slug": "description-of-the-security-update-for-office-2016-april-10-2018-e2353eff-fbea-d551-19e1-1836adf7b57d",
-    "url": "https://support.microsoft.com/help/4011628"
+    "url": "https://support.microsoft.com/help/4011628",
+    "uuid_x64": [
+      "5de6218a-2b59-4358-bcc4-2ee58f35f398"
+    ],
+    "uuid_x86": [
+      "8bd69176-137e-4248-8d5d-58ccf29250b3"
+    ]
   },
   "4484434": {
     "date": "2016-08-08",
     "uuid": "c169179a-059a-1aad-9ba4-72e8cc0e0169",
     "slug": "description-of-the-security-update-for-onenote-2016-august-8-2023-kb4484434-c169179a-059a-1aad-9ba4-72e8cc0e0169",
-    "url": "https://support.microsoft.com/help/4484434"
+    "url": "https://support.microsoft.com/help/4484434",
+    "uuid_x64": [
+      "83cef684-5675-44df-a28d-edaafe3f07ab"
+    ],
+    "uuid_x86": [
+      "6b6f2810-fda9-485f-ae01-dbfc3d9b246c"
+    ]
   },
   "2977292": {
     "date": "2014-10-14",
@@ -18864,19 +19218,37 @@
     "date": "2013-01-11",
     "uuid": "27880644-9830-c053-7e5f-bcf1241b6d9c",
     "slug": "description-of-the-security-update-for-office-2013-january-11-2022-kb4462205-27880644-9830-c053-7e5f-bcf1241b6d9c",
-    "url": "https://support.microsoft.com/help/4462205"
+    "url": "https://support.microsoft.com/help/4462205",
+    "uuid_x64": [
+      "81f09385-e843-4c93-941b-839e89abab75"
+    ],
+    "uuid_x86": [
+      "33bbea2e-d1f9-4627-89f5-7551a1167002"
+    ]
   },
   "5002121": {
     "date": "2013-07-12",
     "uuid": "0fbb672a-ae65-4646-a059-0c3e83edc458",
     "slug": "description-of-the-security-update-for-office-2013-july-12-2022-kb5002121-0fbb672a-ae65-4646-a059-0c3e83edc458",
-    "url": "https://support.microsoft.com/help/5002121"
+    "url": "https://support.microsoft.com/help/5002121",
+    "uuid_x64": [
+      "3e55da2c-8cda-46f2-8dd1-0ab36389bc6a"
+    ],
+    "uuid_x86": [
+      "e9b412f9-0aa0-4c79-9000-031d415fdb86"
+    ]
   },
   "4486726": {
     "date": "2013-12-14",
     "uuid": "7683ff6f-25fe-55a3-c895-68264d6c4543",
     "slug": "description-of-the-security-update-for-office-2013-december-14-2021-kb4486726-7683ff6f-25fe-55a3-c895-68264d6c4543",
-    "url": "https://support.microsoft.com/help/4486726"
+    "url": "https://support.microsoft.com/help/4486726",
+    "uuid_x64": [
+      "f7078aae-7fd6-4631-8e5a-2060dfd35c3f"
+    ],
+    "uuid_x86": [
+      "4d685812-0e13-4522-a1ce-3cdb9e2efcc9"
+    ]
   },
   "3054828": {
     "date": "2015-07-14",
@@ -19194,13 +19566,25 @@
     "date": "2016-01-11",
     "uuid": "aca009ee-b061-4a46-91c8-d30f5315a54a",
     "slug": "description-of-the-security-update-for-office-2016-january-11-2022-kb5002115-aca009ee-b061-4a46-91c8-d30f5315a54a",
-    "url": "https://support.microsoft.com/help/5002115"
+    "url": "https://support.microsoft.com/help/5002115",
+    "uuid_x64": [
+      "1ce31df8-5ff8-4633-b9da-54c6e3e78fdd"
+    ],
+    "uuid_x86": [
+      "47ba916c-fb82-4824-9001-5f8575ba47d1"
+    ]
   },
   "5002099": {
     "date": "2016-12-14",
     "uuid": "10670400-427f-4819-8de6-abd11e73100b",
     "slug": "description-of-the-security-update-for-office-2016-december-14-2021-kb5002099-10670400-427f-4819-8de6-abd11e73100b",
-    "url": "https://support.microsoft.com/help/5002099"
+    "url": "https://support.microsoft.com/help/5002099",
+    "uuid_x64": [
+      "60b8b06a-f34c-4320-820e-7d3af46002ef"
+    ],
+    "uuid_x86": [
+      "e818d4c4-5e99-4cd7-abcf-eb4022179e57"
+    ]
   },
   "4011259": {
     "date": "2017-11-07",
@@ -19212,19 +19596,37 @@
     "date": "2016-04-10",
     "uuid": "509f0a58-33bd-d6e3-940d-e40cfb28f73b",
     "slug": "description-of-the-security-update-for-office-2016-april-10-2018-509f0a58-33bd-d6e3-940d-e40cfb28f73b",
-    "url": "https://support.microsoft.com/help/4018319"
+    "url": "https://support.microsoft.com/help/4018319",
+    "uuid_x64": [
+      "6764d280-e5a6-4b44-8d1b-2cee2cbce30e"
+    ],
+    "uuid_x86": [
+      "ac672924-5dd2-4506-ae5b-6cc1473fc73a"
+    ]
   },
   "4011095": {
     "date": "2016-12-12",
     "uuid": "e99a5590-2e11-bd39-ca5c-0d76c7d878cf",
     "slug": "description-of-the-security-update-for-office-2016-december-12-2017-e99a5590-2e11-bd39-ca5c-0d76c7d878cf",
-    "url": "https://support.microsoft.com/help/4011095"
+    "url": "https://support.microsoft.com/help/4011095",
+    "uuid_x64": [
+      "b152066e-653b-4f0f-81a9-9862a40e229c"
+    ],
+    "uuid_x86": [
+      "e0c6b212-3c54-486a-b45b-0a6a8a254908"
+    ]
   },
   "3213551": {
     "date": "2016-09-12",
     "uuid": "4811230a-4559-21ac-c0ad-55686262ff21",
     "slug": "description-of-the-security-update-for-office-2016-september-12-2017-4811230a-4559-21ac-c0ad-55686262ff21",
-    "url": "https://support.microsoft.com/help/3213551"
+    "url": "https://support.microsoft.com/help/3213551",
+    "uuid_x64": [
+      "e9e7e31d-06cb-4d85-8457-3a3914b42b90"
+    ],
+    "uuid_x86": [
+      "1e822860-4b56-419b-a677-854ef699e038"
+    ]
   },
   "4011634": {
     "date": "2018-05-01",
@@ -19242,13 +19644,25 @@
     "date": "2016-01-09",
     "uuid": "c4b9ae60-ddc3-7b34-5a0c-160e31cf7efb",
     "slug": "description-of-the-security-update-for-office-2016-january-9-2018-c4b9ae60-ddc3-7b34-5a0c-160e31cf7efb",
-    "url": "https://support.microsoft.com/help/4011574"
+    "url": "https://support.microsoft.com/help/4011574",
+    "uuid_x64": [
+      "79f7b3b7-dd41-40e6-993f-eb5bcab2482b"
+    ],
+    "uuid_x86": [
+      "3f23889e-6a30-41ed-981b-c61eeca84d01"
+    ]
   },
   "4011262": {
     "date": "2016-11-14",
     "uuid": "cc641811-4167-7f5f-84dc-22d444057c87",
     "slug": "description-of-the-security-update-for-office-2016-november-14-2017-cc641811-4167-7f5f-84dc-22d444057c87",
-    "url": "https://support.microsoft.com/help/4011262"
+    "url": "https://support.microsoft.com/help/4011262",
+    "uuid_x64": [
+      "3169fa39-8584-4bdc-bd04-039edf65a13c"
+    ],
+    "uuid_x86": [
+      "ffb9f23f-374c-42d0-8d84-512ecae597b9"
+    ]
   },
   "5002643": {
     "date": "2016-10-08",
@@ -19284,7 +19698,13 @@
     "date": "2016-02-08",
     "uuid": "8754919a-f2c7-18ec-f746-a20500d85819",
     "slug": "description-of-the-security-update-for-office-2016-february-8-2022-kb3118335-8754919a-f2c7-18ec-f746-a20500d85819",
-    "url": "https://support.microsoft.com/help/3118335"
+    "url": "https://support.microsoft.com/help/3118335",
+    "uuid_x64": [
+      "c5e5a2ec-4e80-4ca3-af38-28cd4f55cf85"
+    ],
+    "uuid_x86": [
+      "15da8526-0247-4df0-8d6c-dc72912f2eca"
+    ]
   },
   "5002636": {
     "date": "2024-09-03",
@@ -19296,37 +19716,73 @@
     "date": "2016-08-13",
     "uuid": "c3a98ccb-8c3c-4932-a70a-9c743bf470fa",
     "slug": "description-of-the-security-update-for-office-2016-august-13-2024-kb5002625-c3a98ccb-8c3c-4932-a70a-9c743bf470fa",
-    "url": "https://support.microsoft.com/help/5002625"
+    "url": "https://support.microsoft.com/help/5002625",
+    "uuid_x64": [
+      "0ae7039e-7436-4da1-b6c7-b4ed2e977ced"
+    ],
+    "uuid_x86": [
+      "da9c9059-330e-423e-b4e1-0c3c6108f708"
+    ]
   },
   "5002467": {
     "date": "2016-02-13",
     "uuid": "f6586f8b-dc91-4925-be6c-a35c99ff2e3f",
     "slug": "description-of-the-security-update-for-office-2016-february-13-2024-kb5002467-f6586f8b-dc91-4925-be6c-a35c99ff2e3f",
-    "url": "https://support.microsoft.com/help/5002467"
+    "url": "https://support.microsoft.com/help/5002467",
+    "uuid_x64": [
+      "fcbba311-3538-41b9-8e7a-18b956e8d639"
+    ],
+    "uuid_x86": [
+      "4e5c8642-bc0f-4844-9e8c-8536474f8ba5"
+    ]
   },
   "5002522": {
     "date": "2016-02-13",
     "uuid": "b7a95d35-6f2b-4125-ba80-750c16790283",
     "slug": "description-of-the-security-update-for-office-2016-february-13-2024-kb5002522-b7a95d35-6f2b-4125-ba80-750c16790283",
-    "url": "https://support.microsoft.com/help/5002522"
+    "url": "https://support.microsoft.com/help/5002522",
+    "uuid_x64": [
+      "83922829-be65-4548-a742-81487e1b27e3"
+    ],
+    "uuid_x86": [
+      "ff801e68-9809-40ac-a68f-3bd3587a9644"
+    ]
   },
   "5002498": {
     "date": "2016-09-12",
     "uuid": "718ee6f9-6f7b-410e-a32f-65548ebe233a",
     "slug": "description-of-the-security-update-for-office-2016-september-12-2023-kb5002498-718ee6f9-6f7b-410e-a32f-65548ebe233a",
-    "url": "https://support.microsoft.com/help/5002498"
+    "url": "https://support.microsoft.com/help/5002498",
+    "uuid_x64": [
+      "22da320e-e6e5-42c3-9844-09fc135246ab"
+    ],
+    "uuid_x86": [
+      "531c5576-e0bb-4755-9ead-d69759d8c57c"
+    ]
   },
   "5002469": {
     "date": "2016-02-13",
     "uuid": "57e21cce-8ab3-4c98-baeb-5e0e0b065215",
     "slug": "description-of-the-security-update-for-office-2016-february-13-2024-kb5002469-57e21cce-8ab3-4c98-baeb-5e0e0b065215",
-    "url": "https://support.microsoft.com/help/5002469"
+    "url": "https://support.microsoft.com/help/5002469",
+    "uuid_x64": [
+      "3ab195cd-b918-4178-9efe-812dadcac3ea"
+    ],
+    "uuid_x86": [
+      "264c3f69-f153-40c4-8aa5-df43800074f3"
+    ]
   },
   "5002026": {
     "date": "2016-10-11",
     "uuid": "37b9c5fc-75f3-4996-8663-473bf2aa46ba",
     "slug": "description-of-the-security-update-for-office-2016-october-11-2022-kb5002026-37b9c5fc-75f3-4996-8663-473bf2aa46ba",
-    "url": "https://support.microsoft.com/help/5002026"
+    "url": "https://support.microsoft.com/help/5002026",
+    "uuid_x64": [
+      "c0a21780-8d0b-4ddc-a4f4-829980a71ca8"
+    ],
+    "uuid_x86": [
+      "4c94d9f4-6e3c-4428-9b44-62dfebfe2b73"
+    ]
   },
   "4484395": {
     "date": "2020-09-01",
@@ -19338,13 +19794,25 @@
     "date": "2016-08-13",
     "uuid": "81979cea-b5ac-451d-84fb-3305c6050217",
     "slug": "description-of-the-security-update-for-office-2016-august-13-2024-kb5002570-81979cea-b5ac-451d-84fb-3305c6050217",
-    "url": "https://support.microsoft.com/help/5002570"
+    "url": "https://support.microsoft.com/help/5002570",
+    "uuid_x64": [
+      "354cfc5f-1589-467e-9812-38729f456fa6"
+    ],
+    "uuid_x86": [
+      "d2786e21-134f-4894-995d-62fb09d5cec8"
+    ]
   },
   "3115419": {
     "date": "2016-08-09",
     "uuid": "8ab65334-222e-cd48-e11c-9e4d46d0cc80",
     "slug": "ms16-099-description-of-the-security-update-for-onenote-2016-august-9-2016-8ab65334-222e-cd48-e11c-9e4d46d0cc80",
-    "url": "https://support.microsoft.com/help/3115419"
+    "url": "https://support.microsoft.com/help/3115419",
+    "uuid_x64": [
+      "9572ffd6-54c2-40ab-8880-50badd647e9a"
+    ],
+    "uuid_x86": [
+      "f3424ee9-62da-45dc-81a0-4bf633b0c67a"
+    ]
   },
   "3114524": {
     "date": "2021-10-05",
@@ -19356,7 +19824,13 @@
     "date": "2016-05-08",
     "uuid": "fb15e4ff-2dc5-0f08-10dc-ee44a829660c",
     "slug": "description-of-the-security-update-for-office-2016-may-8-2018-fb15e4ff-2dc5-0f08-10dc-ee44a829660c",
-    "url": "https://support.microsoft.com/help/4011237"
+    "url": "https://support.microsoft.com/help/4011237",
+    "uuid_x64": [
+      "6e8191f0-b535-4db3-9c35-210e1b2e89c5"
+    ],
+    "uuid_x86": [
+      "0cdd2f48-b793-488d-8ccb-b73c76bcc945"
+    ]
   },
   "4032254": {
     "date": "2019-08-06",
@@ -19368,7 +19842,13 @@
     "date": "2016-07-10",
     "uuid": "249ed079-d1b1-1ca7-1d19-0a14437456fd",
     "slug": "description-of-the-security-update-for-office-2016-july-10-2018-249ed079-d1b1-1ca7-1d19-0a14437456fd",
-    "url": "https://support.microsoft.com/help/4022172"
+    "url": "https://support.microsoft.com/help/4022172",
+    "uuid_x64": [
+      "d5811a81-ba21-4f52-9129-cfb8e3bfe3ff"
+    ],
+    "uuid_x86": [
+      "2bc908dd-c51d-432d-b317-0a3bb796b966"
+    ]
   },
   "4475580": {
     "date": "2019-09-03",
@@ -19380,7 +19860,13 @@
     "date": "2016-09-14",
     "uuid": "de2570a1-0fb2-a619-4930-f8836f4ebca2",
     "slug": "description-of-the-security-update-for-office-2016-september-14-2021-kb4484103-de2570a1-0fb2-a619-4930-f8836f4ebca2",
-    "url": "https://support.microsoft.com/help/4484103"
+    "url": "https://support.microsoft.com/help/4484103",
+    "uuid_x64": [
+      "51aa3e7c-cc32-47c5-82a5-b891115ec8db"
+    ],
+    "uuid_x86": [
+      "349f5d81-18b8-41ed-9226-456bc378af00"
+    ]
   },
   "2920724": {
     "date": "2015-12-08",
@@ -19392,13 +19878,22 @@
     "date": "2016-03-08",
     "uuid": "715caa46-0d84-ec01-88df-3b4b0026861b",
     "slug": "ms16-029-description-of-the-security-update-for-office-2016-march-8-2016-715caa46-0d84-ec01-88df-3b4b0026861b",
-    "url": "https://support.microsoft.com/help/3114690"
+    "url": "https://support.microsoft.com/help/3114690",
+    "uuid_x86": [
+      "7bee0675-518c-4723-9b1f-7402077ba93b"
+    ]
   },
   "4475581": {
     "date": "2016-07-11",
     "uuid": "b2165ab9-4c60-bdae-9cc7-11514890daa7",
     "slug": "description-of-the-security-update-for-office-2016-july-11-2023-kb4475581-b2165ab9-4c60-bdae-9cc7-11514890daa7",
-    "url": "https://support.microsoft.com/help/4475581"
+    "url": "https://support.microsoft.com/help/4475581",
+    "uuid_x64": [
+      "3ddcd4b7-56be-4383-8c08-9d0e4d66c5d0"
+    ],
+    "uuid_x86": [
+      "cc9cc911-3788-4f8b-967f-2209825d514a"
+    ]
   },
   "3115407": {
     "date": "2016-08-02",
@@ -19458,13 +19953,25 @@
     "date": "2016-08-13",
     "uuid": "8a993125-0341-49f9-aa20-ef56f66703bd",
     "slug": "description-of-the-security-update-for-project-2016-august-13-2024-kb5002561-8a993125-0341-49f9-aa20-ef56f66703bd",
-    "url": "https://support.microsoft.com/help/5002561"
+    "url": "https://support.microsoft.com/help/5002561",
+    "uuid_x64": [
+      "6f72a9d8-28d1-4e66-9137-82c84f1a6c81"
+    ],
+    "uuid_x86": [
+      "0759bfd0-ea64-4cf0-8971-e1d09a08cd9f"
+    ]
   },
   "5002328": {
     "date": "2016-08-08",
     "uuid": "3ab3caec-be04-4ea4-b6ed-0655e8dd268f",
     "slug": "description-of-the-security-update-for-project-2016-august-8-2023-kb5002328-3ab3caec-be04-4ea4-b6ed-0655e8dd268f",
-    "url": "https://support.microsoft.com/help/5002328"
+    "url": "https://support.microsoft.com/help/5002328",
+    "uuid_x64": [
+      "15c57df3-7579-4fce-a336-06d3cdec911a"
+    ],
+    "uuid_x86": [
+      "eaf6d9a3-58e3-45ee-a549-a043908f0f7a"
+    ]
   },
   "4484104": {
     "date": "2022-06-07",
@@ -19476,25 +19983,49 @@
     "date": "2016-09-10",
     "uuid": "e70c418d-0d92-4879-b6ee-b01dd29ddcc7",
     "slug": "description-of-the-security-update-for-publisher-2016-september-10-2024-kb5002566-e70c418d-0d92-4879-b6ee-b01dd29ddcc7",
-    "url": "https://support.microsoft.com/help/5002566"
+    "url": "https://support.microsoft.com/help/5002566",
+    "uuid_x64": [
+      "e02e3a30-058a-401f-bae0-fbdcc5b1ad2c"
+    ],
+    "uuid_x86": [
+      "138a6b2c-6561-406c-aedd-4e3e9a5e53e1"
+    ]
   },
   "5002492": {
     "date": "2016-02-13",
     "uuid": "77452d76-4f31-4eab-844e-bc3bc3b33378",
     "slug": "description-of-the-security-update-for-publisher-2016-february-13-2024-kb5002492-77452d76-4f31-4eab-844e-bc3bc3b33378",
-    "url": "https://support.microsoft.com/help/5002492"
+    "url": "https://support.microsoft.com/help/5002492",
+    "uuid_x64": [
+      "3432fa4b-7ce5-4331-a8ee-6d8c911fdbf1"
+    ],
+    "uuid_x86": [
+      "6401fdeb-060d-45d2-85d9-c826b9b316d9"
+    ]
   },
   "5002058": {
     "date": "2016-07-11",
     "uuid": "c2c4fd75-d1d3-4fde-ad03-25b81c7f5b43",
     "slug": "description-of-the-security-update-for-office-2016-july-11-2023-kb5002058-c2c4fd75-d1d3-4fde-ad03-25b81c7f5b43",
-    "url": "https://support.microsoft.com/help/5002058"
+    "url": "https://support.microsoft.com/help/5002058",
+    "uuid_x64": [
+      "4c3b6a29-0173-49cc-8d10-c325276f6060"
+    ],
+    "uuid_x86": [
+      "299c85cc-2b0a-493d-8c6a-c9724a3a7e77"
+    ]
   },
   "4461476": {
     "date": "2016-10-12",
     "uuid": "587ff2ef-35a2-26f1-7f8c-6f2663e4eb3d",
     "slug": "description-of-the-security-update-for-office-2016-october-12-2021-kb4461476-587ff2ef-35a2-26f1-7f8c-6f2663e4eb3d",
-    "url": "https://support.microsoft.com/help/4461476"
+    "url": "https://support.microsoft.com/help/4461476",
+    "uuid_x64": [
+      "2f32b085-6be1-4c20-a4b1-539498b7f90f"
+    ],
+    "uuid_x86": [
+      "89e3806a-c1f6-4d9a-9f08-733abea784fa"
+    ]
   },
   "3141456": {
     "date": "2019-08-06",
@@ -19506,7 +20037,13 @@
     "date": "2016-01-11",
     "uuid": "d5dafa42-2f6a-4122-9e95-d6168b4bf345",
     "slug": "description-of-the-security-update-for-office-2016-january-11-2022-kb5002052-d5dafa42-2f6a-4122-9e95-d6168b4bf345",
-    "url": "https://support.microsoft.com/help/5002052"
+    "url": "https://support.microsoft.com/help/5002052",
+    "uuid_x64": [
+      "3860a7e8-7f4b-430c-ba20-1c03b2be35d2"
+    ],
+    "uuid_x86": [
+      "ebb4ac8d-ec82-4f3a-adb2-844e019f362d"
+    ]
   },
   "2920678": {
     "date": "2016-03-08",
@@ -19518,7 +20055,13 @@
     "date": "2016-12-14",
     "uuid": "a35e08ab-e107-4db1-abb7-9159cb5b443f",
     "slug": "description-of-the-security-update-for-office-2016-december-14-2021-kb4504710-a35e08ab-e107-4db1-abb7-9159cb5b443f",
-    "url": "https://support.microsoft.com/help/4504710"
+    "url": "https://support.microsoft.com/help/4504710",
+    "uuid_x64": [
+      "40f06f09-62d3-4ca5-95b1-f32a95d9aebf"
+    ],
+    "uuid_x86": [
+      "2beacd40-475f-4c62-8d24-793aa22caaec"
+    ]
   },
   "5002582": {
     "date": "2024-08-06",
@@ -20415,13 +20958,25 @@
     "date": "2010-12-14",
     "uuid": "39030116-06a8-a26d-ff6f-4bc690282e40",
     "slug": "ms10-103-description-of-the-security-update-for-microsoft-publisher-2010-december-14-2010-39030116-06a8-a26d-ff6f-4bc690282e40",
-    "url": "https://support.microsoft.com/help/2409055"
+    "url": "https://support.microsoft.com/help/2409055",
+    "uuid_x64": [
+      "18a0a2c6-3d15-4f43-b09c-23e0432a713b"
+    ],
+    "uuid_x86": [
+      "41df6f51-b919-483c-9ce1-c6c117ffc6df"
+    ]
   },
   "2289078": {
     "date": "2010-12-14",
     "uuid": "a386b3f2-dd34-9a69-1c94-49bda789ef81",
     "slug": "ms10-105-description-of-the-security-update-for-microsoft-office-2010-december-14-2010-a386b3f2-dd34-9a69-1c94-49bda789ef81",
-    "url": "https://support.microsoft.com/help/2289078"
+    "url": "https://support.microsoft.com/help/2289078",
+    "uuid_x64": [
+      "d5b0233e-30e5-4c79-844c-8d07fcadf5ce"
+    ],
+    "uuid_x86": [
+      "0a6cfb86-85ce-471f-ad93-c34430c1687e"
+    ]
   },
   "2419640": {
     "date": "2011-01-11",
@@ -20661,7 +21216,13 @@
     "date": "2010-09-13",
     "uuid": "fd3ea2de-56f3-e9ee-f32b-643579571cca",
     "slug": "ms11-073-description-of-the-security-update-for-office-2010-september-13-2011-fd3ea2de-56f3-e9ee-f32b-643579571cca",
-    "url": "https://support.microsoft.com/help/2584066"
+    "url": "https://support.microsoft.com/help/2584066",
+    "uuid_x64": [
+      "8d7c892a-0f79-406c-91ed-2a3b2cbe122d"
+    ],
+    "uuid_x86": [
+      "22d7f588-b7e1-452f-b768-5eb9b6c9a77b"
+    ]
   },
   "2560885": {
     "date": "2011-09-13",
@@ -20706,7 +21267,13 @@
     "date": "2011-12-13",
     "uuid": "b718fc8c-7a97-3ba2-5ce0-25e12182ed16",
     "slug": "ms11-088-description-of-the-security-update-for-microsoft-pinyin-ime-2010-for-microsoft-office-2010-and-microsoft-office-2010-service-pack-1-december-13-2011-b718fc8c-7a97-3ba2-5ce0-25e12182ed16",
-    "url": "https://support.microsoft.com/help/2596511"
+    "url": "https://support.microsoft.com/help/2596511",
+    "uuid_x64": [
+      "a44c390e-d6eb-432f-8d4f-9225f8e5129f"
+    ],
+    "uuid_x86": [
+      "7632d08e-7c02-49ae-a359-7df0b2d827a9"
+    ]
   },
   "2584146": {
     "date": "2012-01-10",
@@ -20760,13 +21327,25 @@
     "date": "2012-07-10",
     "uuid": "6575552a-4e8e-11cb-7545-089568976eec",
     "slug": "ms12-046-description-of-the-security-update-for-office-2010-vbe7-dll-july-10-2012-6575552a-4e8e-11cb-7545-089568976eec",
-    "url": "https://support.microsoft.com/help/2598243"
+    "url": "https://support.microsoft.com/help/2598243",
+    "uuid_x64": [
+      "4a26e585-6c37-41d3-b091-5ce900d0ce2b"
+    ],
+    "uuid_x86": [
+      "777b0e18-955a-4022-996b-6862dea4610c"
+    ]
   },
   "2553447": {
     "date": "2010-07-10",
     "uuid": "a68351c2-b97b-6013-f3a9-672fbb5962f4",
     "slug": "ms12-046-description-of-the-security-update-for-office-2010-july-10-2012-a68351c2-b97b-6013-f3a9-672fbb5962f4",
-    "url": "https://support.microsoft.com/help/2553447"
+    "url": "https://support.microsoft.com/help/2553447",
+    "uuid_x64": [
+      "d3b35695-07d3-42c0-9a30-15774942dc26"
+    ],
+    "uuid_x86": [
+      "1790e879-0a58-4008-a3ff-9d03776899f3"
+    ]
   },
   "2688865": {
     "date": "2012-07-10",
@@ -20796,7 +21375,13 @@
     "date": "2010-07-10",
     "uuid": "776ed2cb-1289-a084-a341-5049311f1f0a",
     "slug": "ms12-050-description-of-the-security-update-for-infopath-2010-july-10-2012-776ed2cb-1289-a084-a341-5049311f1f0a",
-    "url": "https://support.microsoft.com/help/2553322"
+    "url": "https://support.microsoft.com/help/2553322",
+    "uuid_x64": [
+      "e5e91452-a25d-4538-a107-1d884d4da454"
+    ],
+    "uuid_x86": [
+      "175a654a-c470-4fda-9a97-1e7b0132507a"
+    ]
   },
   "2553424": {
     "date": "2012-07-10",
@@ -20880,7 +21465,13 @@
     "date": "2012-08-14",
     "uuid": "a9437978-9e3e-b221-3b31-cf5b9eb9916f",
     "slug": "ms12-057-description-of-the-security-update-for-office-2010-msconv-august-14-2012-a9437978-9e3e-b221-3b31-cf5b9eb9916f",
-    "url": "https://support.microsoft.com/help/2687510"
+    "url": "https://support.microsoft.com/help/2687510",
+    "uuid_x64": [
+      "526c7350-bebb-49c1-9c35-a5ed312f5ee4"
+    ],
+    "uuid_x86": [
+      "383e29d9-9d68-4679-a5a7-1fdded1e35b9"
+    ]
   },
   "2740358": {
     "date": "2012-08-14",
@@ -20928,7 +21519,10 @@
     "date": "2010-08-14",
     "uuid": "17c2387c-8a38-f7b4-1aaf-a560d6c8bd0b",
     "slug": "ms12-060-description-of-the-security-update-for-office-2010-august-14-2012-17c2387c-8a38-f7b4-1aaf-a560d6c8bd0b",
-    "url": "https://support.microsoft.com/help/2597986"
+    "url": "https://support.microsoft.com/help/2597986",
+    "uuid_x86": [
+      "49696650-4242-42d5-931d-fb097c1f786e"
+    ]
   },
   "983811": {
     "date": "2012-08-14",
@@ -21255,7 +21849,13 @@
     "date": "2013-03-12",
     "uuid": "2d21b4e5-feb0-6835-cb7b-64aae4d3ed24",
     "slug": "ms13-023-description-of-the-security-update-for-office-2010-filter-pack-service-pack-1-march-12-2013-2d21b4e5-feb0-6835-cb7b-64aae4d3ed24",
-    "url": "https://support.microsoft.com/help/2553501"
+    "url": "https://support.microsoft.com/help/2553501",
+    "uuid_x64": [
+      "fe5a7fbb-d351-4939-8b27-4f6ef5a28be3"
+    ],
+    "uuid_x86": [
+      "16e85e16-4e9f-4e8b-a43a-79ca43053c04"
+    ]
   },
   "2687418": {
     "date": "2010-03-12",
@@ -21303,13 +21903,25 @@
     "date": "2013-04-09",
     "uuid": "e0bca8fd-96d0-222e-f00a-adfdce708b3f",
     "slug": "ms13-035-description-of-the-security-update-for-infopath-2010-service-pack-1-april-9-2013-e0bca8fd-96d0-222e-f00a-adfdce708b3f",
-    "url": "https://support.microsoft.com/help/2687422"
+    "url": "https://support.microsoft.com/help/2687422",
+    "uuid_x64": [
+      "8f9cb907-0cbe-498e-9a50-98dc426f48ff"
+    ],
+    "uuid_x86": [
+      "88b5bd54-7045-4542-8368-f214355cc9c0"
+    ]
   },
   "2760406": {
     "date": "2013-04-09",
     "uuid": "d7106ac9-ccfc-170a-7675-5ba596975d24",
     "slug": "ms13-035-description-of-the-security-update-for-infopath-2010-service-pack-1-ipeditor-april-9-2013-d7106ac9-ccfc-170a-7675-5ba596975d24",
-    "url": "https://support.microsoft.com/help/2760406"
+    "url": "https://support.microsoft.com/help/2760406",
+    "uuid_x64": [
+      "1b188e27-957e-43ad-98ae-dfe3c14576c6"
+    ],
+    "uuid_x86": [
+      "14f02c96-ce2e-4828-ad62-08d16884cb24"
+    ]
   },
   "2687424": {
     "date": "2013-04-09",
@@ -23502,7 +24114,13 @@
     "date": "2016-06-13",
     "uuid": "78313b78-24a1-36d9-4d54-e35f6b027951",
     "slug": "description-of-the-security-update-for-office-2016-june-13-2017-78313b78-24a1-36d9-4d54-e35f6b027951",
-    "url": "https://support.microsoft.com/help/3203383"
+    "url": "https://support.microsoft.com/help/3203383",
+    "uuid_x64": [
+      "0c99445a-2ca3-4ffb-a671-a9b83f2466d2"
+    ],
+    "uuid_x86": [
+      "39858418-45a0-43c7-ab02-b99edf253306"
+    ]
   },
   "3118264": {
     "date": "2016-10-04",
@@ -23532,25 +24150,49 @@
     "date": "2016-06-11",
     "uuid": "5b00c25c-538b-4089-9f53-3609859378cb",
     "slug": "description-of-the-security-update-for-office-2016-june-11-2024-kb5002575-5b00c25c-538b-4089-9f53-3609859378cb",
-    "url": "https://support.microsoft.com/help/5002575"
+    "url": "https://support.microsoft.com/help/5002575",
+    "uuid_x64": [
+      "6960582f-75c3-4a4d-b6ae-b6deee565ff9"
+    ],
+    "uuid_x86": [
+      "40cda758-48e5-4295-9a5a-71117f4508ed"
+    ]
   },
   "5002635": {
     "date": "2016-10-08",
     "uuid": "42bbe90f-5fda-4149-aaec-6b34fa7ff50a",
     "slug": "description-of-the-security-update-for-office-2016-october-8-2024-kb5002635-42bbe90f-5fda-4149-aaec-6b34fa7ff50a",
-    "url": "https://support.microsoft.com/help/5002635"
+    "url": "https://support.microsoft.com/help/5002635",
+    "uuid_x64": [
+      "d356e028-66a7-48ff-8449-42cb41b16e9e"
+    ],
+    "uuid_x86": [
+      "616ce178-7ceb-4fb0-8887-9db353d2d00b"
+    ]
   },
   "4022176": {
     "date": "2016-07-10",
     "uuid": "24347da0-29a1-2d21-5008-1571db6e6d56",
     "slug": "description-of-the-security-update-for-office-2016-july-10-2018-24347da0-29a1-2d21-5008-1571db6e6d56",
-    "url": "https://support.microsoft.com/help/4022176"
+    "url": "https://support.microsoft.com/help/4022176",
+    "uuid_x64": [
+      "17e62ce6-8591-4591-9e39-fccabe441732"
+    ],
+    "uuid_x86": [
+      "6b5b0072-d356-4209-b51f-5b5362c1a600"
+    ]
   },
   "4011239": {
     "date": "2016-05-08",
     "uuid": "368d3860-fb6f-38dd-c231-e5fd2b7b90b4",
     "slug": "description-of-the-security-update-for-office-2016-may-8-2018-368d3860-fb6f-38dd-c231-e5fd2b7b90b4",
-    "url": "https://support.microsoft.com/help/4011239"
+    "url": "https://support.microsoft.com/help/4011239",
+    "uuid_x64": [
+      "609843ed-e8e7-448a-8737-6b6768316933"
+    ],
+    "uuid_x86": [
+      "52e638c1-eb09-4030-9dcc-3e768760e747"
+    ]
   },
   "4464535": {
     "date": "2019-08-06",
@@ -23586,7 +24228,13 @@
     "date": "2016-07-12",
     "uuid": "214149c3-42cc-4012-b408-1c8e7c0b2f3e",
     "slug": "description-of-the-security-update-for-office-2016-july-12-2022-kb5002112-214149c3-42cc-4012-b408-1c8e7c0b2f3e",
-    "url": "https://support.microsoft.com/help/5002112"
+    "url": "https://support.microsoft.com/help/5002112",
+    "uuid_x64": [
+      "a7c37197-a41c-4eee-9c10-99aaa8678c82"
+    ],
+    "uuid_x86": [
+      "2b08f389-09d3-407e-8571-7065f3aeed4b"
+    ]
   },
   "2920709": {
     "date": "2020-01-07",
@@ -23643,7 +24291,13 @@
     "date": "2010-06-14",
     "uuid": "9045dd5c-c098-c742-f721-063959409624",
     "slug": "ms11-049-description-of-the-security-update-for-infopath-2010-june-14-2011-9045dd5c-c098-c742-f721-063959409624",
-    "url": "https://support.microsoft.com/help/2510065"
+    "url": "https://support.microsoft.com/help/2510065",
+    "uuid_x64": [
+      "25d27226-759c-41f2-a226-a84e69b9ecc5"
+    ],
+    "uuid_x86": [
+      "5991deb4-9329-4aeb-b0fc-f1bc0512eee6"
+    ]
   },
   "2251489": {
     "date": "2010-06-14",
@@ -23673,7 +24327,13 @@
     "date": "2011-12-13",
     "uuid": "41beb0d0-93a0-4a49-e72a-1a5641a7152e",
     "slug": "ms11-089-description-of-the-security-update-for-microsoft-office-2010-and-microsoft-office-2010-service-pack-1-december-13-2011-41beb0d0-93a0-4a49-e72a-1a5641a7152e",
-    "url": "https://support.microsoft.com/help/2589320"
+    "url": "https://support.microsoft.com/help/2589320",
+    "uuid_x64": [
+      "507000c1-a877-4255-8233-e694e873f3fb"
+    ],
+    "uuid_x86": [
+      "7b2c7b9d-ea0b-48da-8438-a518d3b0baef"
+    ]
   },
   "2619339": {
     "date": "2011-12-13",
@@ -23931,7 +24591,13 @@
     "date": "2013-12-10",
     "uuid": "f8e700a1-3807-e88b-ff16-129313d7448d",
     "slug": "ms13-104-description-of-the-security-update-for-office-2013-december-10-2013-f8e700a1-3807-e88b-ff16-129313d7448d",
-    "url": "https://support.microsoft.com/help/2850064"
+    "url": "https://support.microsoft.com/help/2850064",
+    "uuid_x64": [
+      "99b5d38e-e7bb-4198-8311-fcd03d4b07f3"
+    ],
+    "uuid_x86": [
+      "b1586aea-85d4-4d29-8ed1-b2b6c3317a8c"
+    ]
   },
   "2905238": {
     "date": "2013-12-10",
@@ -24615,7 +25281,13 @@
     "date": "2010-05-08",
     "uuid": "03440962-ebbb-c0a5-98cb-ea725f7ef448",
     "slug": "ms12-030-description-of-the-security-update-for-office-graph-2010-may-8-2012-03440962-ebbb-c0a5-98cb-ea725f7ef448",
-    "url": "https://support.microsoft.com/help/2553371"
+    "url": "https://support.microsoft.com/help/2553371",
+    "uuid_x64": [
+      "f3c64d43-89fb-452f-a7d5-60c1dc0ecf96"
+    ],
+    "uuid_x86": [
+      "5b6aff1d-677d-4d51-8bfd-487319782bb1"
+    ]
   },
   "2711239": {
     "date": "2012-06-12",
@@ -24714,7 +25386,13 @@
     "date": "2010-12-10",
     "uuid": "0447f6fc-8295-8601-7751-82c0d13aa3ce",
     "slug": "ms13-106-description-of-the-security-update-for-office-2010-december-10-2013-0447f6fc-8295-8601-7751-82c0d13aa3ce",
-    "url": "https://support.microsoft.com/help/2850016"
+    "url": "https://support.microsoft.com/help/2850016",
+    "uuid_x64": [
+      "51ec0c9b-1025-4198-961d-202a4282e467"
+    ],
+    "uuid_x86": [
+      "3188a7d3-91d0-4780-897f-1990c4b3e952"
+    ]
   },
   "2827224": {
     "date": "2013-01-14",
@@ -24936,7 +25614,13 @@
     "date": "2010-11-09",
     "uuid": "fb9a665e-c4c4-df7c-ca04-3f1df2bcae10",
     "slug": "ms10-087-description-of-the-security-update-for-office-2010-november-9-2010-fb9a665e-c4c4-df7c-ca04-3f1df2bcae10",
-    "url": "https://support.microsoft.com/help/2289161"
+    "url": "https://support.microsoft.com/help/2289161",
+    "uuid_x64": [
+      "2dcfcfec-f76d-4f11-9d68-cbc34631dc40"
+    ],
+    "uuid_x86": [
+      "1b46eac2-ae26-4a30-9cfe-8222b5621ce5"
+    ]
   },
   "2937335": {
     "date": "2014-03-11",
@@ -25269,7 +25953,13 @@
     "date": "2013-11-12",
     "uuid": "87517033-6f6a-0a67-f475-14972d45f39d",
     "slug": "ms13-091-description-of-the-security-update-for-microsoft-office-2013-file-formats-november-12-2013-87517033-6f6a-0a67-f475-14972d45f39d",
-    "url": "https://support.microsoft.com/help/2768005"
+    "url": "https://support.microsoft.com/help/2768005",
+    "uuid_x64": [
+      "8b7891d4-3e03-470f-b571-b4cd6e8eba56"
+    ],
+    "uuid_x86": [
+      "356e0a4d-f2b1-40f7-8b45-78ce8889138a"
+    ]
   },
   "2905244": {
     "date": "2013-12-10",
@@ -25972,7 +26662,13 @@
     "date": "2014-05-13",
     "uuid": "b47b9474-6926-dfa4-6ba4-fbd5e4c05803",
     "slug": "ms14-024-description-of-the-security-update-for-office-2010-service-pack-1-sp1-and-service-pack-2-sp2-may-13-2014-b47b9474-6926-dfa4-6ba4-fbd5e4c05803",
-    "url": "https://support.microsoft.com/help/2880971"
+    "url": "https://support.microsoft.com/help/2880971",
+    "uuid_x64": [
+      "52af20aa-3d74-46f0-a7c2-bea14bedd370"
+    ],
+    "uuid_x86": [
+      "fe594d9e-9828-451f-aa56-2c2cf431ade3"
+    ]
   },
   "2962488": {
     "date": "2014-05-13",
@@ -26398,7 +27094,13 @@
     "date": "2012-10-09",
     "uuid": "1be83de1-68f6-b6c6-4964-00391e49fd68",
     "slug": "ms12-066-description-of-the-security-update-for-infopath-2010-service-pack-1-october-9-2012-1be83de1-68f6-b6c6-4964-00391e49fd68",
-    "url": "https://support.microsoft.com/help/2687417"
+    "url": "https://support.microsoft.com/help/2687417",
+    "uuid_x64": [
+      "13f7d955-5fcb-4688-be16-51d6d731c7a1"
+    ],
+    "uuid_x86": [
+      "6563166b-848d-4795-9fe2-6d2c7991a954"
+    ]
   },
   "2769327": {
     "date": "2013-01-08",
@@ -26422,7 +27124,13 @@
     "date": "2014-05-13",
     "uuid": "883bcb9b-4d96-84bc-909d-ca5a6fa2d308",
     "slug": "ms14-023-description-of-the-security-update-for-office-2010-proofing-tools-may-13-2014-883bcb9b-4d96-84bc-909d-ca5a6fa2d308",
-    "url": "https://support.microsoft.com/help/2878284"
+    "url": "https://support.microsoft.com/help/2878284",
+    "uuid_x64": [
+      "869cfa89-5473-417b-b764-4b4367b4ee02"
+    ],
+    "uuid_x86": [
+      "d1058f78-4991-4cce-915d-36e79bffa542"
+    ]
   },
   "2977202": {
     "date": "2014-08-12",
@@ -26688,7 +27396,13 @@
     "date": "2013-03-12",
     "uuid": "c342a522-ff95-aecd-0f86-2dfd373ee51f",
     "slug": "ms13-025-description-of-the-security-update-for-microsoft-onenote-march-12-2013-c342a522-ff95-aecd-0f86-2dfd373ee51f",
-    "url": "https://support.microsoft.com/help/2760600"
+    "url": "https://support.microsoft.com/help/2760600",
+    "uuid_x64": [
+      "e72c6906-47bd-404a-9641-f63d722ee348"
+    ],
+    "uuid_x86": [
+      "65cdb5fe-d1e6-4b76-ac06-2486e1e6ed82"
+    ]
   },
   "2914058": {
     "date": "2014-01-14",
@@ -27079,7 +27793,13 @@
     "date": "2016-11-12",
     "uuid": "f06c0fce-f64e-465f-820c-50d8018a04b1",
     "slug": "description-of-the-security-update-for-office-2016-november-12-2024-kb5002642-f06c0fce-f64e-465f-820c-50d8018a04b1",
-    "url": "https://support.microsoft.com/help/5002642"
+    "url": "https://support.microsoft.com/help/5002642",
+    "uuid_x64": [
+      "1e53ae16-023e-4eef-809f-3a998ebd31ae"
+    ],
+    "uuid_x86": [
+      "b6d3e033-9b68-4883-9096-39857c7d4b95"
+    ]
   },
   "5002619": {
     "date": "2016-11-12",
@@ -27325,25 +28045,46 @@
     "date": "2016-12-10",
     "uuid": "fdf27a39-7fda-4085-b5e3-8bcaff1efe2a",
     "slug": "description-of-the-security-update-for-office-2016-december-10-2024-kb5002661-fdf27a39-7fda-4085-b5e3-8bcaff1efe2a",
-    "url": "https://support.microsoft.com/help/5002661"
+    "url": "https://support.microsoft.com/help/5002661",
+    "uuid_x64": [
+      "3fd58344-daad-49ad-b9f1-115257525538"
+    ],
+    "uuid_x86": [
+      "6f5fcdb4-65cc-4dc5-bbac-a518214f4420"
+    ]
   },
   "2920716": {
     "date": "2016-12-10",
     "uuid": "1497a9be-072d-cb0e-21ee-a5b20b5ae161",
     "slug": "description-of-the-security-update-for-office-2016-december-10-2024-kb2920716-1497a9be-072d-cb0e-21ee-a5b20b5ae161",
-    "url": "https://support.microsoft.com/help/2920716"
+    "url": "https://support.microsoft.com/help/2920716",
+    "uuid_x64": [
+      "7cffca07-03cd-41b2-914c-a61fadaf57f1"
+    ]
   },
   "5002652": {
     "date": "2016-12-10",
     "uuid": "72d453dc-6bb3-4b14-b998-b248d9b2a7da",
     "slug": "description-of-the-security-update-for-project-2016-december-10-2024-kb5002652-72d453dc-6bb3-4b14-b998-b248d9b2a7da",
-    "url": "https://support.microsoft.com/help/5002652"
+    "url": "https://support.microsoft.com/help/5002652",
+    "uuid_x64": [
+      "1783d33d-ed9a-4773-b5dd-f5c9b2a48d1a"
+    ],
+    "uuid_x86": [
+      "43e3e917-b627-456f-89c9-8d3fa413acd0"
+    ]
   },
   "4475587": {
     "date": "2016-12-10",
     "uuid": "522873a3-1593-0f1c-3405-655a23c57a09",
     "slug": "description-of-the-security-update-for-office-2016-december-10-2024-kb4475587-522873a3-1593-0f1c-3405-655a23c57a09",
-    "url": "https://support.microsoft.com/help/4475587"
+    "url": "https://support.microsoft.com/help/4475587",
+    "uuid_x64": [
+      "1609b6f8-3c2a-491b-8ff6-9491c3ed843f"
+    ],
+    "uuid_x86": [
+      "9795d905-d27b-433b-9f20-6d5a1d453125"
+    ]
   },
   "5049464": {
     "date": "2024-12-01",
@@ -27500,13 +28241,25 @@
     "date": "2016-01-14",
     "uuid": "9479bcbc-b45f-4189-b34f-86d6ae51edba",
     "slug": "description-of-the-security-update-for-office-2016-january-14-2025-kb5002595-9479bcbc-b45f-4189-b34f-86d6ae51edba",
-    "url": "https://support.microsoft.com/help/5002595"
+    "url": "https://support.microsoft.com/help/5002595",
+    "uuid_x64": [
+      "220486a1-3538-4025-ad27-c90479bb608c"
+    ],
+    "uuid_x86": [
+      "e71b3b90-dc21-4ea6-8ed8-9b6d46c4bbc6"
+    ]
   },
   "5002675": {
     "date": "2016-01-14",
     "uuid": "82ee0749-83d3-4189-9b90-c129746f75e8",
     "slug": "description-of-the-security-update-for-office-2016-january-14-2025-kb5002675-82ee0749-83d3-4189-9b90-c129746f75e8",
-    "url": "https://support.microsoft.com/help/5002675"
+    "url": "https://support.microsoft.com/help/5002675",
+    "uuid_x64": [
+      "9a34cddb-5361-42bb-b532-8217e8b87f45"
+    ],
+    "uuid_x86": [
+      "0010afdc-4873-47b5-a2cb-5f815b8000ef"
+    ]
   },
   "5002656": {
     "date": "2016-01-14",
@@ -27687,19 +28440,37 @@
     "date": "2016-02-11",
     "uuid": "351f6763-85fe-4f51-8e89-450625acdbee",
     "slug": "description-of-the-security-update-for-office-2016-february-11-2025-kb5002179-351f6763-85fe-4f51-8e89-450625acdbee",
-    "url": "https://support.microsoft.com/help/5002179"
+    "url": "https://support.microsoft.com/help/5002179",
+    "uuid_x64": [
+      "4243a536-af92-41d2-82c0-944533a5bca5"
+    ],
+    "uuid_x86": [
+      "fe7bfbb3-9340-4349-9838-31951391f731"
+    ]
   },
   "5002684": {
     "date": "2016-02-11",
     "uuid": "fdf91731-be9e-4608-8597-c3c9161a8fd4",
     "slug": "description-of-the-security-update-for-office-2016-february-11-2025-kb5002684-fdf91731-be9e-4608-8597-c3c9161a8fd4",
-    "url": "https://support.microsoft.com/help/5002684"
+    "url": "https://support.microsoft.com/help/5002684",
+    "uuid_x64": [
+      "07401ad8-e133-4a1d-b80e-bae8dd914766"
+    ],
+    "uuid_x86": [
+      "ea6c2417-79e6-4d5a-b56b-7fc7b8b5a786"
+    ]
   },
   "5002686": {
     "date": "2016-02-11",
     "uuid": "887e9afe-e303-4980-9381-825d5a8b0376",
     "slug": "description-of-the-security-update-for-office-2016-february-11-2025-kb5002686-887e9afe-e303-4980-9381-825d5a8b0376",
-    "url": "https://support.microsoft.com/help/5002686"
+    "url": "https://support.microsoft.com/help/5002686",
+    "uuid_x64": [
+      "5607ec2c-0285-480c-ac62-ac819d0372a6"
+    ],
+    "uuid_x86": [
+      "ab656f60-c706-4b62-a851-3ba5c01dfb73"
+    ]
   },
   "5053064": {
     "date": "2025-02-01",
@@ -27885,13 +28656,25 @@
     "date": "2016-03-11",
     "uuid": "8279d6cc-4a22-4d46-b6f1-dd53a5aa9cba",
     "slug": "description-of-the-security-update-for-office-2016-march-11-2025-kb5002694-8279d6cc-4a22-4d46-b6f1-dd53a5aa9cba",
-    "url": "https://support.microsoft.com/help/5002694"
+    "url": "https://support.microsoft.com/help/5002694",
+    "uuid_x64": [
+      "fc794eba-800a-43d0-bc69-366948f2c750"
+    ],
+    "uuid_x86": [
+      "412830cd-3fd2-46d6-a87c-36ee76a4bd93"
+    ]
   },
   "5002693": {
     "date": "2016-03-11",
     "uuid": "cd54a514-f8e2-468c-a793-f4c8a85f73f1",
     "slug": "description-of-the-security-update-for-office-2016-march-11-2025-kb5002693-cd54a514-f8e2-468c-a793-f4c8a85f73f1",
-    "url": "https://support.microsoft.com/help/5002693"
+    "url": "https://support.microsoft.com/help/5002693",
+    "uuid_x64": [
+      "96105032-11b6-40fb-8e8a-084958825af4"
+    ],
+    "uuid_x86": [
+      "7978174f-09ac-4787-a819-2e94eefd90c8"
+    ]
   },
   "5002662": {
     "date": "2016-03-11",
@@ -28070,13 +28853,25 @@
     "date": "2016-04-08",
     "uuid": "8c3e03ef-e90f-4b66-bbb0-9d906bda9b43",
     "slug": "description-of-the-security-update-for-office-2016-april-8-2025-kb5002588-8c3e03ef-e90f-4b66-bbb0-9d906bda9b43",
-    "url": "https://support.microsoft.com/help/5002588"
+    "url": "https://support.microsoft.com/help/5002588",
+    "uuid_x64": [
+      "b289f617-30d9-4878-9e91-bd0d48a78d53"
+    ],
+    "uuid_x86": [
+      "3dae603d-0918-4d91-a90d-68c69aa400ee"
+    ]
   },
   "4484432": {
     "date": "2016-04-08",
     "uuid": "81f8be01-9534-15e6-18eb-4b289dda2345",
     "slug": "description-of-the-security-update-for-office-2016-april-8-2025-kb4484432-81f8be01-9534-15e6-18eb-4b289dda2345",
-    "url": "https://support.microsoft.com/help/4484432"
+    "url": "https://support.microsoft.com/help/4484432",
+    "uuid_x64": [
+      "bd8e7b07-6d9f-4a6a-9cd1-4f1557aed8d0"
+    ],
+    "uuid_x86": [
+      "197ac2a9-644a-48e3-9a69-98fce55a610a"
+    ]
   },
   "5002704": {
     "date": "2016-04-08",
@@ -28094,13 +28889,25 @@
     "date": "2016-04-08",
     "uuid": "861a9d61-0dab-448f-b173-880676e3b052",
     "slug": "description-of-the-security-update-for-office-2016-april-8-2025-kb5002703-861a9d61-0dab-448f-b173-880676e3b052",
-    "url": "https://support.microsoft.com/help/5002703"
+    "url": "https://support.microsoft.com/help/5002703",
+    "uuid_x64": [
+      "f97da5ee-f75f-4818-b662-4e2be72e7dff"
+    ],
+    "uuid_x86": [
+      "77b15b1f-ceb5-4fab-beb6-342dc7e77354"
+    ]
   },
   "5002700": {
     "date": "2016-04-08",
     "uuid": "a117656e-2724-449f-8245-2d5128de1241",
     "slug": "description-of-the-security-update-for-office-2016-april-8-2025-kb5002700-a117656e-2724-449f-8245-2d5128de1241",
-    "url": "https://support.microsoft.com/help/5002700"
+    "url": "https://support.microsoft.com/help/5002700",
+    "uuid_x64": [
+      "9755f52b-ca17-41fe-984c-77cf056944fc"
+    ],
+    "uuid_x86": [
+      "5c13184d-4c33-4932-a207-29757bc41b44"
+    ]
   },
   "5002623": {
     "date": "2025-04-10",
@@ -28112,19 +28919,34 @@
     "date": "2016-04-08",
     "uuid": "d9601c4a-ceda-4807-a86f-466c13ded838",
     "slug": "description-of-the-security-update-for-office-2016-april-8-2025-kb5002573-d9601c4a-ceda-4807-a86f-466c13ded838",
-    "url": "https://support.microsoft.com/help/5002573"
+    "url": "https://support.microsoft.com/help/5002573",
+    "uuid_x64": [
+      "199249b4-6915-4382-94e7-44b152e4c939"
+    ],
+    "uuid_x86": [
+      "ac874a23-af7a-48fc-93fa-8023abc6226e"
+    ]
   },
   "5002622": {
     "date": "2016-04-08",
     "uuid": "619c6eee-74f0-41b2-84c7-a70bccd702ad",
     "slug": "description-of-the-security-update-for-onenote-2016-april-8-2025-kb5002622-619c6eee-74f0-41b2-84c7-a70bccd702ad",
-    "url": "https://support.microsoft.com/help/5002622"
+    "url": "https://support.microsoft.com/help/5002622",
+    "uuid_x64": [
+      "9bead895-8d55-4b8e-bdd9-05a44c35e5e8"
+    ],
+    "uuid_x86": [
+      "0749e1de-48f8-4f5a-91a0-bb6e4d1fd688"
+    ]
   },
   "5002669": {
     "date": "2016-04-08",
     "uuid": "976200bc-b740-4487-b716-2069acb98e9d",
     "slug": "description-of-the-security-update-for-office-2016-april-8-2025-kb5002669-976200bc-b740-4487-b716-2069acb98e9d",
-    "url": "https://support.microsoft.com/help/5002669"
+    "url": "https://support.microsoft.com/help/5002669",
+    "uuid_x64": [
+      "5a0c1b27-4bfc-4441-a7ef-81bd56a67c23"
+    ]
   },
   "5002702": {
     "date": "2016-04-08",
@@ -28463,19 +29285,37 @@
     "date": "2016-05-13",
     "uuid": "bfc0d5d9-d8f3-48ed-b4ab-0be8b607f236",
     "slug": "description-of-the-security-update-for-office-2016-may-13-2025-kb5002695-bfc0d5d9-d8f3-48ed-b4ab-0be8b607f236",
-    "url": "https://support.microsoft.com/help/5002695"
+    "url": "https://support.microsoft.com/help/5002695",
+    "uuid_x64": [
+      "bc076e05-090a-4690-9365-35e7d812a472"
+    ],
+    "uuid_x86": [
+      "8d4172b3-efc8-4671-be19-bb9bcb6a1aa1"
+    ]
   },
   "5002716": {
     "date": "2016-05-13",
     "uuid": "875d3d21-39de-4550-8b32-3c9412e28ce1",
     "slug": "description-of-the-security-update-for-office-2016-may-13-2025-kb5002716-875d3d21-39de-4550-8b32-3c9412e28ce1",
-    "url": "https://support.microsoft.com/help/5002716"
+    "url": "https://support.microsoft.com/help/5002716",
+    "uuid_x64": [
+      "be4f8a56-ac68-47b1-8f5b-9ec9019541d3"
+    ],
+    "uuid_x86": [
+      "ece2a27e-2d71-46d9-90a3-72255ef771cf"
+    ]
   },
   "5002711": {
     "date": "2016-05-13",
     "uuid": "e802b922-6c9b-4df8-a696-fb0ec9423cba",
     "slug": "description-of-the-security-update-for-office-2016-may-13-2025-kb5002711-e802b922-6c9b-4df8-a696-fb0ec9423cba",
-    "url": "https://support.microsoft.com/help/5002711"
+    "url": "https://support.microsoft.com/help/5002711",
+    "uuid_x64": [
+      "0bcaec31-547a-4f23-9542-9a023d39da70"
+    ],
+    "uuid_x86": [
+      "0f7c2647-cfce-4a11-bf89-3553722993d3"
+    ]
   },
   "5059813": {
     "date": "2025-05-01",
@@ -28777,13 +29617,25 @@
     "date": "2016-06-10",
     "uuid": "75a68518-6d02-420c-b3b8-5d0b12edf2eb",
     "slug": "description-of-the-security-update-for-office-2016-june-10-2025-kb5002730-75a68518-6d02-420c-b3b8-5d0b12edf2eb",
-    "url": "https://support.microsoft.com/help/5002730"
+    "url": "https://support.microsoft.com/help/5002730",
+    "uuid_x64": [
+      "04d4b6d4-d2fd-462d-8902-cf8c9a6b8c1c"
+    ],
+    "uuid_x86": [
+      "f785bc54-5d22-41c6-91ba-ae568c4668c0"
+    ]
   },
   "5002616": {
     "date": "2016-06-10",
     "uuid": "b05ade69-883b-45f0-b79d-9853ae30de5e",
     "slug": "description-of-the-security-update-for-office-2016-june-10-2025-kb5002616-b05ade69-883b-45f0-b79d-9853ae30de5e",
-    "url": "https://support.microsoft.com/help/5002616"
+    "url": "https://support.microsoft.com/help/5002616",
+    "uuid_x64": [
+      "0798d30a-3452-47b9-b846-b9f0dd61014e"
+    ],
+    "uuid_x86": [
+      "8a3d70ed-2d4a-4c34-bfac-16cf374b9907"
+    ]
   },
   "5002683": {
     "date": "2016-06-10",
@@ -29050,7 +29902,13 @@
     "date": "2016-07-08",
     "uuid": "27fc04e6-6037-472c-9cff-0f8acd61e58c",
     "slug": "description-of-the-security-update-for-office-2016-july-8-2025-kb5001941-27fc04e6-6037-472c-9cff-0f8acd61e58c",
-    "url": "https://support.microsoft.com/help/5001941"
+    "url": "https://support.microsoft.com/help/5001941",
+    "uuid_x64": [
+      "690fc5f2-133e-4f4e-aabf-9694735b86b5"
+    ],
+    "uuid_x86": [
+      "baa14cf1-79a2-4461-8174-067469eaa7fc"
+    ]
   },
   "5002749": {
     "date": "2016-07-08",
@@ -29068,19 +29926,37 @@
     "date": "2016-07-08",
     "uuid": "f3175c0a-3e26-46c4-a4ee-1dd069c57c7e",
     "slug": "description-of-the-security-update-for-office-2016-july-8-2025-kb5002734-f3175c0a-3e26-46c4-a4ee-1dd069c57c7e",
-    "url": "https://support.microsoft.com/help/5002734"
+    "url": "https://support.microsoft.com/help/5002734",
+    "uuid_x64": [
+      "5a6205f3-88f1-41b0-8438-3d7353a520cd"
+    ],
+    "uuid_x86": [
+      "9bd02c5c-f4ea-40ab-9841-09ed6736f44c"
+    ]
   },
   "5002742": {
     "date": "2016-07-08",
     "uuid": "a235d63b-0ab2-45ca-bb45-e9d58b0fc98c",
     "slug": "description-of-the-security-update-for-office-2016-july-8-2025-kb5002742-a235d63b-0ab2-45ca-bb45-e9d58b0fc98c",
-    "url": "https://support.microsoft.com/help/5002742"
+    "url": "https://support.microsoft.com/help/5002742",
+    "uuid_x64": [
+      "7df9c255-0566-457e-b241-79869cdb654f"
+    ],
+    "uuid_x86": [
+      "25019e23-d274-46fd-b845-75a48eba5c61"
+    ]
   },
   "5002655": {
     "date": "2016-07-08",
     "uuid": "1a8f0555-b15c-4c9f-8c65-ae5bc8bfb91d",
     "slug": "description-of-the-security-update-for-office-2016-july-8-2025-kb5002655-1a8f0555-b15c-4c9f-8c65-ae5bc8bfb91d",
-    "url": "https://support.microsoft.com/help/5002655"
+    "url": "https://support.microsoft.com/help/5002655",
+    "uuid_x64": [
+      "021addbf-74f5-4b5b-80a2-aa806f897b52"
+    ],
+    "uuid_x86": [
+      "dd7e0b73-7126-4c52-8a8e-85c95b6815ee"
+    ]
   },
   "5002746": {
     "date": "2016-07-08",
@@ -29098,7 +29974,13 @@
     "date": "2016-07-08",
     "uuid": "e032fe8c-ecb0-407f-b9f2-639ca06f5cdb",
     "slug": "description-of-the-security-update-for-office-2016-july-8-2025-kb4464583-e032fe8c-ecb0-407f-b9f2-639ca06f5cdb",
-    "url": "https://support.microsoft.com/help/4464583"
+    "url": "https://support.microsoft.com/help/4464583",
+    "uuid_x64": [
+      "49ecca8e-c0ac-4c1a-be47-7745bdbaea0f"
+    ],
+    "uuid_x86": [
+      "e74a1d3f-0dd9-40ca-a262-df85a4ee72b3"
+    ]
   },
   "5002745": {
     "date": "2016-07-08",
@@ -29560,7 +30442,13 @@
     "date": "2016-08-12",
     "uuid": "7f6e16a9-51a5-4e52-a3f0-058987382cf0",
     "slug": "description-of-the-security-update-for-office-2016-august-12-2025-kb5002756-7f6e16a9-51a5-4e52-a3f0-058987382cf0",
-    "url": "https://support.microsoft.com/help/5002756"
+    "url": "https://support.microsoft.com/help/5002756",
+    "uuid_x64": [
+      "5b6c1411-6a5f-4093-80a9-0f53c78c129d"
+    ],
+    "uuid_x86": [
+      "8b9fff7a-5db1-4922-8232-387cbed8ff1c"
+    ]
   },
   "5002765": {
     "date": "2016-08-12",
@@ -30342,25 +31230,49 @@
     "date": "2016-09-09",
     "uuid": "e3386ece-22f2-4f65-b760-6a69ccf24eca",
     "slug": "description-of-the-security-update-for-office-2016-september-09-2025-kb5002762-e3386ece-22f2-4f65-b760-6a69ccf24eca",
-    "url": "https://support.microsoft.com/help/5002762"
+    "url": "https://support.microsoft.com/help/5002762",
+    "uuid_x64": [
+      "4c6c0ed4-7c9e-4858-9fcb-f13d81435f3c"
+    ],
+    "uuid_x86": [
+      "f9965763-1060-4e04-9c0e-97e8264c2069"
+    ]
   },
   "5002781": {
     "date": "2016-09-09",
     "uuid": "c409b3b3-a7c2-4c6d-8f95-7605ee7a0c8b",
     "slug": "description-of-the-security-update-for-office-2016-september-09-2025-kb5002781-c409b3b3-a7c2-4c6d-8f95-7605ee7a0c8b",
-    "url": "https://support.microsoft.com/help/5002781"
+    "url": "https://support.microsoft.com/help/5002781",
+    "uuid_x64": [
+      "982d64e2-7ef3-48fa-af7c-5dba19abc882"
+    ],
+    "uuid_x86": [
+      "1c483771-1458-4a26-ac86-0c6e6a96b433"
+    ]
   },
   "5002576": {
     "date": "2016-09-09",
     "uuid": "6f93732a-6ebb-4f69-9c38-dc7dc276a14b",
     "slug": "description-of-the-security-update-for-office-2016-september-09-2025-kb5002576-6f93732a-6ebb-4f69-9c38-dc7dc276a14b",
-    "url": "https://support.microsoft.com/help/5002576"
+    "url": "https://support.microsoft.com/help/5002576",
+    "uuid_x64": [
+      "b0f679fa-ec74-44ca-88c1-f24c8eacb511"
+    ],
+    "uuid_x86": [
+      "2e913741-82e4-4997-aeee-08ab62d562aa"
+    ]
   },
   "5002766": {
     "date": "2016-09-09",
     "uuid": "544688ff-47b7-4e5e-acfd-692114bc4a01",
     "slug": "description-of-the-security-update-for-office-2016-september-09-2025-kb5002766-544688ff-47b7-4e5e-acfd-692114bc4a01",
-    "url": "https://support.microsoft.com/help/5002766"
+    "url": "https://support.microsoft.com/help/5002766",
+    "uuid_x64": [
+      "8105f481-98e6-4afe-a5d0-b86de9101966"
+    ],
+    "uuid_x86": [
+      "a78c3d26-4baa-4a08-8c6c-9d467a6495da"
+    ]
   },
   "5002779": {
     "date": "2016-09-09",
@@ -30552,7 +31464,13 @@
     "date": "2016-10-14",
     "uuid": "43f5ad67-913f-4813-8460-d3392af1a9d4",
     "slug": "description-of-the-security-update-for-office-2016-october-14-2025-kb5002719-43f5ad67-913f-4813-8460-d3392af1a9d4",
-    "url": "https://support.microsoft.com/help/5002719"
+    "url": "https://support.microsoft.com/help/5002719",
+    "uuid_x64": [
+      "109cfccf-5334-460e-819d-ae290d1bc5ef"
+    ],
+    "uuid_x86": [
+      "322cf237-42f3-4c55-a44b-8747a20e4be2"
+    ]
   },
   "5002794": {
     "date": "2016-10-14",
@@ -30570,13 +31488,25 @@
     "date": "2016-10-14",
     "uuid": "7b6c7fee-152e-4142-bb62-2183f7ebe4e1",
     "slug": "description-of-the-security-update-for-office-2016-october-14-2025-kb5002757-7b6c7fee-152e-4142-bb62-2183f7ebe4e1",
-    "url": "https://support.microsoft.com/help/5002757"
+    "url": "https://support.microsoft.com/help/5002757",
+    "uuid_x64": [
+      "c7142318-c4d9-49d4-a4c5-b09dac1076e2"
+    ],
+    "uuid_x86": [
+      "e462ecbf-1a28-4e34-80a9-08ae55c4c190"
+    ]
   },
   "5002792": {
     "date": "2016-10-14",
     "uuid": "beda5ef1-d466-4ded-a5b4-94a584de75da",
     "slug": "description-of-the-security-update-for-office-2016-october-14-2025-kb5002792-beda5ef1-d466-4ded-a5b4-94a584de75da",
-    "url": "https://support.microsoft.com/help/5002792"
+    "url": "https://support.microsoft.com/help/5002792",
+    "uuid_x64": [
+      "05702094-4ec2-4dc8-8cbe-a5367ae654ba"
+    ],
+    "uuid_x86": [
+      "19cd9498-eebd-4355-9d9d-fc20f2dea2e1"
+    ]
   },
   "5002790": {
     "date": "2016-10-14",
@@ -30594,7 +31524,13 @@
     "date": "2016-10-14",
     "uuid": "d8fd8ae8-3893-4ca5-bbe7-b6168eecc26e",
     "slug": "description-of-the-security-update-for-office-2016-october-14-2025-kb5002341-d8fd8ae8-3893-4ca5-bbe7-b6168eecc26e",
-    "url": "https://support.microsoft.com/help/5002341"
+    "url": "https://support.microsoft.com/help/5002341",
+    "uuid_x64": [
+      "857d9830-16ba-40e6-b4c7-ccf407f45422"
+    ],
+    "uuid_x86": [
+      "bef97c45-c686-4908-b533-7ab4f2ddd6cc"
+    ]
   },
   "5002789": {
     "date": "2016-10-14",
@@ -30886,13 +31822,25 @@
     "date": "2016-11-11",
     "uuid": "a87cc4fd-a169-4b4f-935d-edd9a5dfcd7d",
     "slug": "description-of-the-security-update-for-office-2016-november-11-2025-kb5002810-a87cc4fd-a169-4b4f-935d-edd9a5dfcd7d",
-    "url": "https://support.microsoft.com/help/5002810"
+    "url": "https://support.microsoft.com/help/5002810",
+    "uuid_x64": [
+      "05df3a44-74bd-4573-85d1-d7ab39a66ada"
+    ],
+    "uuid_x86": [
+      "2a74863d-f794-4191-9800-73e8242dee4a"
+    ]
   },
   "5002809": {
     "date": "2016-11-11",
     "uuid": "186936bc-3661-4476-9bc0-a297870d3cec",
     "slug": "description-of-the-security-update-for-office-2016-november-11-2025-kb5002809-186936bc-3661-4476-9bc0-a297870d3cec",
-    "url": "https://support.microsoft.com/help/5002809"
+    "url": "https://support.microsoft.com/help/5002809",
+    "uuid_x64": [
+      "de7e9e6d-8a21-400c-b42d-564bd2bbec11"
+    ],
+    "uuid_x86": [
+      "2ce41e6a-b1d6-4a8b-9b61-0ec18b05fb9a"
+    ]
   },
   "5071102": {
     "date": "2025-11-01",
@@ -31137,6 +32085,9 @@
     "url": "https://support.microsoft.com/help/5002812",
     "uuid_x86": [
       "21b57c6a-95fb-478c-af94-97545eadfca0"
+    ],
+    "uuid_x64": [
+      "6dc0ef57-c9ed-40f5-a354-80a7e36dce67"
     ]
   },
   "5002820": {
@@ -31158,6 +32109,9 @@
     "url": "https://support.microsoft.com/help/5002818",
     "uuid_x64": [
       "e14c4e43-b7b2-479a-86f0-79f6ee1eef81"
+    ],
+    "uuid_x86": [
+      "554a584b-d4e5-45db-8baa-1dd0fa714be8"
     ]
   },
   "5002819": {
@@ -31167,6 +32121,9 @@
     "url": "https://support.microsoft.com/help/5002819",
     "uuid_x64": [
       "e776f1da-6127-48de-aa04-ae564cfeda83"
+    ],
+    "uuid_x86": [
+      "088de844-ea0a-4140-93d1-51defce33e6b"
     ]
   },
   "5002806": {
@@ -31427,6 +32384,9 @@
     "url": "https://support.microsoft.com/help/5002826",
     "uuid_x64": [
       "b99d2019-956c-416c-b6b5-f33d09043c51"
+    ],
+    "uuid_x86": [
+      "b0e5012e-2bc5-4e95-aa2f-f7b6a727ebfc"
     ]
   },
   "5002829": {
@@ -33094,6 +34054,9 @@
     "url": "https://support.microsoft.com/help/5002852",
     "uuid_x64": [
       "4c9ffa1f-ea2b-4fd9-928e-db53bcf303ff"
+    ],
+    "uuid_x86": [
+      "b56b08e8-26e5-4120-8e33-42c9ee95d43f"
     ]
   },
   "5002578": {
@@ -33857,6 +34820,9 @@
     "url": "https://support.microsoft.com/help/5002857",
     "uuid_x86": [
       "4ff88e79-7d2a-44cd-af7d-c4306c1afa20"
+    ],
+    "uuid_x64": [
+      "0b8cf281-9524-4874-a677-da30e5f951db"
     ]
   },
   "4011160": {
@@ -34065,9 +35031,15 @@
   },
   "5002644": {
     "date": "2026-09-08",
-    "uuid": null,
+    "uuid": "bd0ae047-dc4d-49db-82a7-dc1f9a499423",
     "slug": "5002644",
-    "url": "https://support.microsoft.com/help/5002644"
+    "url": "https://support.microsoft.com/help/5002644",
+    "uuid_x64": [
+      "bd0ae047-dc4d-49db-82a7-dc1f9a499423"
+    ],
+    "uuid_x86": [
+      "1e7e10c8-962d-4525-94bb-6fb5db6d150e"
+    ]
   },
   "5128898": {
     "date": "2026-10-13",
@@ -38277,6 +39249,9 @@
     "url": "https://support.microsoft.com/help/5002887",
     "uuid_x64": [
       "54e06495-70bd-4db1-a9ea-80c5f2c5d9e2"
+    ],
+    "uuid_x86": [
+      "754d849c-0433-4dcb-a2aa-5201f26bd89b"
     ]
   },
   "5002886": {
@@ -73609,6 +74584,2995 @@
     "url": "https://support.microsoft.com/help/4527376",
     "uuid_any": [
       "db1d18b1-beea-4953-858f-f97b99ae65d7"
+    ]
+  },
+  "2553005": {
+    "date": "2012-04-05",
+    "uuid": "7ca41ef1-fead-4f19-804e-5476c96304e4",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2553005",
+    "uuid_x64": [
+      "7ca41ef1-fead-4f19-804e-5476c96304e4"
+    ],
+    "uuid_x86": [
+      "26ba958e-36da-4500-974b-4f9b46ea60f8"
+    ]
+  },
+  "2552998": {
+    "date": "2012-04-05",
+    "uuid": "7174c2b4-f9a1-4de7-81a8-ba5ccfc41e37",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2552998",
+    "uuid_any": [
+      "7174c2b4-f9a1-4de7-81a8-ba5ccfc41e37"
+    ]
+  },
+  "2552999": {
+    "date": "2012-04-05",
+    "uuid": "7b5b61a6-0e0e-4a0c-b26d-1f4b6cb818c5",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2552999",
+    "uuid_any": [
+      "7b5b61a6-0e0e-4a0c-b26d-1f4b6cb818c5"
+    ]
+  },
+  "4493215": {
+    "date": "2021-04-13",
+    "uuid": "e7ae8773-3225-41c7-8851-b96476b696f7",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493215",
+    "uuid_x64": [
+      "e7ae8773-3225-41c7-8851-b96476b696f7"
+    ],
+    "uuid_x86": [
+      "9475d50d-9c43-4727-b2a8-47f069f63aa0"
+    ]
+  },
+  "4504739": {
+    "date": "2021-04-13",
+    "uuid": "bcd86b18-3ed7-44c0-abb1-8ccac54e726b",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4504739",
+    "uuid_x64": [
+      "bcd86b18-3ed7-44c0-abb1-8ccac54e726b"
+    ],
+    "uuid_x86": [
+      "ef4bf751-47f0-434f-a073-cc261a66444f"
+    ]
+  },
+  "2553491": {
+    "date": "2021-04-13",
+    "uuid": "9710f11c-fc6f-48a5-b3a8-147fe3dcc053",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2553491",
+    "uuid_x64": [
+      "9710f11c-fc6f-48a5-b3a8-147fe3dcc053"
+    ],
+    "uuid_x86": [
+      "26826585-b06c-47e1-b7d9-5143422f5480"
+    ]
+  },
+  "2589361": {
+    "date": "2021-04-13",
+    "uuid": "c9556e1c-910d-47c5-a662-941e82dacb34",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2589361",
+    "uuid_x64": [
+      "c9556e1c-910d-47c5-a662-941e82dacb34"
+    ],
+    "uuid_x86": [
+      "011738da-e4fc-4040-956c-994b18515817"
+    ]
+  },
+  "4504738": {
+    "date": "2021-04-13",
+    "uuid": "74753f48-e219-4bd2-b1ca-e9a2866c6e9d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4504738",
+    "uuid_x64": [
+      "74753f48-e219-4bd2-b1ca-e9a2866c6e9d"
+    ],
+    "uuid_x86": [
+      "828e9ecb-fb70-4d85-8847-710288c92196"
+    ]
+  },
+  "4493214": {
+    "date": "2021-03-09",
+    "uuid": "8b7b3db8-c7a6-4a02-8507-82da74924b0a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493214",
+    "uuid_x64": [
+      "8b7b3db8-c7a6-4a02-8507-82da74924b0a"
+    ],
+    "uuid_x86": [
+      "b91d1711-9b3a-4f84-94fa-5144b52dd472"
+    ]
+  },
+  "4504703": {
+    "date": "2021-03-09",
+    "uuid": "9fb55d76-86da-4394-9f05-3aa1b5922eff",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4504703",
+    "uuid_x64": [
+      "9fb55d76-86da-4394-9f05-3aa1b5922eff"
+    ],
+    "uuid_x86": [
+      "36d07656-a08e-4735-b0d0-85c82b3df57a"
+    ]
+  },
+  "4493142": {
+    "date": "2021-01-12",
+    "uuid": "1c2a8c19-8e76-4e26-83f2-6197e3f9806e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493142",
+    "uuid_x64": [
+      "1c2a8c19-8e76-4e26-83f2-6197e3f9806e"
+    ],
+    "uuid_x86": [
+      "2ca67c0b-9562-4f6c-9bab-ba828cdf6825"
+    ]
+  },
+  "4493181": {
+    "date": "2021-01-12",
+    "uuid": "d0d10e95-1caa-4e26-a29f-174820fe7820",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493181",
+    "uuid_x64": [
+      "d0d10e95-1caa-4e26-a29f-174820fe7820"
+    ],
+    "uuid_x86": [
+      "1c934bb0-d8d0-40c4-9c0d-da4342c324f5"
+    ]
+  },
+  "4493143": {
+    "date": "2021-01-12",
+    "uuid": "f7152d47-c95c-4d84-b487-a44ff306a971",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493143",
+    "uuid_x64": [
+      "f7152d47-c95c-4d84-b487-a44ff306a971"
+    ],
+    "uuid_x86": [
+      "6e01b9b3-0400-4a6a-bd94-c03e718e41a3"
+    ]
+  },
+  "4486698": {
+    "date": "2020-12-08",
+    "uuid": "2819e0bd-0b03-4ffd-a54d-8e75d4d705a1",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4486698",
+    "uuid_x64": [
+      "2819e0bd-0b03-4ffd-a54d-8e75d4d705a1"
+    ],
+    "uuid_x86": [
+      "517e0073-021a-4c76-b4f0-ba8c844e179a"
+    ]
+  },
+  "4493140": {
+    "date": "2020-12-08",
+    "uuid": "3bdd3576-f890-465c-8bf7-ce374c22a791",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493140",
+    "uuid_x64": [
+      "3bdd3576-f890-465c-8bf7-ce374c22a791"
+    ],
+    "uuid_x86": [
+      "3d488e31-b8d6-4cc7-8f5f-ed5ac3df4adf"
+    ]
+  },
+  "4486737": {
+    "date": "2020-11-10",
+    "uuid": "3bdcc4d4-ab78-490a-b2e2-678b82459c06",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4486737",
+    "uuid_x64": [
+      "3bdcc4d4-ab78-490a-b2e2-678b82459c06"
+    ],
+    "uuid_x86": [
+      "84725adc-dd6f-454a-b549-b978c91cc3ba"
+    ]
+  },
+  "4484534": {
+    "date": "2020-11-10",
+    "uuid": "22ae51a4-26b5-4b18-b444-f905c39f9511",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484534",
+    "uuid_x64": [
+      "22ae51a4-26b5-4b18-b444-f905c39f9511"
+    ],
+    "uuid_x86": [
+      "dc335414-f2c0-4536-bc6d-546f5b6b43c5"
+    ]
+  },
+  "4484455": {
+    "date": "2020-11-10",
+    "uuid": "2df47bbf-b001-407a-a0e9-83410ef9674e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484455",
+    "uuid_x64": [
+      "2df47bbf-b001-407a-a0e9-83410ef9674e"
+    ],
+    "uuid_x86": [
+      "7a16c428-3278-4695-8e54-fb4d6c3f15aa"
+    ]
+  },
+  "4486738": {
+    "date": "2020-11-10",
+    "uuid": "9cdefdce-1ebd-48be-886d-b2e80a6eac8e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4486738",
+    "uuid_x64": [
+      "9cdefdce-1ebd-48be-886d-b2e80a6eac8e"
+    ],
+    "uuid_x86": [
+      "e0165f49-7f36-419e-8425-e01204080930"
+    ]
+  },
+  "4486700": {
+    "date": "2020-10-13",
+    "uuid": "93e2ce9c-c549-4161-8624-7ad493adbe9e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4486700",
+    "uuid_x64": [
+      "93e2ce9c-c549-4161-8624-7ad493adbe9e"
+    ],
+    "uuid_x86": [
+      "9027ba2f-5fed-46da-9cfb-5b456b34829a"
+    ]
+  },
+  "4486701": {
+    "date": "2020-10-13",
+    "uuid": "e970b618-ab0a-4680-a600-a2afa0d8893a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4486701",
+    "uuid_x64": [
+      "e970b618-ab0a-4680-a600-a2afa0d8893a"
+    ],
+    "uuid_x86": [
+      "b09a61a1-067e-4ef8-86c6-26997d4ee552"
+    ]
+  },
+  "4484533": {
+    "date": "2020-09-08",
+    "uuid": "bb041554-51d6-4917-a66b-6137b8c71fb6",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484533",
+    "uuid_x64": [
+      "bb041554-51d6-4917-a66b-6137b8c71fb6"
+    ],
+    "uuid_x86": [
+      "9df0fa3f-6ddf-475e-aed4-f72d952571a4"
+    ]
+  },
+  "4484532": {
+    "date": "2020-09-08",
+    "uuid": "017a5daf-c820-428c-b0ec-80e1b0dbb888",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484532",
+    "uuid_x64": [
+      "017a5daf-c820-428c-b0ec-80e1b0dbb888"
+    ],
+    "uuid_x86": [
+      "8ef46939-0002-4487-9a94-2b1e5eca8d17"
+    ]
+  },
+  "4484530": {
+    "date": "2020-09-08",
+    "uuid": "b4c05f10-0caa-45a5-bd5c-b471626fbe24",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484530",
+    "uuid_x64": [
+      "b4c05f10-0caa-45a5-bd5c-b471626fbe24"
+    ],
+    "uuid_x86": [
+      "2ff019ae-c8e4-461c-b809-4c53f472abbc"
+    ]
+  },
+  "4484492": {
+    "date": "2020-08-11",
+    "uuid": "9800890f-84a8-4b9a-98eb-b6af6db41a11",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484492",
+    "uuid_x64": [
+      "9800890f-84a8-4b9a-98eb-b6af6db41a11"
+    ],
+    "uuid_x86": [
+      "44881a80-fafd-41e6-a258-72407af4fa68"
+    ]
+  },
+  "4484375": {
+    "date": "2020-08-11",
+    "uuid": "3223bcea-d5f6-4887-9bfc-4a0c01da1be5",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484375",
+    "uuid_x64": [
+      "3223bcea-d5f6-4887-9bfc-4a0c01da1be5"
+    ],
+    "uuid_x86": [
+      "9cf5c09e-4196-4c46-aa07-a6cf911d9dd4"
+    ]
+  },
+  "4484379": {
+    "date": "2020-08-11",
+    "uuid": "c0eec8ed-ca0d-49f8-88e6-d508a8f13727",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484379",
+    "uuid_x64": [
+      "c0eec8ed-ca0d-49f8-88e6-d508a8f13727"
+    ],
+    "uuid_x86": [
+      "fba3118c-a2a8-45cd-99f5-1425dd924323"
+    ]
+  },
+  "4484456": {
+    "date": "2020-07-14",
+    "uuid": "6914a93a-a01f-4fd0-8ec5-f7fffa39d10d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484456",
+    "uuid_x64": [
+      "6914a93a-a01f-4fd0-8ec5-f7fffa39d10d"
+    ],
+    "uuid_x86": [
+      "b9bda70e-a4f5-46e2-8dec-6c342a7f8c7e"
+    ]
+  },
+  "4484463": {
+    "date": "2020-07-14",
+    "uuid": "a9fe1769-5693-4f61-b95b-746458724e3f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484463",
+    "uuid_x64": [
+      "a9fe1769-5693-4f61-b95b-746458724e3f"
+    ],
+    "uuid_x86": [
+      "a7ec31c2-116e-4004-9b21-77562a56c67a"
+    ]
+  },
+  "4484378": {
+    "date": "2020-06-09",
+    "uuid": "6f766fb5-bcbe-4afc-a2b5-d2207f558f5f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484378",
+    "uuid_x64": [
+      "6f766fb5-bcbe-4afc-a2b5-d2207f558f5f"
+    ],
+    "uuid_x86": [
+      "a9626170-6127-4338-9853-d87ef430c463"
+    ]
+  },
+  "4484373": {
+    "date": "2020-06-09",
+    "uuid": "df5a6ec0-890e-4fb4-9a91-df999a4a5c46",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484373",
+    "uuid_x64": [
+      "df5a6ec0-890e-4fb4-9a91-df999a4a5c46"
+    ],
+    "uuid_x86": [
+      "4d5b6536-1498-47b2-8ce8-6d5cc98467dc"
+    ]
+  },
+  "4484387": {
+    "date": "2020-06-09",
+    "uuid": "f60a319f-d40e-4302-abd9-c98b1d7134db",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484387",
+    "uuid_x64": [
+      "f60a319f-d40e-4302-abd9-c98b1d7134db"
+    ],
+    "uuid_x86": [
+      "a4bb3fae-d66c-4cf9-a6cd-bf62008d0d77"
+    ]
+  },
+  "4484126": {
+    "date": "2020-04-14",
+    "uuid": "013ef2c3-cecd-4adc-9fb4-3d00bfb6f461",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484126",
+    "uuid_x64": [
+      "013ef2c3-cecd-4adc-9fb4-3d00bfb6f461"
+    ],
+    "uuid_x86": [
+      "e2e2760e-70c5-48d9-b1b7-8f99382c9b53"
+    ]
+  },
+  "4484266": {
+    "date": "2020-04-14",
+    "uuid": "0c05ab27-1796-4f27-a234-89b15a8261b1",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484266",
+    "uuid_x64": [
+      "0c05ab27-1796-4f27-a234-89b15a8261b1"
+    ],
+    "uuid_x86": [
+      "b8ce0eab-f028-4443-b16a-62808d9e113a"
+    ]
+  },
+  "4484294": {
+    "date": "2020-04-14",
+    "uuid": "121afa3b-443e-4136-9cbd-503fd0dd4134",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484294",
+    "uuid_x64": [
+      "121afa3b-443e-4136-9cbd-503fd0dd4134"
+    ],
+    "uuid_x86": [
+      "236d42ba-52b8-48f0-8453-714179486582"
+    ]
+  },
+  "4484238": {
+    "date": "2020-04-14",
+    "uuid": "c9805b1b-e4e4-4179-91c5-fb3a57aa3368",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484238",
+    "uuid_x64": [
+      "c9805b1b-e4e4-4179-91c5-fb3a57aa3368"
+    ],
+    "uuid_x86": [
+      "1543afc2-98d3-418f-bd9d-a6eb44748bba"
+    ]
+  },
+  "3203462": {
+    "date": "2020-04-14",
+    "uuid": "ef195a94-cdb2-4c0f-afd0-29640b0340e2",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3203462",
+    "uuid_x64": [
+      "ef195a94-cdb2-4c0f-afd0-29640b0340e2"
+    ],
+    "uuid_x86": [
+      "f4388de9-b80c-4b7a-8fca-6b6c019805ff"
+    ]
+  },
+  "4032216": {
+    "date": "2020-04-14",
+    "uuid": "a86a09ca-aea1-4fb9-94a5-a481850c9fca",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4032216",
+    "uuid_x64": [
+      "a86a09ca-aea1-4fb9-94a5-a481850c9fca"
+    ],
+    "uuid_x86": [
+      "e4ce73dd-05b3-417a-b0b4-f90e33732b23"
+    ]
+  },
+  "4484132": {
+    "date": "2020-04-14",
+    "uuid": "558c0ec4-9767-4231-bce2-01c7ec39eb3e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484132",
+    "uuid_x64": [
+      "558c0ec4-9767-4231-bce2-01c7ec39eb3e"
+    ],
+    "uuid_x86": [
+      "28a91ff6-ca70-4eab-b145-0da3299d57ab"
+    ]
+  },
+  "4484237": {
+    "date": "2020-03-10",
+    "uuid": "a7ca7980-cb0e-41d3-8d73-ea3a9b87b941",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484237",
+    "uuid_x64": [
+      "a7ca7980-cb0e-41d3-8d73-ea3a9b87b941"
+    ],
+    "uuid_x86": [
+      "9882c24f-c40b-43bb-b23f-415916a012dc"
+    ]
+  },
+  "4484236": {
+    "date": "2020-01-14",
+    "uuid": "8d4d0487-ff25-4699-9059-b2cc966f5dd4",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484236",
+    "uuid_x64": [
+      "8d4d0487-ff25-4699-9059-b2cc966f5dd4"
+    ],
+    "uuid_x86": [
+      "72dbbbe0-cae7-4cf2-902b-593ed1671e42"
+    ]
+  },
+  "4475598": {
+    "date": "2019-12-10",
+    "uuid": "40572262-d83f-4d09-9f43-c142c953257d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4475598",
+    "uuid_x64": [
+      "40572262-d83f-4d09-9f43-c142c953257d"
+    ],
+    "uuid_x86": [
+      "3f7ce915-2479-4e4c-a669-53f5564678d0"
+    ]
+  },
+  "4484192": {
+    "date": "2019-12-10",
+    "uuid": "b9c4e76d-db94-4fd4-af37-fd989c3e67d0",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484192",
+    "uuid_x64": [
+      "b9c4e76d-db94-4fd4-af37-fd989c3e67d0"
+    ],
+    "uuid_x86": [
+      "fab7ac8c-3cb2-4b97-8564-7aabaf98223c"
+    ]
+  },
+  "4484193": {
+    "date": "2019-12-10",
+    "uuid": "a8da664b-0ed4-49b3-9a5c-d1347b605575",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484193",
+    "uuid_x64": [
+      "a8da664b-0ed4-49b3-9a5c-d1347b605575"
+    ],
+    "uuid_x86": [
+      "b1750995-3ea0-4082-b330-e665eff018c9"
+    ]
+  },
+  "4484160": {
+    "date": "2019-11-12",
+    "uuid": "a3cca6c9-4815-4af8-948a-4408804d4965",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484160",
+    "uuid_x64": [
+      "a3cca6c9-4815-4af8-948a-4408804d4965"
+    ],
+    "uuid_x86": [
+      "838d7738-3dd8-49c0-8366-43373bc58969"
+    ]
+  },
+  "4484127": {
+    "date": "2019-11-12",
+    "uuid": "4ea3ff73-a6dd-4955-93e2-e5430bc9620a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484127",
+    "uuid_x64": [
+      "4ea3ff73-a6dd-4955-93e2-e5430bc9620a"
+    ],
+    "uuid_x86": [
+      "8e3080c6-6dd8-4ee1-a3e2-d7b8bffee019"
+    ]
+  },
+  "4475569": {
+    "date": "2019-10-08",
+    "uuid": "9dc55e8b-9a16-4301-b341-1bf782e15d77",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4475569",
+    "uuid_x64": [
+      "9dc55e8b-9a16-4301-b341-1bf782e15d77"
+    ],
+    "uuid_x86": [
+      "bb9f767f-ccd9-4493-8130-bef9c4dd1624"
+    ]
+  },
+  "4464566": {
+    "date": "2019-09-10",
+    "uuid": "09d65ea4-24e3-498e-ae7e-321628ffe098",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4464566",
+    "uuid_x64": [
+      "09d65ea4-24e3-498e-ae7e-321628ffe098"
+    ],
+    "uuid_x86": [
+      "8820500a-5628-44dd-aa41-41e630e46ee8"
+    ]
+  },
+  "4475599": {
+    "date": "2019-09-10",
+    "uuid": "76187d58-e8a6-441f-9275-7027ef4fd0bb",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4475599",
+    "uuid_x64": [
+      "76187d58-e8a6-441f-9275-7027ef4fd0bb"
+    ],
+    "uuid_x86": [
+      "c461fc69-4185-4bbc-a32e-4e8b14b425c9"
+    ]
+  },
+  "4461631": {
+    "date": "2019-09-10",
+    "uuid": "ffa69ae0-31bf-4eda-916d-172ae0899659",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4461631",
+    "uuid_x64": [
+      "ffa69ae0-31bf-4eda-916d-172ae0899659"
+    ],
+    "uuid_x86": [
+      "86bdbd3b-7461-4214-a2ba-244ff3ed5be9"
+    ]
+  },
+  "4475506": {
+    "date": "2019-08-13",
+    "uuid": "0a9b8257-f293-45d8-89b4-95d312443d0a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4475506",
+    "uuid_x64": [
+      "0a9b8257-f293-45d8-89b4-95d312443d0a"
+    ],
+    "uuid_x86": [
+      "b9fe56ec-1b6c-44ff-be7c-75851be6eef1"
+    ]
+  },
+  "4475531": {
+    "date": "2019-08-13",
+    "uuid": "dbd6b00d-a4ba-4d76-8b5d-3da62d96e8b5",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4475531",
+    "uuid_x64": [
+      "dbd6b00d-a4ba-4d76-8b5d-3da62d96e8b5"
+    ],
+    "uuid_x86": [
+      "dd529092-d453-45b3-9c02-1bab5609aa7f"
+    ]
+  },
+  "4462224": {
+    "date": "2019-07-09",
+    "uuid": "13338da3-b701-4812-852c-0657b89ba921",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4462224",
+    "uuid_x64": [
+      "13338da3-b701-4812-852c-0657b89ba921"
+    ],
+    "uuid_x86": [
+      "a9aa79ea-0e8f-4d55-a55c-5e5a82ad5f41"
+    ]
+  },
+  "4462178": {
+    "date": "2019-06-11",
+    "uuid": "e26c6ddf-437f-4ba8-8d4a-b82fe47e59ea",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4462178",
+    "uuid_x64": [
+      "e26c6ddf-437f-4ba8-8d4a-b82fe47e59ea"
+    ],
+    "uuid_x86": [
+      "0c015fa5-ef56-4158-a294-6bb6b66b95df"
+    ]
+  },
+  "4464567": {
+    "date": "2019-05-14",
+    "uuid": "d98cfda4-77af-48cc-89c5-7147fdc61518",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4464567",
+    "uuid_x64": [
+      "d98cfda4-77af-48cc-89c5-7147fdc61518"
+    ],
+    "uuid_x86": [
+      "dc49e69c-71ca-46ef-8afc-90257dd60246"
+    ]
+  },
+  "4464520": {
+    "date": "2019-04-09",
+    "uuid": "db76077e-c075-472c-9d33-8060b049ff96",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4464520",
+    "uuid_x64": [
+      "db76077e-c075-472c-9d33-8060b049ff96"
+    ],
+    "uuid_x86": [
+      "4caee245-3830-4fdb-8dd7-09bbbcdeb176"
+    ]
+  },
+  "4462223": {
+    "date": "2019-04-09",
+    "uuid": "3abacd14-35b1-4683-bc82-2c8c60042dd5",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4462223",
+    "uuid_x64": [
+      "3abacd14-35b1-4683-bc82-2c8c60042dd5"
+    ],
+    "uuid_x86": [
+      "334be4e6-18ce-4d4c-a133-3c720d8c1262"
+    ]
+  },
+  "4462226": {
+    "date": "2019-03-12",
+    "uuid": "3211acf5-1a44-4107-aa5b-5afca22942c0",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4462226",
+    "uuid_x64": [
+      "3211acf5-1a44-4107-aa5b-5afca22942c0"
+    ],
+    "uuid_x86": [
+      "d3490fa9-9a76-4e4d-b8e7-0688c2eb277b"
+    ]
+  },
+  "4018313": {
+    "date": "2019-02-12",
+    "uuid": "52a1c5f0-d3bc-4b82-8258-09749fa057a8",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4018313",
+    "uuid_x64": [
+      "52a1c5f0-d3bc-4b82-8258-09749fa057a8"
+    ],
+    "uuid_x86": [
+      "b10524c1-71cf-4b9f-956a-5dc8d8502919"
+    ]
+  },
+  "4462177": {
+    "date": "2019-02-12",
+    "uuid": "0fb2d09a-371a-4287-8679-181967680c4b",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4462177",
+    "uuid_x64": [
+      "0fb2d09a-371a-4287-8679-181967680c4b"
+    ],
+    "uuid_x86": [
+      "80edffc4-eab0-475b-a4f3-8b1d531db0dd"
+    ]
+  },
+  "4462174": {
+    "date": "2019-02-12",
+    "uuid": "c79bd351-53c2-4a00-aafc-63d65722a1d7",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4462174",
+    "uuid_x64": [
+      "c79bd351-53c2-4a00-aafc-63d65722a1d7"
+    ],
+    "uuid_x86": [
+      "0ddf0ad9-d785-4c1e-b472-40f7132015d8"
+    ]
+  },
+  "2553332": {
+    "date": "2019-01-08",
+    "uuid": "84259651-cff2-4546-8e97-f718a683595e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2553332",
+    "uuid_x64": [
+      "84259651-cff2-4546-8e97-f718a683595e"
+    ],
+    "uuid_x86": [
+      "c23a7e38-0ae6-4565-ac68-fcbc0ba37194"
+    ]
+  },
+  "4461617": {
+    "date": "2019-01-08",
+    "uuid": "c9dc78ba-6daa-4de8-9672-c6183c57707c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4461617",
+    "uuid_x64": [
+      "c9dc78ba-6daa-4de8-9672-c6183c57707c"
+    ],
+    "uuid_x86": [
+      "3b423733-e2b1-4847-8613-9869008cbba9"
+    ]
+  },
+  "4461614": {
+    "date": "2019-01-08",
+    "uuid": "8c30052a-6e54-4e80-b88c-566905614c40",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4461614",
+    "uuid_x64": [
+      "8c30052a-6e54-4e80-b88c-566905614c40"
+    ],
+    "uuid_x86": [
+      "e21643f5-d332-490b-94f6-666fbcf37a48"
+    ]
+  },
+  "4461570": {
+    "date": "2018-12-11",
+    "uuid": "f0fd71c7-223c-4def-ab0f-9c14aa744194",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4461570",
+    "uuid_x64": [
+      "f0fd71c7-223c-4def-ab0f-9c14aa744194"
+    ],
+    "uuid_x86": [
+      "67f17a1d-98a3-4554-8d26-21e0e32454d8"
+    ]
+  },
+  "4032218": {
+    "date": "2018-11-13",
+    "uuid": "86698a86-30d1-42ba-b8a6-5ed654d1018f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4032218",
+    "uuid_x64": [
+      "86698a86-30d1-42ba-b8a6-5ed654d1018f"
+    ],
+    "uuid_x86": [
+      "af79a767-c0a8-48a4-a65f-4ccf11bb28bc"
+    ]
+  },
+  "3114565": {
+    "date": "2018-11-13",
+    "uuid": "e4ac14f8-846f-4642-bd6e-5b99d36b27c3",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3114565",
+    "uuid_x64": [
+      "e4ac14f8-846f-4642-bd6e-5b99d36b27c3"
+    ],
+    "uuid_x86": [
+      "f8597b0b-75c8-49e9-b352-2c036324dcac"
+    ]
+  },
+  "4461524": {
+    "date": "2018-11-13",
+    "uuid": "0e0bc9ce-c0e6-4c04-af03-e8468c4fcd74",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4461524",
+    "uuid_x64": [
+      "0e0bc9ce-c0e6-4c04-af03-e8468c4fcd74"
+    ],
+    "uuid_x86": [
+      "d84dc147-0098-4d27-aba8-76dbcffbfeac"
+    ]
+  },
+  "4022147": {
+    "date": "2018-11-13",
+    "uuid": "52373829-9db9-4c6e-ac0e-b17b03892d14",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4022147",
+    "uuid_x64": [
+      "52373829-9db9-4c6e-ac0e-b17b03892d14"
+    ],
+    "uuid_x86": [
+      "fca7e7e5-5232-4dd9-8620-0ffdbc544329"
+    ]
+  },
+  "4092437": {
+    "date": "2018-10-09",
+    "uuid": "450af966-b2fe-450b-83dd-9e2c74953193",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4092437",
+    "uuid_x64": [
+      "450af966-b2fe-450b-83dd-9e2c74953193"
+    ],
+    "uuid_x86": [
+      "faa8be30-a04d-4c99-8651-66adc89f922a"
+    ]
+  },
+  "4092483": {
+    "date": "2018-10-09",
+    "uuid": "b95b4b9d-916a-431f-9e60-1bda7d9b97dc",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4092483",
+    "uuid_x64": [
+      "b95b4b9d-916a-431f-9e60-1bda7d9b97dc"
+    ],
+    "uuid_x86": [
+      "75f5d904-d862-42e5-af9c-0b72d4cdf477"
+    ]
+  },
+  "3213636": {
+    "date": "2018-08-14",
+    "uuid": "79d3b269-fed0-4f8c-bb9a-9addaaf43304",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3213636",
+    "uuid_x64": [
+      "79d3b269-fed0-4f8c-bb9a-9addaaf43304"
+    ],
+    "uuid_x86": [
+      "7e7049e7-b870-4c87-af60-bc5a0bace002"
+    ]
+  },
+  "4022198": {
+    "date": "2018-08-14",
+    "uuid": "031d6e18-84ad-4839-9a7f-4a470b9c8ebc",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4022198",
+    "uuid_x64": [
+      "031d6e18-84ad-4839-9a7f-4a470b9c8ebc"
+    ],
+    "uuid_x86": [
+      "cc4958f4-308d-474c-a655-567e41cf9b1d"
+    ]
+  },
+  "4022208": {
+    "date": "2018-07-10",
+    "uuid": "511079bf-e558-4be2-a5fe-dc828c19c8ff",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4022208",
+    "uuid_x64": [
+      "511079bf-e558-4be2-a5fe-dc828c19c8ff"
+    ],
+    "uuid_x86": [
+      "2ff1653c-e6e9-41a7-8df7-6ee81ec2dd2c"
+    ]
+  },
+  "4022206": {
+    "date": "2018-07-10",
+    "uuid": "7a7f49fc-15e8-4760-b750-e7c57d1bdb02",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4022206",
+    "uuid_x64": [
+      "7a7f49fc-15e8-4760-b750-e7c57d1bdb02"
+    ],
+    "uuid_x86": [
+      "bac66ae6-b816-4718-89c2-0e3af0f223a2"
+    ]
+  },
+  "4022200": {
+    "date": "2018-07-10",
+    "uuid": "5e56bb37-37bc-455c-bf4c-cb13d8f9df01",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4022200",
+    "uuid_x64": [
+      "5e56bb37-37bc-455c-bf4c-cb13d8f9df01"
+    ],
+    "uuid_x86": [
+      "12082010-6335-4b4e-9067-bb9ab71cf1b0"
+    ]
+  },
+  "3115197": {
+    "date": "2018-06-12",
+    "uuid": "55c330d1-eead-47dc-8314-8ea8dc0a7ad5",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3115197",
+    "uuid_x64": [
+      "55c330d1-eead-47dc-8314-8ea8dc0a7ad5"
+    ],
+    "uuid_x86": [
+      "393d97f5-b447-43c5-9e0c-b6707c8d29ce"
+    ]
+  },
+  "4022199": {
+    "date": "2018-06-12",
+    "uuid": "127e5074-c194-426e-8e2f-f03c9738884d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4022199",
+    "uuid_x64": [
+      "127e5074-c194-426e-8e2f-f03c9738884d"
+    ],
+    "uuid_x86": [
+      "3f3c71ef-c743-4824-8951-deb8cdabf2eb"
+    ]
+  },
+  "3115248": {
+    "date": "2018-06-12",
+    "uuid": "9503d0c5-f501-4e7d-8e80-c01061258614",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3115248",
+    "uuid_x64": [
+      "9503d0c5-f501-4e7d-8e80-c01061258614"
+    ],
+    "uuid_x86": [
+      "4cc02a6f-9551-4909-bce1-4a45d41404ec"
+    ]
+  },
+  "4011186": {
+    "date": "2018-06-12",
+    "uuid": "ea59b9dc-1c78-42c5-8b66-4284680400ae",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011186",
+    "uuid_x64": [
+      "ea59b9dc-1c78-42c5-8b66-4284680400ae"
+    ],
+    "uuid_x86": [
+      "4564150c-2ab1-42e4-a135-105b924dc45d"
+    ]
+  },
+  "4022139": {
+    "date": "2018-05-08",
+    "uuid": "0786cfc8-7f1b-4a84-b23c-4dd3ed7c81dc",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4022139",
+    "uuid_x64": [
+      "0786cfc8-7f1b-4a84-b23c-4dd3ed7c81dc"
+    ],
+    "uuid_x86": [
+      "7e31a3f5-8ba3-46d9-8985-11a155487817"
+    ]
+  },
+  "4022137": {
+    "date": "2018-05-08",
+    "uuid": "ea7f13cd-f59c-44f3-a35c-261ec9627f11",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4022137",
+    "uuid_x64": [
+      "ea7f13cd-f59c-44f3-a35c-261ec9627f11"
+    ],
+    "uuid_x86": [
+      "9d64be86-d3f2-47a4-a9a3-f8ae05842ed3"
+    ]
+  },
+  "4011275": {
+    "date": "2018-05-08",
+    "uuid": "95080ff8-34d2-4d91-9427-4a498ad29a6e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011275",
+    "uuid_x64": [
+      "95080ff8-34d2-4d91-9427-4a498ad29a6e"
+    ],
+    "uuid_x86": [
+      "4617498f-ecce-4b56-aefa-cfb79ffa110c"
+    ]
+  },
+  "4011274": {
+    "date": "2018-05-08",
+    "uuid": "3d8af338-3015-4a19-b3ec-431a9a1c867e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011274",
+    "uuid_x64": [
+      "3d8af338-3015-4a19-b3ec-431a9a1c867e"
+    ],
+    "uuid_x86": [
+      "ef46debc-c292-4b2a-ba22-a64b2c034dbf"
+    ]
+  },
+  "2899590": {
+    "date": "2018-05-08",
+    "uuid": "7ae0bb13-91a7-4e0c-ade6-b52fda874824",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2899590",
+    "uuid_x64": [
+      "7ae0bb13-91a7-4e0c-ade6-b52fda874824"
+    ],
+    "uuid_x86": [
+      "d8acdbaf-7f56-4c65-a898-9fdfc7a2d83a"
+    ]
+  },
+  "4018357": {
+    "date": "2018-04-10",
+    "uuid": "5d4a2663-13d8-4338-bc0e-0b0c56f133bb",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4018357",
+    "uuid_x64": [
+      "5d4a2663-13d8-4338-bc0e-0b0c56f133bb"
+    ],
+    "uuid_x86": [
+      "207130f6-3078-4c1f-9cb9-0174168aaf66"
+    ]
+  },
+  "4018311": {
+    "date": "2018-04-10",
+    "uuid": "7fdd2ec1-56a3-40dd-8978-05cc2a81fc89",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4018311",
+    "uuid_x64": [
+      "7fdd2ec1-56a3-40dd-8978-05cc2a81fc89"
+    ],
+    "uuid_x86": [
+      "f96028c5-b20a-41a6-9963-83261d690a62"
+    ]
+  },
+  "4011673": {
+    "date": "2018-03-13",
+    "uuid": "704b4474-c9c5-450c-a90d-bf362dd70fcc",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011673",
+    "uuid_x64": [
+      "704b4474-c9c5-450c-a90d-bf362dd70fcc"
+    ],
+    "uuid_x86": [
+      "c33176b4-07e9-48e2-bc9d-f4935d2a3e87"
+    ]
+  },
+  "3114874": {
+    "date": "2018-02-13",
+    "uuid": "981ee266-a744-40cc-a2ae-0bff8e3cc5a2",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3114874",
+    "uuid_x64": [
+      "981ee266-a744-40cc-a2ae-0bff8e3cc5a2"
+    ],
+    "uuid_x86": [
+      "9fae99be-ddc3-4e37-b3ee-9b631fd50eca"
+    ]
+  },
+  "4011707": {
+    "date": "2018-02-13",
+    "uuid": "e1bf6b99-b27d-4871-b265-dfc8341508d6",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011707",
+    "uuid_x64": [
+      "e1bf6b99-b27d-4871-b265-dfc8341508d6"
+    ],
+    "uuid_x86": [
+      "969c78ec-cd6a-4295-ade3-a57ca7f8b3b2"
+    ]
+  },
+  "4011610": {
+    "date": "2018-01-09",
+    "uuid": "0cacac60-0e56-4108-a789-dd8a80f5b64f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011610",
+    "uuid_x64": [
+      "0cacac60-0e56-4108-a789-dd8a80f5b64f",
+      "0cc664c5-4b1c-4ebb-a91a-19cea302b474",
+      "142a48f4-55f4-49c1-ab1c-626d10d0a544",
+      "20c45695-e0ee-440c-b31e-d220b3aa03ed",
+      "2a2f1b82-9e97-43bb-8d17-10300a852f65",
+      "2aa476b8-f3bf-4e52-92b4-bc3fbf4c46c8",
+      "3883719b-a9b2-43ba-9491-5e8a888044bc",
+      "41cf0897-0958-4e0a-b036-ee6cac93098e",
+      "61691a65-72d3-40fd-9fc6-2749c3151c70",
+      "633fd96e-42e6-4dbc-bb8a-cfb9493b9c46",
+      "6b9009d8-9c29-41ad-a761-6d6dc56c3617",
+      "70867eaa-8fbc-45c9-ba40-2d38cc0c00ce",
+      "77848ba6-a4d5-4465-ae22-4beaa9db811f",
+      "8058136c-f813-48c1-b2af-18a8d2507f9b",
+      "82da3791-dc20-428a-bdfe-8471d31f8764",
+      "85baf626-4a8d-42e6-84ed-adda57658e0b",
+      "990e0cef-6ba5-4044-bb40-3615eabeafb6",
+      "9d0aa234-b13c-40cd-838b-b8701a5d6a61",
+      "a1459141-35cc-4b88-8dce-f0a4c2b3dea2",
+      "a184daba-2755-4ee9-b741-e656b5396d84",
+      "a9ae2435-bcb3-4a2e-9289-e3c33459738c",
+      "ac17ee5c-fa77-4b94-be3a-881701cadc1d",
+      "affdf304-017d-484e-b7f1-165ae1c6d693",
+      "b8c2f6fd-964a-4be8-a267-738822f5dc9d",
+      "ba990736-4301-4738-9291-cb10f4f7e5b2",
+      "c929152c-4412-4254-8ad8-c08d098a7333",
+      "d2c6c9ea-e756-4097-b1ca-7f867574838c",
+      "d635f6c4-2564-42c9-8586-4987c942fb74",
+      "d7fdcf0b-d451-4287-a089-ddec41df0427",
+      "db7fe04e-c66b-4c4c-8e16-1af55fe11e4d",
+      "db95759b-ec68-4804-ae32-a5a88fcaa1a9",
+      "e7eb118a-8436-4c38-aa4b-b6fef75e0f05",
+      "e814da78-b8f9-440d-9fd4-65bead959e72",
+      "e83b28ae-e6f3-4e50-89e1-d1c11cc7fc89",
+      "f8e72599-8360-4a03-b2cb-743b91a2a7b3",
+      "f9ae421b-a71c-4c9c-bc9e-ec722740cfea",
+      "fbda8562-fb88-4612-87b0-a8b82422d4e0"
+    ],
+    "uuid_x86": [
+      "0a5368b4-27ef-446d-b998-406bd5c776f8",
+      "1813cc57-6b65-4a0b-ad11-0380eb2f7628",
+      "1eff7454-e0bf-4b71-a8dd-26d769ed3d2d",
+      "290896ae-703e-46eb-baa7-7ee6ec9f10e3",
+      "36214687-29c9-4f11-b1e3-162d6fef7d35",
+      "3806a1c2-c378-48d5-8bb7-cd99b5d64fb7",
+      "38f90c20-b7b2-4193-9782-596dfdb7b9a4",
+      "3bbeca7d-7587-4d7d-9af6-a8ba6498a6ec",
+      "41d51cab-5604-4756-86f7-427c3e96f2e4",
+      "47f60ea2-e21c-43a5-a36d-0f256ec37db7",
+      "49d78075-e859-44d4-8760-491cd45beaf3",
+      "4b5b8481-d331-4932-8b06-7fa8156971ae",
+      "4f7a229d-6ce1-4c1c-9324-5218e04cd830",
+      "53073ee8-200e-4734-af20-595b4240c9e2",
+      "544a2c41-457e-409f-85f8-30653b32daef",
+      "6e86ad59-3a8e-47f3-bdc7-aab771fe1dc6",
+      "77907ede-efab-4d6c-9765-47fbf9396f80",
+      "79acc0a0-5ea2-4eaa-a576-42a928ade862",
+      "84cf740e-dd4e-4c90-8c44-31cbdb04d1f0",
+      "8b842459-3c9f-4765-8b66-0990c64cbc17",
+      "96c1abfe-0f33-4685-93be-531230727a6f",
+      "98de818a-4819-4578-abd0-0f94f520ed74",
+      "98f62aac-932a-400d-aae7-2bfe7b174fd1",
+      "a4481221-620d-4bc5-aa45-6fe4a8d9b937",
+      "a4f5290e-cc2b-435e-a9cf-fee503d6ec87",
+      "a599bc00-a225-4fec-b870-0e2785dcca5f",
+      "ac02dea7-207b-415a-b901-d1e0a14f51e7",
+      "adf70783-f2b3-40c4-b99c-825b300daed9",
+      "c7596eab-52eb-43f3-9a0a-bc7b908a9683",
+      "cb82fb14-60fd-419b-814f-488dcff699e0",
+      "cbfd008f-75d1-4798-a83a-56705a5a2f9d",
+      "cff30002-a803-4095-97a5-6fcc1092d6ea",
+      "ddfacba2-8e6f-4d40-b358-4da0a6c0567a",
+      "e273a8e9-964e-404b-a2c2-c8ada923c270",
+      "f5a92509-4a0c-4872-909d-59df10f95c58",
+      "f6704672-5ed9-4a73-94ed-2cf53b2b0d08",
+      "fda6ece4-dd66-4735-836e-022ddf073ba1"
+    ]
+  },
+  "4011658": {
+    "date": "2018-01-09",
+    "uuid": "d9881fdc-c105-48fd-9db6-4dfbbc38cb30",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011658",
+    "uuid_x64": [
+      "d9881fdc-c105-48fd-9db6-4dfbbc38cb30"
+    ],
+    "uuid_x86": [
+      "948687b3-6235-4a35-8c1c-80c018f3b03a"
+    ]
+  },
+  "4011611": {
+    "date": "2018-01-09",
+    "uuid": "01b2ce6b-200e-4e54-8874-ee45d5f12ef7",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011611",
+    "uuid_x64": [
+      "01b2ce6b-200e-4e54-8874-ee45d5f12ef7"
+    ],
+    "uuid_x86": [
+      "3b2c376c-ea57-4925-b81d-3b765d456f2b"
+    ]
+  },
+  "4011612": {
+    "date": "2017-12-12",
+    "uuid": "8c0e84f3-1d9c-4794-b5e5-639c12f3f87b",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011612",
+    "uuid_x64": [
+      "8c0e84f3-1d9c-4794-b5e5-639c12f3f87b"
+    ],
+    "uuid_x86": [
+      "8230d598-8ab1-4efc-89b6-d3507a6dfd20"
+    ]
+  },
+  "4011618": {
+    "date": "2017-11-28",
+    "uuid": "0f435635-25e3-47a3-bed3-020f15f39604",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011618",
+    "uuid_x64": [
+      "0f435635-25e3-47a3-bed3-020f15f39604",
+      "13a2149a-4d3a-4f59-a325-0f240814c719",
+      "19ea1954-00f5-49c2-9b15-a4435c71472d",
+      "1fa89a33-e3c9-45dc-9c49-b6e32c04a92d",
+      "209bebf7-f2aa-463c-9b77-689fbf4b9ae0",
+      "230e7994-d7cc-46c2-b03c-6ebc9b848d04",
+      "2add0785-3c50-438d-8018-6f600cdeed7f",
+      "2b8f54d0-e240-48f5-aa06-421652339325",
+      "319c6026-f7ed-480f-83ad-76da45f833b4",
+      "320ebf2c-7942-42de-b6db-0aeaebf8e910",
+      "408f8ca0-f176-4409-836b-29e57a4e680a",
+      "51761170-e2cc-4de5-a45b-56b47d758e37",
+      "5727f9ab-b034-48ba-a6ed-d80dbc45b4d1",
+      "6dcbe074-d9b2-4e03-9108-a0d8b3823f36",
+      "6e6d0e8c-fdf4-4b23-8473-5e15d20f35d6",
+      "6f4af645-ca7b-4c70-bd86-ccf60e308f40",
+      "71aec5fe-94a9-415f-b84a-d968000140ce",
+      "762b1b94-04dd-4132-8a33-f8c9a1766145",
+      "89d72c6f-7b60-4bd1-b0e3-991b74e40faf",
+      "90b678dd-ae26-49dd-b69a-342669b1a608",
+      "99b7623f-b914-4595-a7b1-7381c4ebb586",
+      "a188be9c-fd73-4060-8e0b-dfce8cdc9074",
+      "aa939807-28b7-4223-b6eb-4283ca3fc54b",
+      "acf97ed5-c4f6-4543-8c2d-9a0c22043fef",
+      "b49256d5-93f6-4a9c-b1da-ecdd5fc5d03a",
+      "c4ce6005-0dde-4e84-90bf-bfe35c35c518",
+      "c93a4c7c-2355-4e63-ba2a-f92b60fc2924",
+      "c9e35b51-a722-478a-92c5-90fed2890414",
+      "d810c62b-72b1-489a-a569-7393d108febc",
+      "dea99bd7-6e0c-4806-8d75-2163dd920efd",
+      "eab2a5d4-6940-4356-ad51-90e2f102d2c8",
+      "ed9cfead-3901-4bd4-b9b8-68c7d3f331e9",
+      "f4fb7d4e-6756-4811-a326-c07c241e1601",
+      "f6040da2-09b9-4f96-8bf3-845bec77b548",
+      "f683af7a-78d6-43ec-a5fc-9ac9225121d8"
+    ],
+    "uuid_x86": [
+      "0188c2ec-0f53-469c-8f71-5afd6bfc8461",
+      "082c5509-c18f-4dbb-bbc2-df45363abf1d",
+      "13fc8588-812c-4f12-814b-c252a325fcbf",
+      "14724059-aa26-4a10-ba95-60d1b8790391",
+      "242f6092-a5fe-4cef-8e52-c90afe35b079",
+      "26900c32-1600-45b7-9215-17ff44b3b4fc",
+      "36e0cc27-377b-41e7-9345-c7018a2ea25a",
+      "3a7aa16e-4a72-477b-8aca-4d5abb0e3b3c",
+      "40bd218a-a1b1-47fd-b80b-13db51b826c5",
+      "44a6c00d-fdb7-479a-b6de-32f2029fb4f6",
+      "457a68f8-ea5a-4319-9ac3-19f1d2afad58",
+      "48a9a078-c385-468a-bd33-f0c397a24777",
+      "52af3113-2633-4781-94e4-b5fee8b0eb23",
+      "5457fc20-78aa-498a-b7e9-1d033ece4a81",
+      "5a940649-004c-4088-ad36-f7e3e377edea",
+      "690ab4eb-8323-43e4-a262-46c2bb4efd71",
+      "6fecdcd7-ef63-4824-a9a1-44153e6b3399",
+      "858e443d-5815-4572-8f6e-d0b5aef379fb",
+      "8b8bd360-565e-48c6-a7ab-849048149845",
+      "a2c657a0-4938-40cc-a569-3cab8e1e000e",
+      "ab62f1ba-14f8-48f8-9779-4626e6851b09",
+      "aeec1521-1a02-4ec0-a05c-ea477b1393a0",
+      "bd672718-7e54-4af1-9d58-7e2c19472a68",
+      "c8b92cdc-be78-4958-801f-09a74953d83c",
+      "d911089c-28b6-48ab-8ba2-247e0cf5e4c1",
+      "da13e485-b8cc-4dbf-a294-d8427ab6b2c3",
+      "df8c5dd6-e7df-46f6-bab1-e8b27554284d",
+      "e9a36679-bcfe-46c1-a1bb-752118602311",
+      "ead0472a-6145-4806-994e-2ea15e5655d3",
+      "ecd2446d-f25b-4269-9d7f-71b786e68ff1",
+      "eee1039c-c663-433d-a207-2729201ba8b2",
+      "f2cc89c9-f7ce-416f-bac2-ea3111ed2425",
+      "f7a7a0c9-1e6d-4c7a-a376-81a7fd854d26",
+      "f96bc680-fcc5-4900-88c4-a66412cf615b",
+      "fc2aa7b3-f147-4120-8205-27dc9c0fc745"
+    ]
+  },
+  "4011268": {
+    "date": "2017-11-14",
+    "uuid": "f212421c-2c9d-4828-b6b3-ed36d654eed4",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011268",
+    "uuid_x64": [
+      "f212421c-2c9d-4828-b6b3-ed36d654eed4"
+    ],
+    "uuid_x86": [
+      "66cf3899-eed3-4e7a-bbb1-f9d8b0a12ab5"
+    ]
+  },
+  "2553204": {
+    "date": "2017-11-14",
+    "uuid": "9f12486d-6bc8-4b44-b9cd-379217792fc9",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2553204",
+    "uuid_x64": [
+      "9f12486d-6bc8-4b44-b9cd-379217792fc9",
+      "c1d23eb0-9d91-480a-980e-c6c6285fe57f"
+    ],
+    "uuid_x86": [
+      "518c30b4-9e1a-41cc-9c2f-0ee885dca859",
+      "9b405e86-baad-4765-aba5-9deedb757e5e"
+    ]
+  },
+  "2553338": {
+    "date": "2017-10-10",
+    "uuid": "8a73f701-8ca9-4457-a2c3-61776f288dae",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2553338",
+    "uuid_x64": [
+      "8a73f701-8ca9-4457-a2c3-61776f288dae"
+    ],
+    "uuid_x86": [
+      "14e73852-cbd2-456a-a9a8-7f0c10f1fa40"
+    ]
+  },
+  "3213627": {
+    "date": "2017-10-10",
+    "uuid": "7c2021cd-3b95-46a4-a899-86358f3af492",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3213627",
+    "uuid_x64": [
+      "7c2021cd-3b95-46a4-a899-86358f3af492"
+    ],
+    "uuid_x86": [
+      "4b833bbc-8be6-4355-9a8f-3e4eef36d1d0"
+    ]
+  },
+  "2837599": {
+    "date": "2017-10-10",
+    "uuid": "438f0890-c3f5-411e-96df-e8bd8eadf927",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2837599",
+    "uuid_x64": [
+      "438f0890-c3f5-411e-96df-e8bd8eadf927"
+    ],
+    "uuid_x86": [
+      "54ccbc02-879e-4aa1-b817-12418ce8dfcd"
+    ]
+  },
+  "3213631": {
+    "date": "2017-09-12",
+    "uuid": "7083b488-8aff-4113-8581-384eba2cdb37",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3213631",
+    "uuid_x64": [
+      "7083b488-8aff-4113-8581-384eba2cdb37"
+    ],
+    "uuid_x86": [
+      "9c1e1b48-fc01-4698-824c-4a3767377eae"
+    ]
+  },
+  "4011055": {
+    "date": "2017-09-12",
+    "uuid": "2da0f371-b90c-496d-8f41-31bedc76750e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011055",
+    "uuid_x64": [
+      "2da0f371-b90c-496d-8f41-31bedc76750e"
+    ],
+    "uuid_x86": [
+      "2e61ff3b-c5c0-4f67-8f91-f86099af80f0"
+    ]
+  },
+  "3213638": {
+    "date": "2017-09-12",
+    "uuid": "dfdbbd55-fdc3-47ad-8570-c68aaf946fe9",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3213638",
+    "uuid_x64": [
+      "dfdbbd55-fdc3-47ad-8570-c68aaf946fe9"
+    ],
+    "uuid_x86": [
+      "f242d798-dc9f-48ed-b493-f033a4999345"
+    ]
+  },
+  "3213626": {
+    "date": "2017-09-12",
+    "uuid": "9afb2c02-b8b1-4816-b851-0dee596d2d9e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3213626",
+    "uuid_x64": [
+      "9afb2c02-b8b1-4816-b851-0dee596d2d9e"
+    ],
+    "uuid_x86": [
+      "2bb1487f-b287-41a9-b0ec-01b42aa4759e"
+    ]
+  },
+  "3141537": {
+    "date": "2017-09-12",
+    "uuid": "cf71bc64-2331-40ed-9be1-261113969c0b",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3141537",
+    "uuid_x64": [
+      "cf71bc64-2331-40ed-9be1-261113969c0b"
+    ],
+    "uuid_x86": [
+      "0c646d3e-697d-4463-a6ea-afb3493c5cea"
+    ]
+  },
+  "3213624": {
+    "date": "2017-07-11",
+    "uuid": "6df50b8f-e7a1-4519-962a-fb82c3fcb36d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3213624",
+    "uuid_x64": [
+      "6df50b8f-e7a1-4519-962a-fb82c3fcb36d"
+    ],
+    "uuid_x86": [
+      "3658f96e-a521-429d-a9a9-e70e30f5d830"
+    ]
+  },
+  "3203468": {
+    "date": "2017-07-11",
+    "uuid": "e78d4a67-e6a2-447f-be1d-93568afb4f14",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3203468",
+    "uuid_x64": [
+      "e78d4a67-e6a2-447f-be1d-93568afb4f14"
+    ],
+    "uuid_x86": [
+      "7a599998-ca41-4840-90ea-8143724e5c6a"
+    ]
+  },
+  "3191844": {
+    "date": "2017-06-13",
+    "uuid": "441e569c-9a9a-4b82-902a-d613ffc59e1b",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3191844",
+    "uuid_x64": [
+      "441e569c-9a9a-4b82-902a-d613ffc59e1b"
+    ],
+    "uuid_x86": [
+      "90657686-a7e1-4e09-9bd2-10d279478578"
+    ]
+  },
+  "3191848": {
+    "date": "2017-06-13",
+    "uuid": "116a8e51-d9e9-4cd8-8604-8f311aedb603",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3191848",
+    "uuid_x64": [
+      "116a8e51-d9e9-4cd8-8604-8f311aedb603"
+    ],
+    "uuid_x86": [
+      "52a1b49d-02e3-4ecb-b4a1-2712b84938db"
+    ]
+  },
+  "3203463": {
+    "date": "2017-06-13",
+    "uuid": "7a8db3d1-cbe9-48d0-8ed1-cd9a0f2c095c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3203463",
+    "uuid_x86": [
+      "7a8db3d1-cbe9-48d0-8ed1-cd9a0f2c095c"
+    ]
+  },
+  "3203461": {
+    "date": "2017-06-13",
+    "uuid": "b68c4145-b2d6-4d0a-bc8c-1144d4c89621",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3203461",
+    "uuid_x64": [
+      "b68c4145-b2d6-4d0a-bc8c-1144d4c89621"
+    ],
+    "uuid_x86": [
+      "6da5d7e9-827b-43e7-afc3-6008ff5b8271"
+    ]
+  },
+  "3118389": {
+    "date": "2017-06-13",
+    "uuid": "92f6f59b-71b8-4a40-98e5-b3e42f38ed44",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3118389",
+    "uuid_x64": [
+      "92f6f59b-71b8-4a40-98e5-b3e42f38ed44"
+    ],
+    "uuid_x86": [
+      "4b20f350-9ed5-4fcb-b5e2-4e5856cacff0"
+    ]
+  },
+  "3191908": {
+    "date": "2017-06-13",
+    "uuid": "5ed419f7-2758-4dd1-b5b4-2aaee0ce468a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3191908",
+    "uuid_x64": [
+      "5ed419f7-2758-4dd1-b5b4-2aaee0ce468a"
+    ],
+    "uuid_x86": [
+      "3d5594e2-20dc-4714-8b1f-521061557021"
+    ]
+  },
+  "3203460": {
+    "date": "2017-06-13",
+    "uuid": "a40c5f37-8b75-43f2-ab05-586e00b1d35d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3203460",
+    "uuid_x64": [
+      "a40c5f37-8b75-43f2-ab05-586e00b1d35d"
+    ],
+    "uuid_x86": [
+      "67b7c607-b296-47d5-b23a-1e7a3b090e16"
+    ]
+  },
+  "2589382": {
+    "date": "2017-05-31",
+    "uuid": "e9ca8a92-d023-4bd4-a318-4b09d2d9fc02",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2589382",
+    "uuid_x64": [
+      "e9ca8a92-d023-4bd4-a318-4b09d2d9fc02"
+    ],
+    "uuid_x86": [
+      "d98b182b-93d2-409d-a01a-18ca02d22721"
+    ]
+  },
+  "3118310": {
+    "date": "2017-05-30",
+    "uuid": "9895044d-5aae-4c7e-9ebc-b528f5b4e921",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3118310",
+    "uuid_x64": [
+      "9895044d-5aae-4c7e-9ebc-b528f5b4e921"
+    ],
+    "uuid_x86": [
+      "c59a1bb2-ff1f-427a-a8d7-2cab1cb3e7d1"
+    ]
+  },
+  "3191841": {
+    "date": "2017-05-30",
+    "uuid": "66c49403-a93b-4eba-9f9d-dd5d564aba81",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3191841",
+    "uuid_x64": [
+      "66c49403-a93b-4eba-9f9d-dd5d564aba81"
+    ],
+    "uuid_x86": [
+      "093e86d8-da21-4090-822d-f281c6c09318"
+    ]
+  },
+  "3178688": {
+    "date": "2017-03-14",
+    "uuid": "2dc720fa-fb0e-46b1-b91e-a1563c6e19a4",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3178688",
+    "uuid_x64": [
+      "2dc720fa-fb0e-46b1-b91e-a1563c6e19a4"
+    ],
+    "uuid_x86": [
+      "322c28f5-349c-468a-ac94-901616f52372"
+    ]
+  },
+  "3178686": {
+    "date": "2017-03-14",
+    "uuid": "1d62f900-6efa-4f58-8839-b19acc974dbe",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3178686",
+    "uuid_x64": [
+      "1d62f900-6efa-4f58-8839-b19acc974dbe"
+    ],
+    "uuid_x86": [
+      "d2b33545-2974-4477-ba45-e332c0f7b69c"
+    ]
+  },
+  "3127958": {
+    "date": "2017-03-14",
+    "uuid": "1364b203-6f20-4b86-a4cf-c977bf37eb8c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3127958",
+    "uuid_x64": [
+      "1364b203-6f20-4b86-a4cf-c977bf37eb8c"
+    ],
+    "uuid_x86": [
+      "e809e85f-8d03-43ba-b870-55dfd2084b01"
+    ]
+  },
+  "3114395": {
+    "date": "2016-12-13",
+    "uuid": "525e2075-9c01-4c71-a45d-e3c1612cc2cd",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3114395",
+    "uuid_x64": [
+      "525e2075-9c01-4c71-a45d-e3c1612cc2cd"
+    ],
+    "uuid_x86": [
+      "df66c1c1-7fab-4a43-886c-5203d1495bd8"
+    ]
+  },
+  "3115120": {
+    "date": "2016-11-08",
+    "uuid": "cccbc4f6-ce28-4040-a034-6cf50ea1082a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3115120",
+    "uuid_x64": [
+      "cccbc4f6-ce28-4040-a034-6cf50ea1082a"
+    ],
+    "uuid_x86": [
+      "57460e64-0e98-46c3-9fdd-5a6b410b9e2e"
+    ]
+  },
+  "2553432": {
+    "date": "2016-09-13",
+    "uuid": "0c5350b7-7ff1-4e3f-b758-0eace735fd4f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2553432",
+    "uuid_x64": [
+      "0c5350b7-7ff1-4e3f-b758-0eace735fd4f"
+    ],
+    "uuid_x86": [
+      "9badf612-4854-4023-9867-76e3677311af"
+    ]
+  },
+  "3114885": {
+    "date": "2016-08-09",
+    "uuid": "8497c786-d10f-4844-b7f1-5a4a1e151a75",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3114885",
+    "uuid_x64": [
+      "8497c786-d10f-4844-b7f1-5a4a1e151a75"
+    ],
+    "uuid_x86": [
+      "4ca07bc3-8c95-4644-be17-040a3964a02a"
+    ]
+  },
+  "3101520": {
+    "date": "2016-05-10",
+    "uuid": "1e5f0476-1148-43b8-bfc4-10a1a29ddc32",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3101520",
+    "uuid_x86": [
+      "1e5f0476-1148-43b8-bfc4-10a1a29ddc32"
+    ]
+  },
+  "3054984": {
+    "date": "2016-05-10",
+    "uuid": "c51e7963-4eab-4a60-aec9-ba7b69cb0b51",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3054984",
+    "uuid_x64": [
+      "c51e7963-4eab-4a60-aec9-ba7b69cb0b51"
+    ],
+    "uuid_x86": [
+      "35c6b5dc-c065-4d9a-a71f-9d0a6beb4df9"
+    ]
+  },
+  "2956063": {
+    "date": "2016-03-08",
+    "uuid": "c1c8e494-97e8-458e-9c69-75fc8d8754f2",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2956063",
+    "uuid_x86": [
+      "c1c8e494-97e8-458e-9c69-75fc8d8754f2"
+    ]
+  },
+  "3114414": {
+    "date": "2016-03-08",
+    "uuid": "79e90f05-5f67-4489-b0f7-17af12b25ecd",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3114414",
+    "uuid_x64": [
+      "79e90f05-5f67-4489-b0f7-17af12b25ecd"
+    ],
+    "uuid_x86": [
+      "d3748713-6e6d-4687-9da6-36c116f62f07"
+    ]
+  },
+  "2881029": {
+    "date": "2016-01-12",
+    "uuid": "3b158fbc-892b-4d1b-8c02-91682088ad72",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2881029",
+    "uuid_x86": [
+      "3b158fbc-892b-4d1b-8c02-91682088ad72"
+    ]
+  },
+  "3085528": {
+    "date": "2015-12-08",
+    "uuid": "b0a3cb4c-062f-4061-a219-a00bd1dc4198",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3085528",
+    "uuid_x64": [
+      "b0a3cb4c-062f-4061-a219-a00bd1dc4198"
+    ],
+    "uuid_x86": [
+      "d7ba6a6e-7884-4042-a2ce-f236c43a0989"
+    ]
+  },
+  "2899516": {
+    "date": "2015-11-10",
+    "uuid": "08063384-89ae-4032-8a6d-57c51cb990e1",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2899516",
+    "uuid_x64": [
+      "08063384-89ae-4032-8a6d-57c51cb990e1"
+    ],
+    "uuid_x86": [
+      "71036b5a-100f-4d56-9cf9-aae9f8aa3e01"
+    ]
+  },
+  "2878230": {
+    "date": "2015-11-10",
+    "uuid": "735590c7-9f3a-4158-a9ad-74bb61096142",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2878230",
+    "uuid_x64": [
+      "735590c7-9f3a-4158-a9ad-74bb61096142"
+    ],
+    "uuid_x86": [
+      "33e99438-34fd-464c-9a35-0c248b4d5f58"
+    ]
+  },
+  "3085614": {
+    "date": "2015-11-10",
+    "uuid": "cb164dab-a0ca-4ac6-b547-51bb1cdf0669",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3085614",
+    "uuid_x64": [
+      "cb164dab-a0ca-4ac6-b547-51bb1cdf0669"
+    ],
+    "uuid_x86": [
+      "f03c1ffc-cde1-41e7-a4be-20202872a5cf"
+    ]
+  },
+  "2817478": {
+    "date": "2015-11-10",
+    "uuid": "5b266cee-5fd2-4b69-a18a-787fb50e6c32",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2817478",
+    "uuid_x64": [
+      "5b266cee-5fd2-4b69-a18a-787fb50e6c32"
+    ],
+    "uuid_x86": [
+      "b1bbd02b-d4c3-48c3-b648-1852de5d2c8e"
+    ]
+  },
+  "3054978": {
+    "date": "2015-11-10",
+    "uuid": "e0656f86-4624-49ef-9fad-d625c737f5b3",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3054978",
+    "uuid_x64": [
+      "e0656f86-4624-49ef-9fad-d625c737f5b3"
+    ],
+    "uuid_x86": [
+      "74c9cc51-3769-4ce2-9127-e23574725449"
+    ]
+  },
+  "2553313": {
+    "date": "2015-08-11",
+    "uuid": "4bebed5b-036a-49c4-b6a1-02d8d747ed9c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2553313",
+    "uuid_x64": [
+      "4bebed5b-036a-49c4-b6a1-02d8d747ed9c"
+    ],
+    "uuid_x86": [
+      "f26e1911-9cf6-4082-8349-456230bc04ec"
+    ]
+  },
+  "2598244": {
+    "date": "2015-08-11",
+    "uuid": "de51c232-9e7c-4682-a818-71d2de1a644a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2598244",
+    "uuid_x64": [
+      "de51c232-9e7c-4682-a818-71d2de1a644a"
+    ],
+    "uuid_x86": [
+      "aaa34820-0955-45db-b5a6-3048bb56843f"
+    ]
+  },
+  "2965310": {
+    "date": "2015-08-11",
+    "uuid": "42a8c8ac-b7bd-4fa0-839f-80b135c3632c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2965310",
+    "uuid_x64": [
+      "42a8c8ac-b7bd-4fa0-839f-80b135c3632c"
+    ],
+    "uuid_x86": [
+      "fbe46296-974f-4eaf-ba1f-3f57787e932b"
+    ]
+  },
+  "3054834": {
+    "date": "2015-06-09",
+    "uuid": "834d0c90-019b-495b-bb13-c99a7c324c98",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3054834",
+    "uuid_x64": [
+      "834d0c90-019b-495b-bb13-c99a7c324c98"
+    ],
+    "uuid_x86": [
+      "fe36d04a-6c69-4401-85f3-a11e3973efbb"
+    ]
+  },
+  "3054848": {
+    "date": "2015-06-09",
+    "uuid": "d9284258-d80d-4514-87c8-ae8bd3a94519",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3054848",
+    "uuid_x64": [
+      "d9284258-d80d-4514-87c8-ae8bd3a94519"
+    ],
+    "uuid_x86": [
+      "79ebf15b-3343-41fb-bf88-9bd6b4253fc0"
+    ]
+  },
+  "2965242": {
+    "date": "2015-05-12",
+    "uuid": "c3e80cdd-09c3-41e5-8792-b84ee9cc950e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2965242",
+    "uuid_x64": [
+      "c3e80cdd-09c3-41e5-8792-b84ee9cc950e"
+    ],
+    "uuid_x86": [
+      "be503ccf-4a60-4d6f-bf4f-6e118ad828b0"
+    ]
+  },
+  "2999412": {
+    "date": "2015-05-12",
+    "uuid": "48398bd1-1be2-4d9a-aa75-cf05a5e0e279",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2999412",
+    "uuid_x64": [
+      "48398bd1-1be2-4d9a-aa75-cf05a5e0e279"
+    ],
+    "uuid_x86": [
+      "b30670b6-5cd2-49d5-97da-6ceb9292267d"
+    ]
+  },
+  "2956076": {
+    "date": "2015-03-10",
+    "uuid": "0018f350-75b1-4748-a5fb-790924df4aa1",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2956076",
+    "uuid_x64": [
+      "0018f350-75b1-4748-a5fb-790924df4aa1"
+    ],
+    "uuid_x86": [
+      "f3201fb1-80ac-4e3e-917c-e945c37d340e"
+    ]
+  },
+  "2956073": {
+    "date": "2015-02-10",
+    "uuid": "ff5f5b53-aacf-4456-bf1c-ac21f430eac2",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2956073",
+    "uuid_x64": [
+      "ff5f5b53-aacf-4456-bf1c-ac21f430eac2"
+    ],
+    "uuid_x86": [
+      "3adf89ee-4a68-4386-bd41-651e1768f204"
+    ]
+  },
+  "2920748": {
+    "date": "2015-02-10",
+    "uuid": "5b4131e2-b6c5-47a3-a373-897e93f5496a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2920748",
+    "uuid_x64": [
+      "5b4131e2-b6c5-47a3-a373-897e93f5496a"
+    ],
+    "uuid_x86": [
+      "7ac78292-3a54-4100-837e-140fa85bb0bc"
+    ]
+  },
+  "2553154": {
+    "date": "2014-12-09",
+    "uuid": "51e74766-9f6d-4e29-a14a-630b11a303b7",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2553154",
+    "uuid_x64": [
+      "51e74766-9f6d-4e29-a14a-630b11a303b7"
+    ],
+    "uuid_x86": [
+      "88a639ba-51a7-4f6a-a14f-469a1ded933c"
+    ]
+  },
+  "2810073": {
+    "date": "2014-05-13",
+    "uuid": "20c03f3c-cf50-4469-9e6a-c4f74622a160",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2810073",
+    "uuid_x86": [
+      "20c03f3c-cf50-4469-9e6a-c4f74622a160"
+    ]
+  },
+  "2589288": {
+    "date": "2014-05-13",
+    "uuid": "9da91423-458d-439e-ae2f-7040ff66acec",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2589288",
+    "uuid_x64": [
+      "9da91423-458d-439e-ae2f-7040ff66acec"
+    ],
+    "uuid_x86": [
+      "bf22ed83-ee2d-4902-a262-31738df71828"
+    ]
+  },
+  "2687423": {
+    "date": "2013-09-10",
+    "uuid": "46c566c2-81f3-43a5-908d-a0f3c9988874",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2687423",
+    "uuid_x64": [
+      "46c566c2-81f3-43a5-908d-a0f3c9988874"
+    ],
+    "uuid_x86": [
+      "5923c276-0628-4ba4-be3d-e56aa029a14b"
+    ]
+  },
+  "2687413": {
+    "date": "2013-09-10",
+    "uuid": "c0e0de56-7cb9-4500-b7c8-e4bc96bb34ca",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2687413",
+    "uuid_x64": [
+      "c0e0de56-7cb9-4500-b7c8-e4bc96bb34ca"
+    ],
+    "uuid_x86": [
+      "5d11fce9-54d1-44bd-820c-25af883f7f8b"
+    ]
+  },
+  "5002400": {
+    "date": "2023-07-11",
+    "uuid": "a5c58adf-6702-4668-9fd9-6df97e400841",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002400",
+    "uuid_x64": [
+      "a5c58adf-6702-4668-9fd9-6df97e400841"
+    ],
+    "uuid_x86": [
+      "8c1e2a83-e2a2-44d9-876a-3b1864a5bc0c"
+    ]
+  },
+  "5002279": {
+    "date": "2022-10-11",
+    "uuid": "25ea7b8c-6f32-4c40-bd8f-793724c02ec3",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002279",
+    "uuid_x64": [
+      "25ea7b8c-6f32-4c40-bd8f-793724c02ec3"
+    ],
+    "uuid_x86": [
+      "2d2d6dee-3ec8-4871-a7d6-1a056a92846c"
+    ]
+  },
+  "5002166": {
+    "date": "2022-09-13",
+    "uuid": "b4dc74f3-47ea-426a-86ab-8b4cfb6185ca",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002166",
+    "uuid_x64": [
+      "b4dc74f3-47ea-426a-86ab-8b4cfb6185ca"
+    ],
+    "uuid_x86": [
+      "c6d7a1cc-9988-49a6-9dec-a28c5f06f5db"
+    ]
+  },
+  "4484347": {
+    "date": "2022-05-10",
+    "uuid": "0fb5c4b7-b0d7-4aea-b4c6-9fa93eba10eb",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484347",
+    "uuid_x64": [
+      "0fb5c4b7-b0d7-4aea-b4c6-9fa93eba10eb"
+    ],
+    "uuid_x86": [
+      "132febde-bb46-46e8-844e-ae0071f149a9"
+    ]
+  },
+  "5002146": {
+    "date": "2022-02-08",
+    "uuid": "2234fa9f-25b4-4bda-a55f-0c7a5d9a9cf4",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002146",
+    "uuid_x64": [
+      "2234fa9f-25b4-4bda-a55f-0c7a5d9a9cf4"
+    ],
+    "uuid_x86": [
+      "5bd41107-fc3d-480c-9574-7c15b127e006"
+    ]
+  },
+  "5002064": {
+    "date": "2022-01-11",
+    "uuid": "0613405e-534e-40f2-b6ed-579f84ee1cd8",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002064",
+    "uuid_x64": [
+      "0613405e-534e-40f2-b6ed-579f84ee1cd8"
+    ],
+    "uuid_x86": [
+      "50c9b95d-e92a-460a-b1ec-cec396f729a1"
+    ]
+  },
+  "5002119": {
+    "date": "2022-01-11",
+    "uuid": "7ef5c36f-51a9-4e73-84db-ebcfd5885a14",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002119",
+    "uuid_x64": [
+      "7ef5c36f-51a9-4e73-84db-ebcfd5885a14"
+    ],
+    "uuid_x86": [
+      "31ae1312-d3a4-47f3-9dfa-7a02a749b85e"
+    ]
+  },
+  "5002101": {
+    "date": "2021-12-14",
+    "uuid": "2204bcea-7913-4da1-9831-8ddc08b07e73",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002101",
+    "uuid_x64": [
+      "2204bcea-7913-4da1-9831-8ddc08b07e73"
+    ],
+    "uuid_x86": [
+      "bb6ab33f-9021-4365-8254-6c5a52e01581"
+    ]
+  },
+  "5002038": {
+    "date": "2021-11-09",
+    "uuid": "6ca7f790-34b4-4bfc-8610-8815672d10cb",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002038",
+    "uuid_x64": [
+      "6ca7f790-34b4-4bfc-8610-8815672d10cb"
+    ],
+    "uuid_x86": [
+      "706f5e42-3a2e-48af-9f2b-254b845d1784"
+    ]
+  },
+  "5002035": {
+    "date": "2021-11-09",
+    "uuid": "222f0a7a-2192-4a6b-b15c-39de3952e578",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002035",
+    "uuid_x64": [
+      "222f0a7a-2192-4a6b-b15c-39de3952e578"
+    ],
+    "uuid_x86": [
+      "177b699d-f579-412a-b134-088bb641b175"
+    ]
+  },
+  "5001985": {
+    "date": "2021-10-12",
+    "uuid": "16a54966-2994-44a3-bbd0-e0a665bf561f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001985",
+    "uuid_x64": [
+      "16a54966-2994-44a3-bbd0-e0a665bf561f"
+    ],
+    "uuid_x86": [
+      "992bcaf2-8ec8-4d5b-a1cd-cad4f8c68a6e"
+    ]
+  },
+  "5002007": {
+    "date": "2021-09-14",
+    "uuid": "953a49f4-66b0-4508-ba87-396c313c225a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002007",
+    "uuid_x64": [
+      "953a49f4-66b0-4508-ba87-396c313c225a"
+    ],
+    "uuid_x86": [
+      "531c6148-626b-4bac-89a4-9f2794224c1b"
+    ]
+  },
+  "5001958": {
+    "date": "2021-09-14",
+    "uuid": "d7b3b070-c81f-465b-b489-2bb80938fabf",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001958",
+    "uuid_x64": [
+      "d7b3b070-c81f-465b-b489-2bb80938fabf"
+    ],
+    "uuid_x86": [
+      "2608e5b3-5829-432e-bf2f-439b8e4f65a9"
+    ]
+  },
+  "5001983": {
+    "date": "2021-07-13",
+    "uuid": "0ea671cc-8250-4550-b310-d15eff8c7fee",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001983",
+    "uuid_x64": [
+      "0ea671cc-8250-4550-b310-d15eff8c7fee"
+    ],
+    "uuid_x86": [
+      "306ca8d2-869b-40d0-afbc-3693a1caf2c5"
+    ]
+  },
+  "5001953": {
+    "date": "2021-06-08",
+    "uuid": "f7f449c4-2855-4cb3-828b-0752c45d6441",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001953",
+    "uuid_x64": [
+      "f7f449c4-2855-4cb3-828b-0752c45d6441"
+    ],
+    "uuid_x86": [
+      "60c3666c-dd10-44b4-acb6-c6866b142df4"
+    ]
+  },
+  "5001955": {
+    "date": "2021-06-08",
+    "uuid": "ae74f3b9-dcc1-4c27-b37c-5538ce6b0929",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001955",
+    "uuid_x64": [
+      "ae74f3b9-dcc1-4c27-b37c-5538ce6b0929"
+    ],
+    "uuid_x86": [
+      "86a2f214-e4a2-4c0c-b03b-c0ec3b4e8d66"
+    ]
+  },
+  "5001925": {
+    "date": "2021-05-11",
+    "uuid": "2e9aebb2-4d5a-4edf-a430-4453b609e509",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001925",
+    "uuid_x64": [
+      "2e9aebb2-4d5a-4edf-a430-4453b609e509"
+    ],
+    "uuid_x86": [
+      "b50b6b5d-9176-44d6-a226-d583bcf1f657"
+    ]
+  },
+  "5001927": {
+    "date": "2021-05-11",
+    "uuid": "a4945f45-7b38-43e5-869c-1ea2d940f178",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001927",
+    "uuid_x64": [
+      "a4945f45-7b38-43e5-869c-1ea2d940f178"
+    ],
+    "uuid_x86": [
+      "906f5c43-16fc-475b-916d-686165519ed9"
+    ]
+  },
+  "4493206": {
+    "date": "2021-05-11",
+    "uuid": "1608819a-a4b7-4394-9726-ee73db52a806",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493206",
+    "uuid_x64": [
+      "1608819a-a4b7-4394-9726-ee73db52a806"
+    ],
+    "uuid_x86": [
+      "cdb2f447-5817-4d18-a883-b85cf2fb65c3"
+    ]
+  },
+  "4504727": {
+    "date": "2021-04-13",
+    "uuid": "1da75c37-6f78-431b-8991-0eff090aabf2",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4504727",
+    "uuid_x64": [
+      "1da75c37-6f78-431b-8991-0eff090aabf2"
+    ],
+    "uuid_x86": [
+      "97f2eb27-9a4c-4a9a-88c2-56efd745c0ae"
+    ]
+  },
+  "4486762": {
+    "date": "2021-01-12",
+    "uuid": "ade7c145-d4f2-4921-b16a-721994a92853",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4486762",
+    "uuid_x64": [
+      "ade7c145-d4f2-4921-b16a-721994a92853"
+    ],
+    "uuid_x86": [
+      "de71d865-6c29-4e81-8082-b4e216baf120"
+    ]
+  },
+  "4484520": {
+    "date": "2020-11-10",
+    "uuid": "9431c55e-563d-43c6-9a10-0db42f3cb3ae",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484520",
+    "uuid_x64": [
+      "9431c55e-563d-43c6-9a10-0db42f3cb3ae"
+    ],
+    "uuid_x86": [
+      "adb93250-a83f-4d16-8624-526cf51c7228"
+    ]
+  },
+  "4484435": {
+    "date": "2020-10-13",
+    "uuid": "27cfb340-2d0f-4d93-981b-852698659351",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484435",
+    "uuid_x64": [
+      "27cfb340-2d0f-4d93-981b-852698659351"
+    ],
+    "uuid_x86": [
+      "f9e2648d-5bf5-4939-bf15-15671f565d27"
+    ]
+  },
+  "4484369": {
+    "date": "2020-06-09",
+    "uuid": "bef21a8b-9a7a-4682-a9a8-675d6d0abd3e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484369",
+    "uuid_x64": [
+      "bef21a8b-9a7a-4682-a9a8-675d6d0abd3e"
+    ],
+    "uuid_x86": [
+      "6b6bfa39-c3d3-41ee-95c9-7cda5e7edc5d"
+    ]
+  },
+  "4011104": {
+    "date": "2020-04-14",
+    "uuid": "6587128b-80d0-4b8a-bdc3-b019474b9310",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011104",
+    "uuid_x64": [
+      "6587128b-80d0-4b8a-bdc3-b019474b9310"
+    ],
+    "uuid_x86": [
+      "c1becadc-8079-4b95-bd57-f745a1b0f28f"
+    ]
+  },
+  "3162033": {
+    "date": "2020-04-14",
+    "uuid": "ac86c2ca-6405-481f-ab52-51db0332d108",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3162033",
+    "uuid_x64": [
+      "ac86c2ca-6405-481f-ab52-51db0332d108"
+    ],
+    "uuid_x86": [
+      "a8b1d5fc-bb72-463c-ba6a-74e759c76720"
+    ]
+  },
+  "4484125": {
+    "date": "2020-04-14",
+    "uuid": "ff414baa-7de8-4fd3-a9ad-41405181069d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484125",
+    "uuid_x64": [
+      "ff414baa-7de8-4fd3-a9ad-41405181069d"
+    ],
+    "uuid_x86": [
+      "d30df50c-767c-45c5-b030-9395947ee8b5"
+    ]
+  },
+  "4018387": {
+    "date": "2018-06-12",
+    "uuid": "98557913-ee82-44df-93e8-225090e847c5",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4018387",
+    "uuid_x64": [
+      "98557913-ee82-44df-93e8-225090e847c5"
+    ],
+    "uuid_x86": [
+      "95e8ac0d-30d0-4d98-abf1-47c399428c3b"
+    ]
+  },
+  "4018288": {
+    "date": "2018-04-10",
+    "uuid": "e10a61e7-3ad4-4327-b898-4e829f4a6264",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4018288",
+    "uuid_x64": [
+      "e10a61e7-3ad4-4327-b898-4e829f4a6264"
+    ],
+    "uuid_x86": [
+      "40120f5a-baa0-4985-a576-01f3071af675"
+    ]
+  },
+  "3172531": {
+    "date": "2017-10-10",
+    "uuid": "74b37a1f-7e6d-4aec-a147-d99341128c45",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3172531",
+    "uuid_x64": [
+      "74b37a1f-7e6d-4aec-a147-d99341128c45"
+    ],
+    "uuid_x86": [
+      "7b2000b4-5163-475e-b8e5-ec97d957e3db"
+    ]
+  },
+  "3172524": {
+    "date": "2017-10-10",
+    "uuid": "b8c62c0b-5ac1-478b-9a7b-b63739552712",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3172524",
+    "uuid_x64": [
+      "b8c62c0b-5ac1-478b-9a7b-b63739552712"
+    ],
+    "uuid_x86": [
+      "7bc052b4-7f1c-4959-8e87-1d3d881dc19b"
+    ]
+  },
+  "3172458": {
+    "date": "2017-05-30",
+    "uuid": "acda7fbb-9ac2-4abe-9323-c1c95e4a909a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3172458",
+    "uuid_x64": [
+      "acda7fbb-9ac2-4abe-9323-c1c95e4a909a"
+    ],
+    "uuid_x86": [
+      "2ac0441f-fd6e-4995-9cae-5d00e780bc26"
+    ]
+  },
+  "3115153": {
+    "date": "2016-11-08",
+    "uuid": "bc13e8c1-eac1-4936-afea-e7de447d00f1",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3115153",
+    "uuid_x64": [
+      "bc13e8c1-eac1-4936-afea-e7de447d00f1"
+    ],
+    "uuid_x86": [
+      "a18c06fb-7e86-4f5f-a7ac-ddf46f0b473a"
+    ]
+  },
+  "3115256": {
+    "date": "2016-08-09",
+    "uuid": "d7f1563f-eb7d-4320-9d53-cd1ae85e7ec7",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3115256",
+    "uuid_x64": [
+      "d7f1563f-eb7d-4320-9d53-cd1ae85e7ec7"
+    ],
+    "uuid_x86": [
+      "d5fb1cef-d336-422e-ad61-7088d03bdfe9"
+    ]
+  },
+  "3101371": {
+    "date": "2015-11-10",
+    "uuid": "3de5a1d3-c46e-44a2-b98a-881407f25a23",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3101371",
+    "uuid_x64": [
+      "3de5a1d3-c46e-44a2-b98a-881407f25a23"
+    ],
+    "uuid_x86": [
+      "626b1cfb-c610-4ba3-a4f4-e8bf5825ef4e"
+    ]
+  },
+  "3085561": {
+    "date": "2015-11-10",
+    "uuid": "2b44d5ab-b95f-4b1c-991f-bf3470b4a63d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3085561",
+    "uuid_x64": [
+      "2b44d5ab-b95f-4b1c-991f-bf3470b4a63d"
+    ],
+    "uuid_x86": [
+      "ed3b051f-ded4-4643-af94-c83462f00543"
+    ]
+  },
+  "3039782": {
+    "date": "2015-06-09",
+    "uuid": "b8ecb6a7-f583-44e7-9f53-a6d6e4e0bc04",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3039782",
+    "uuid_x64": [
+      "b8ecb6a7-f583-44e7-9f53-a6d6e4e0bc04"
+    ],
+    "uuid_x86": [
+      "3994afb3-13fe-40cd-a7b8-178b17fbfd68"
+    ]
+  },
+  "5002591": {
+    "date": "2024-06-11",
+    "uuid": "b0085ab9-f9ce-4486-ba54-ca9a0fec9133",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002591",
+    "uuid_x64": [
+      "b0085ab9-f9ce-4486-ba54-ca9a0fec9133"
+    ],
+    "uuid_x86": [
+      "5cbfbd03-fe2d-4e5d-bd92-bdd0dbec2470"
+    ]
+  },
+  "5002537": {
+    "date": "2024-02-13",
+    "uuid": "a6211065-d9a8-4383-ba0e-2daf7a7ff7cf",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002537",
+    "uuid_x64": [
+      "a6211065-d9a8-4383-ba0e-2daf7a7ff7cf"
+    ],
+    "uuid_x86": [
+      "db98fa3f-5d82-4072-bd2f-28bbfd2b9107"
+    ]
+  },
+  "5002521": {
+    "date": "2023-11-14",
+    "uuid": "8c3a6780-8d2c-45dd-bd3f-6d565e46f092",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002521",
+    "uuid_x64": [
+      "8c3a6780-8d2c-45dd-bd3f-6d565e46f092"
+    ],
+    "uuid_x86": [
+      "3c5bd2b6-c0d8-4997-96c6-26c825e98ef3"
+    ]
+  },
+  "5002457": {
+    "date": "2023-09-12",
+    "uuid": "3c16af22-a573-4e38-a32b-f708eb44cd65",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002457",
+    "uuid_x64": [
+      "3c16af22-a573-4e38-a32b-f708eb44cd65"
+    ],
+    "uuid_x86": [
+      "6088844a-be5d-4f1d-82de-cffe7cf0b91d"
+    ]
+  },
+  "5002465": {
+    "date": "2023-08-08",
+    "uuid": "8dfa249b-e48b-44b1-9760-801729d8924d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002465",
+    "uuid_x64": [
+      "8dfa249b-e48b-44b1-9760-801729d8924d"
+    ],
+    "uuid_x86": [
+      "67340911-6389-47b0-bd4b-c2de1a6b3965"
+    ]
+  },
+  "5002462": {
+    "date": "2023-08-08",
+    "uuid": "ae26592f-1cf3-42dc-99e9-b03b326c904d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002462",
+    "uuid_x64": [
+      "ae26592f-1cf3-42dc-99e9-b03b326c904d"
+    ],
+    "uuid_x86": [
+      "7db101d5-761b-4e28-8f06-2b77b1a0daf7"
+    ]
+  },
+  "5002419": {
+    "date": "2023-07-11",
+    "uuid": "0505f837-8741-48b3-87ab-cdfd6dd59b34",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002419",
+    "uuid_x64": [
+      "0505f837-8741-48b3-87ab-cdfd6dd59b34"
+    ],
+    "uuid_x86": [
+      "a4a06254-80e4-4b7d-9631-7db37d748d27"
+    ]
+  },
+  "5002221": {
+    "date": "2023-04-11",
+    "uuid": "357f0b8c-e44f-4d43-b96a-cd3835b425b9",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002221",
+    "uuid_x64": [
+      "357f0b8c-e44f-4d43-b96a-cd3835b425b9"
+    ],
+    "uuid_x86": [
+      "3e5937b5-92f9-4600-b3ff-0f25643d5fb0"
+    ]
+  },
+  "5002288": {
+    "date": "2022-10-11",
+    "uuid": "ee3adae9-6506-419d-a32b-7fa48ac60e3f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002288",
+    "uuid_x64": [
+      "ee3adae9-6506-419d-a32b-7fa48ac60e3f"
+    ],
+    "uuid_x86": [
+      "0c0a547b-428b-44bb-a360-68075d517dc2"
+    ]
+  },
+  "5002178": {
+    "date": "2022-09-13",
+    "uuid": "3bd7f9f1-fb34-4468-b761-d4b5ce14da40",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002178",
+    "uuid_x64": [
+      "3bd7f9f1-fb34-4468-b761-d4b5ce14da40"
+    ],
+    "uuid_x86": [
+      "2cc3af55-1eff-4d5a-826c-85cd02b9e55e"
+    ]
+  },
+  "4493152": {
+    "date": "2022-05-10",
+    "uuid": "bb37cb82-79eb-4734-9dc8-98249c8ba5cc",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493152",
+    "uuid_x64": [
+      "bb37cb82-79eb-4734-9dc8-98249c8ba5cc"
+    ],
+    "uuid_x86": [
+      "ba2470cd-d9e8-4004-b047-8ea9549ea515"
+    ]
+  },
+  "5002140": {
+    "date": "2022-02-08",
+    "uuid": "7fc5fbe2-ef7d-4b54-9ef6-14a34ca35113",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002140",
+    "uuid_x64": [
+      "7fc5fbe2-ef7d-4b54-9ef6-14a34ca35113"
+    ],
+    "uuid_x86": [
+      "eb687c60-f37e-476c-8ca5-9956f430f7a9"
+    ]
+  },
+  "5002060": {
+    "date": "2022-01-11",
+    "uuid": "40512d22-63f0-44d0-9466-e6fbe7e61abe",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002060",
+    "uuid_x64": [
+      "40512d22-63f0-44d0-9466-e6fbe7e61abe"
+    ],
+    "uuid_x86": [
+      "946664ba-33cf-4013-971a-91c0555ca201"
+    ]
+  },
+  "5002116": {
+    "date": "2022-01-11",
+    "uuid": "99d06188-3ff1-463a-b2cf-05823792f79f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002116",
+    "uuid_x64": [
+      "99d06188-3ff1-463a-b2cf-05823792f79f"
+    ],
+    "uuid_x86": [
+      "118f8392-0220-4c74-bd89-4de2d29d241f"
+    ]
+  },
+  "5002033": {
+    "date": "2021-12-14",
+    "uuid": "794dacb4-ce9e-40ab-9927-8f4afa58a260",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002033",
+    "uuid_x64": [
+      "794dacb4-ce9e-40ab-9927-8f4afa58a260"
+    ],
+    "uuid_x86": [
+      "3b245b39-87ed-4ac4-98cf-14b636857218"
+    ]
+  },
+  "4504745": {
+    "date": "2021-12-14",
+    "uuid": "b7b88321-a37a-4cf0-bacf-d66fe3036b19",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4504745",
+    "uuid_x64": [
+      "b7b88321-a37a-4cf0-bacf-d66fe3036b19"
+    ],
+    "uuid_x86": [
+      "9f9662d7-2ec7-4c4f-94b6-236cbbc17b0f"
+    ]
+  },
+  "5002032": {
+    "date": "2021-11-09",
+    "uuid": "fbe47be0-39a8-48c4-bea2-7f3d4b96d84d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002032",
+    "uuid_x64": [
+      "fbe47be0-39a8-48c4-bea2-7f3d4b96d84d"
+    ],
+    "uuid_x86": [
+      "cd4a6764-b8a8-476f-abd6-9310b93c0549"
+    ]
+  },
+  "4486670": {
+    "date": "2021-11-09",
+    "uuid": "3e2dc36d-5daa-4ab1-8d1e-5acb76697cd6",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4486670",
+    "uuid_x64": [
+      "3e2dc36d-5daa-4ab1-8d1e-5acb76697cd6"
+    ],
+    "uuid_x86": [
+      "7ddcecfe-505b-4339-9b3a-8ae4c665005a"
+    ]
+  },
+  "5001982": {
+    "date": "2021-10-12",
+    "uuid": "6e8d653d-9480-4be9-b252-9690863738bd",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001982",
+    "uuid_x64": [
+      "6e8d653d-9480-4be9-b252-9690863738bd"
+    ],
+    "uuid_x86": [
+      "76e2d078-f1bd-432b-b01d-ef84ca8872d8"
+    ]
+  },
+  "5001997": {
+    "date": "2021-09-14",
+    "uuid": "2cf3296f-fdf1-40db-9d77-6e051b80793e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001997",
+    "uuid_x64": [
+      "2cf3296f-fdf1-40db-9d77-6e051b80793e"
+    ],
+    "uuid_x86": [
+      "6fb78ff7-7675-4ef5-94cd-407dd8ac7c31"
+    ]
+  },
+  "5002005": {
+    "date": "2021-09-14",
+    "uuid": "4a0867aa-b6f9-4e69-b603-45bdbbd69600",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5002005",
+    "uuid_x64": [
+      "4a0867aa-b6f9-4e69-b603-45bdbbd69600"
+    ],
+    "uuid_x86": [
+      "0da1134d-9cf4-4060-89e7-02ca8c1886d1"
+    ]
+  },
+  "5001979": {
+    "date": "2021-07-13",
+    "uuid": "481d0e20-69fd-4a31-a8b7-4bd824c3d21a",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001979",
+    "uuid_x64": [
+      "481d0e20-69fd-4a31-a8b7-4bd824c3d21a"
+    ],
+    "uuid_x86": [
+      "4782e1fc-4bd4-4681-baa6-73e666088a6a"
+    ]
+  },
+  "5001950": {
+    "date": "2021-06-08",
+    "uuid": "2b0835ff-5c0a-46c5-8559-b9bdcbf09110",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001950",
+    "uuid_x64": [
+      "2b0835ff-5c0a-46c5-8559-b9bdcbf09110"
+    ],
+    "uuid_x86": [
+      "867d678f-987b-4ebe-a925-192248d241d6"
+    ]
+  },
+  "5001951": {
+    "date": "2021-06-08",
+    "uuid": "ffec982f-fd7c-4e33-b0e1-1283169b8bf8",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001951",
+    "uuid_x64": [
+      "ffec982f-fd7c-4e33-b0e1-1283169b8bf8"
+    ],
+    "uuid_x86": [
+      "748b2dd7-14c6-4e04-bb3e-1730eeaf5fc0"
+    ]
+  },
+  "4493197": {
+    "date": "2021-05-11",
+    "uuid": "6b3cf398-0e35-4717-8e5f-483337e1900f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4493197",
+    "uuid_x64": [
+      "6b3cf398-0e35-4717-8e5f-483337e1900f"
+    ],
+    "uuid_x86": [
+      "838759fe-facf-4e8d-9bea-17497b9c8ffc"
+    ]
+  },
+  "5001920": {
+    "date": "2021-05-11",
+    "uuid": "74f53039-b03d-492f-bf8e-10e74acae440",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001920",
+    "uuid_x64": [
+      "74f53039-b03d-492f-bf8e-10e74acae440"
+    ],
+    "uuid_x86": [
+      "7d7e0200-f1e6-4d21-9d86-727e03600082"
+    ]
+  },
+  "5001923": {
+    "date": "2021-05-11",
+    "uuid": "2d169b72-1db4-441b-aaf5-cb0b21a86084",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5001923",
+    "uuid_x64": [
+      "2d169b72-1db4-441b-aaf5-cb0b21a86084"
+    ],
+    "uuid_x86": [
+      "eb6aaafc-8cb0-44de-8071-de4e43310427"
+    ]
+  },
+  "4504724": {
+    "date": "2021-04-13",
+    "uuid": "1f6ec656-260b-4cfa-bfa8-dc308de1cd86",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4504724",
+    "uuid_x64": [
+      "1f6ec656-260b-4cfa-bfa8-dc308de1cd86"
+    ],
+    "uuid_x86": [
+      "b654cd01-ba62-4956-a5e4-9f7bdebfade0"
+    ]
+  },
+  "4486755": {
+    "date": "2021-01-12",
+    "uuid": "ca9266de-6278-483a-972e-4049d30e902f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4486755",
+    "uuid_x64": [
+      "ca9266de-6278-483a-972e-4049d30e902f"
+    ],
+    "uuid_x86": [
+      "85d05628-b37e-478c-9ba5-bbd150aaaf82"
+    ]
+  },
+  "4484508": {
+    "date": "2020-11-10",
+    "uuid": "a74c9259-7a62-41fe-9eda-ef7806917d96",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484508",
+    "uuid_x64": [
+      "a74c9259-7a62-41fe-9eda-ef7806917d96"
+    ],
+    "uuid_x86": [
+      "18dee5cb-a2cf-4418-8067-0a7e255d2e71"
+    ]
+  },
+  "4484417": {
+    "date": "2020-10-13",
+    "uuid": "4d7c227c-7831-47f5-8dad-88969c0db166",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484417",
+    "uuid_x64": [
+      "4d7c227c-7831-47f5-8dad-88969c0db166"
+    ],
+    "uuid_x86": [
+      "4d7d0a4d-f4e9-4df5-be50-68cf3f0ca8be"
+    ]
+  },
+  "4484441": {
+    "date": "2020-07-14",
+    "uuid": "1c0a46ef-0b3c-45d0-b478-69ed99640464",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484441",
+    "uuid_x64": [
+      "1c0a46ef-0b3c-45d0-b478-69ed99640464"
+    ],
+    "uuid_x86": [
+      "b51fef07-fc37-419c-ac96-7a79dcd57d58"
+    ]
+  },
+  "4484399": {
+    "date": "2020-06-09",
+    "uuid": "ccd5679f-a8c7-456c-8f54-b4cf88f4edd7",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484399",
+    "uuid_x64": [
+      "ccd5679f-a8c7-456c-8f54-b4cf88f4edd7"
+    ],
+    "uuid_x86": [
+      "ce4a447c-ab1b-4680-a123-c4d3fcc94a62"
+    ]
+  },
+  "3128012": {
+    "date": "2020-04-14",
+    "uuid": "cc07765e-4621-4551-b3de-30bf396f6eff",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3128012",
+    "uuid_x64": [
+      "cc07765e-4621-4551-b3de-30bf396f6eff"
+    ],
+    "uuid_x86": [
+      "65837f3e-dcca-44e8-afaf-f2e0dea840ba"
+    ]
+  },
+  "4011097": {
+    "date": "2020-04-14",
+    "uuid": "80f0d3b4-2357-4127-8840-d9bdfddd1dce",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011097",
+    "uuid_x64": [
+      "80f0d3b4-2357-4127-8840-d9bdfddd1dce"
+    ],
+    "uuid_x86": [
+      "ada8e216-b851-4e67-97a2-fbf8031cd62d"
+    ]
+  },
+  "4484269": {
+    "date": "2020-04-14",
+    "uuid": "52caf4ae-02ea-48ec-9233-0b041c45f12b",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4484269",
+    "uuid_x64": [
+      "52caf4ae-02ea-48ec-9233-0b041c45f12b"
+    ],
+    "uuid_x86": [
+      "3c0cf06d-938c-4020-81df-3ea939dfe7ca"
+    ]
+  },
+  "4475514": {
+    "date": "2019-07-09",
+    "uuid": "f47497b2-5ade-497c-9123-bb5a30f8487e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4475514",
+    "uuid_x64": [
+      "f47497b2-5ade-497c-9123-bb5a30f8487e"
+    ],
+    "uuid_x86": [
+      "5051d2e3-19da-4ce5-9a06-7a7b083482b6"
+    ]
+  },
+  "4011622": {
+    "date": "2018-01-09",
+    "uuid": "468d272b-efc3-494a-964a-9dd3debea02c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011622",
+    "uuid_x64": [
+      "468d272b-efc3-494a-964a-9dd3debea02c"
+    ],
+    "uuid_x86": [
+      "3691827b-92e2-4f18-acfa-8e42b48119e7"
+    ]
+  },
+  "2920723": {
+    "date": "2017-10-10",
+    "uuid": "0b2bb3ea-f5d8-4c9e-8ff7-d498faeca673",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2920723",
+    "uuid_x64": [
+      "0b2bb3ea-f5d8-4c9e-8ff7-d498faeca673"
+    ],
+    "uuid_x86": [
+      "a67b38a5-c1b8-4005-9512-98b867205bc3"
+    ]
+  },
+  "4011185": {
+    "date": "2017-10-10",
+    "uuid": "287a5a52-d513-439b-b23c-706db9147dd0",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011185",
+    "uuid_x64": [
+      "287a5a52-d513-439b-b23c-706db9147dd0"
+    ],
+    "uuid_x86": [
+      "842a1a28-ea66-45ee-a365-21370b6ce03e"
+    ]
+  },
+  "4011126": {
+    "date": "2017-09-12",
+    "uuid": "630763c5-383b-46bc-8fd5-a920f97881ec",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011126",
+    "uuid_x64": [
+      "630763c5-383b-46bc-8fd5-a920f97881ec"
+    ],
+    "uuid_x86": [
+      "b0775ee1-ee6e-4a02-b59a-2ce8070ae666"
+    ]
+  },
+  "3203474": {
+    "date": "2017-09-12",
+    "uuid": "3ba1eaac-bd5a-4114-a566-f65f126947a6",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3203474",
+    "uuid_x64": [
+      "3ba1eaac-bd5a-4114-a566-f65f126947a6"
+    ],
+    "uuid_x86": [
+      "19bddafa-6dfe-4c7e-92ac-0d2c09d1ea11"
+    ]
+  },
+  "4011038": {
+    "date": "2017-09-12",
+    "uuid": "dfd0b090-99f1-4c08-8ee9-ecd4e5e7efba",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4011038",
+    "uuid_x64": [
+      "dfd0b090-99f1-4c08-8ee9-ecd4e5e7efba"
+    ],
+    "uuid_x86": [
+      "802a687f-e8ab-45e7-822b-8a932d82050e"
+    ]
+  },
+  "3213545": {
+    "date": "2017-07-11",
+    "uuid": "b85e8a8d-6080-48d0-97cf-084d30171866",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3213545",
+    "uuid_x64": [
+      "b85e8a8d-6080-48d0-97cf-084d30171866"
+    ],
+    "uuid_x86": [
+      "4082646a-e742-401f-bf8b-1eafe0ff2710"
+    ]
+  },
+  "3191882": {
+    "date": "2017-06-13",
+    "uuid": "5d1bdda9-11b4-45db-8146-32984dc63b0f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3191882",
+    "uuid_x64": [
+      "5d1bdda9-11b4-45db-8146-32984dc63b0f"
+    ],
+    "uuid_x86": [
+      "6a49cc0a-0dd6-4789-bb59-9681ff9c4de4"
+    ]
+  },
+  "3178667": {
+    "date": "2017-06-13",
+    "uuid": "11bd3d23-81ac-4604-a253-24ab0edc76c6",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3178667",
+    "uuid_x64": [
+      "11bd3d23-81ac-4604-a253-24ab0edc76c6"
+    ],
+    "uuid_x86": [
+      "54fc5fee-a2ea-4b66-b58b-9249da2be900"
+    ]
+  },
+  "3114375": {
+    "date": "2017-05-30",
+    "uuid": "4d84acbb-a300-4208-ac45-9c5ac00f6ec2",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3114375",
+    "uuid_x64": [
+      "4d84acbb-a300-4208-ac45-9c5ac00f6ec2"
+    ],
+    "uuid_x86": [
+      "3ec4399a-5432-47c9-b106-e863d24c8c32"
+    ]
+  },
+  "3115135": {
+    "date": "2016-11-08",
+    "uuid": "d1b9f6cd-f4f3-4b5b-b856-d86cc09e5269",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3115135",
+    "uuid_x64": [
+      "d1b9f6cd-f4f3-4b5b-b856-d86cc09e5269"
+    ],
+    "uuid_x86": [
+      "d594f741-fd68-410d-a0fd-d5538f7e8744"
+    ]
+  },
+  "3114862": {
+    "date": "2016-06-14",
+    "uuid": "1ee8fa0e-fbfe-4099-ad7c-5fa40e3a192f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3114862",
+    "uuid_x64": [
+      "1ee8fa0e-fbfe-4099-ad7c-5fa40e3a192f"
+    ],
+    "uuid_x86": [
+      "c2571586-0ed5-4d15-98ae-bc5ebb459a23"
+    ]
+  },
+  "3115103": {
+    "date": "2016-05-10",
+    "uuid": "478e82fb-5267-49ff-b49d-841d10e974e2",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3115103",
+    "uuid_x64": [
+      "478e82fb-5267-49ff-b49d-841d10e974e2"
+    ],
+    "uuid_x86": [
+      "058bd96f-3173-4d59-ab74-11ee0c977509"
+    ]
+  },
+  "2920726": {
+    "date": "2015-11-10",
+    "uuid": "cf098a73-ff41-4442-b8dd-becd342fe915",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2920726",
+    "uuid_x64": [
+      "cf098a73-ff41-4442-b8dd-becd342fe915"
+    ],
+    "uuid_x86": [
+      "83acdeaf-0363-4d45-8473-aafeaac80aa6"
+    ]
+  },
+  "2920680": {
+    "date": "2015-11-10",
+    "uuid": "f41828db-20e8-4a3b-8e75-d53cb66ac62f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2920680",
+    "uuid_x64": [
+      "f41828db-20e8-4a3b-8e75-d53cb66ac62f"
+    ],
+    "uuid_x86": [
+      "6526a519-becd-42b9-9bb5-45bcbf6c6ee1"
     ]
   }
 }
