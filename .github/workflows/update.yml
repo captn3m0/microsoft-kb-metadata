@@ -110,7 +110,7 @@ jobs:
       - name: Build Release
         run: |
           pipx install sqlite-utils
-          jq -r '"kb,date,url,slug,uuid", keys[] as $k |  [$k]  + [  .[$k].date, .[$k].url, .[$k].slug, .[$k].uuid  ]|@csv' data.json > data.csv
+          jq -r '"kb,date,url,slug,uuid,uuid_x64,uuid_x86,uuid_arm64,uuid_any,uuid_ia64", keys[] as $k | .[$k] as $e | [$k, $e.date, $e.url, $e.slug, $e.uuid] + [$e.uuid_x64, $e.uuid_x86, $e.uuid_arm64, $e.uuid_any, $e.uuid_ia64 | (. // []) | join(";")] | @csv' data.json > data.csv
           sqlite-utils insert data.db data data.csv --csv
       - name: Create Release
         env:
