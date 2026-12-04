@@ -30,6 +30,7 @@ CATALOG_STATIC = [
     "Security Update for Exchange Server", "Security Update for Microsoft SQL Server",
     "Cumulative Update for SQL Server",
 ]
+BACKFILL_STATE = "backfill.json"
 _last_request = {}
 archive_lookups = 0
 CATALOG = {}
@@ -201,25 +202,71 @@ def catalog_queries(today=None):
     queries = [t.format(ym=ym) for ym in catalog_months(today) for t in CATALOG_MONTHLY]
     return queries + CATALOG_STATIC
 
+def catalog_query(session, query, cutoff=""):
+    # pages one query into CATALOG, True once it is exhausted or older than the cutoff
+    for page in range(CATALOG_MAX_PAGES):
+        if time.time() > DEADLINE:
+            return False
+        try:
+            rows = catalog_page(session, query, page)
+        except (RequestException, Blocked) as e:
+            print(f"::warning::catalog {query}: {e}")
+            return False
+        for kb_id, date, guid, arch in rows:
+            # keep the earliest date, as later ones are revisions
+            entry = CATALOG.setdefault(kb_id, {"date": date, "arch": {}})
+            entry["date"] = min(entry["date"], date)
+            entry["arch"].setdefault(arch, set()).add(guid)
+        if not rows or all(r[1] < cutoff for r in rows):
+            break
+    return True
+
 def catalog_discover(session, today=None):
     # results are newest first, so stop paging once a page is entirely older than the window
     today = today or datetime.date.today()
     cutoff = (today - datetime.timedelta(days=CATALOG_DAYS)).isoformat()
     for query in catalog_queries(today):
-        for page in range(CATALOG_MAX_PAGES):
-            try:
-                rows = catalog_page(session, query, page)
-            except (RequestException, Blocked) as e:
-                print(f"::warning::catalog {query}: {e}")
-                return CATALOG
-            for kb_id, date, guid, arch in rows:
-                # keep the earliest date, as later ones are revisions
-                entry = CATALOG.setdefault(kb_id, {"date": date, "arch": {}})
-                entry["date"] = min(entry["date"], date)
-                entry["arch"].setdefault(arch, set()).add(guid)
-            if not rows or all(r[1] < cutoff for r in rows):
-                break
+        if not catalog_query(session, query, cutoff):
+            break
     return CATALOG
+
+def backfill_queries(today=None):
+    # every month since the first YYYY-MM titled updates, newest first, then each product by version
+    today = today or datetime.date.today()
+    y, m = today.year, today.month
+    queries = []
+    while (y, m) >= (2016, 6):
+        queries += [t.format(ym=f"{y}-{m:02d}") for t in CATALOG_MONTHLY]
+        y, m = (y, m - 1) if m > 1 else (y - 1, 12)
+    versions = ["2007", "2010", "2013", "2016", "2019"]
+    return queries + CATALOG_STATIC + [f"{q} {v}" for q in CATALOG_STATIC for v in versions]
+
+def backfill(session):
+    # works through the query plan across runs, remembering finished queries in backfill.json
+    try:
+        with open(BACKFILL_STATE) as f:
+            done = set(json.load(f)["done"])
+    except FileNotFoundError:
+        done = set()
+    pending = [q for q in backfill_queries() if q not in done]
+    print(f"Backfill: {len(pending)} queries pending, {len(done)} done")
+    for query in pending:
+        if not catalog_query(session, query):
+            break
+        done.add(query)
+    with open('data.json') as f:
+        kb = json.load(f)
+    changed = apply_catalog_uuids(kb)
+    for kb_id in CATALOG:
+        if kb_id not in kb:
+            kb[kb_id] = catalog_entry(kb_id)
+            changed += 1
+    print(f"Backfill: {changed} entries added or enriched")
+    if changed:
+        with open('data.json', 'w') as f:
+            f.write(json.dumps(kb, indent=2))
+    with open(BACKFILL_STATE, 'w') as f:
+        f.write(json.dumps({"done": sorted(done)}, indent=1))
 
 def catalog_uuids(kb_id):
     # uuid_<arch> lists every catalog update id for that architecture
@@ -381,6 +428,12 @@ def skippable(url):
 if __name__ == "__main__":
     kbs = {}
     s = requests.Session(impersonate="chrome")
+    if os.environ.get("KB_MODE") == "backfill":
+        try:
+            backfill(s)
+        finally:
+            write_stats()
+        raise SystemExit
     with open('discovery.txt', 'r') as f:
         for url in f.readlines():
             url = url.strip()
