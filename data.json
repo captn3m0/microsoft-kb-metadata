@@ -27559,8 +27559,7 @@
     "slug": "kb5129239-windows-10-1607-update",
     "url": "https://support.microsoft.com/help/5129239",
     "uuid_x64": [
-      "5edbcc90-3afa-4e6a-aadd-882ee1876268",
-      "c38e4c04-1db8-4d60-a997-a30eff356496"
+      "5edbcc90-3afa-4e6a-aadd-882ee1876268"
     ],
     "uuid_x86": [
       "4f77404b-40b9-4b14-b638-c76767231ca1"
@@ -27572,8 +27571,7 @@
     "slug": "kb5129238-windows-10-1809-update",
     "url": "https://support.microsoft.com/help/5129238",
     "uuid_x64": [
-      "a47707f6-2c59-4ffa-aad1-57bd061e1f60",
-      "b17e8efe-33b9-4452-a39b-f1138fbb260b"
+      "a47707f6-2c59-4ffa-aad1-57bd061e1f60"
     ],
     "uuid_x86": [
       "049f8e52-9c0d-421b-84bc-04f28a675272"
@@ -27903,7 +27901,6 @@
     "slug": "kb5123099-windows-10-1607-security-update",
     "url": "https://support.microsoft.com/help/5123099",
     "uuid_x64": [
-      "8bab8bed-42e4-4562-b3c7-c2af16f0153d",
       "f4fa50e4-f104-4976-9a5f-3f85e27b62d0"
     ],
     "uuid_x86": [
@@ -27955,7 +27952,6 @@
     "slug": "kb5122876-windows-10-1809-security-update",
     "url": "https://support.microsoft.com/help/5122876",
     "uuid_x64": [
-      "f13370af-5bb6-4641-af01-9632ec1bc566",
       "fcdd33f0-f99b-4c93-becf-d0f58d39e565"
     ],
     "uuid_x86": [
@@ -28011,7 +28007,7 @@
       "ecfce98b-324a-473b-8c6a-f6ed024329c4"
     ],
     "uuid_x64": [
-      "84d8dd32-6250-435c-8884-133c1daa4464"
+      "991fc501-95ee-4587-bd22-824ba4208f5b"
     ]
   },
   "5121000": {
@@ -29920,7 +29916,6 @@
       "3ee1dbab-6f73-4c7f-a868-67610f3cd5db"
     ],
     "uuid_x64": [
-      "01b92d3a-5360-4ce9-95c7-76afbe4486ee",
       "fd86fb8e-df0d-4603-ac8a-1ec528200b2c"
     ]
   },
@@ -29958,13 +29953,11 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5126052",
     "uuid_arm64": [
-      "0456077b-814c-4cc5-a171-5405af28335c",
       "3bffb023-6b74-4f07-9144-125d4a835224",
       "7cbb0afd-fa3b-43ca-bca3-494cda4baebb",
       "d1431088-e9e7-45c7-8b67-f0bfd0b2f527"
     ],
     "uuid_x64": [
-      "2bcb5934-1515-44d3-898f-fcfe55ce3824",
       "35ad7ed1-5e7a-4c6f-9985-3d6855e1d0cf",
       "d7afc73d-c48b-4e9a-8811-080241c5b8bc",
       "f3bfe0d5-fae9-4257-89b5-0062ddceac06"
@@ -29988,7 +29981,6 @@
       "ed89e7ea-e181-40e4-8568-bb2b4194a287"
     ],
     "uuid_x64": [
-      "3e0f05f6-fb1e-4a60-8ec5-6e617622e2fa",
       "52929649-4b49-4f30-8848-734467b4d5c6"
     ]
   },
@@ -30001,8 +29993,7 @@
       "b4a946ae-bc3e-43e1-840c-46a9f2c44007"
     ],
     "uuid_x64": [
-      "7ad18eed-b66e-4c9e-8807-4bcad23c6734",
-      "ad4f5108-d264-4b29-be18-bd927788a84b"
+      "7ad18eed-b66e-4c9e-8807-4bcad23c6734"
     ]
   },
   "5126046": {
@@ -30035,7 +30026,6 @@
       "f9695686-243d-44ac-96e5-fb74cd881935"
     ],
     "uuid_x64": [
-      "45ef6b5d-f503-4659-b55e-6f6b4bd79935",
       "bf240013-62db-40d2-916c-8898630563a9"
     ]
   },
