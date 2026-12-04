@@ -40,11 +40,6 @@ jobs:
       run: uv python install
     - name: Update data
       run: |
-        if [ "$KB_MODE" != backfill ]; then
-          curl --silent https://learn.microsoft.com/_sitemaps/officeupdates_en-us_1.xml | yq -p xml -o c '.urlset.url[]|.loc' >> discovery.txt
-          curl --silent https://learn.microsoft.com/_sitemaps/security-updates_en-us_1.xml | yq -p xml -o c '.urlset.url[]|.loc' >> discovery.txt
-          sort -uo discovery.txt discovery.txt
-        fi
         uv sync --all-extras --dev
         uv run update.py
     - name: Request stats summary
@@ -55,7 +50,7 @@ jobs:
       run: |
         git config user.name 'github-actions[bot]'
         git config user.email 'github-actions[bot]@users.noreply.github.com'
-        git add data.json discovery.txt backfill.json
+        git add data.json discovery.txt backfill.json pages.json pending.json refresh.json
         if git diff --cached --quiet; then
           echo "changes_detected=false" >> "$GITHUB_OUTPUT"
           exit 0
