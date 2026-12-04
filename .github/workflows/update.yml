@@ -61,7 +61,7 @@ jobs:
           exit 0
         fi
         git commit -m "Update KB Data"
-        git pull --rebase
+        git pull --rebase --autostash
         git push
         echo "changes_detected=true" >> "$GITHUB_OUTPUT"
     - name: Push metrics
