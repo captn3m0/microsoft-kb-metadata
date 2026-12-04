@@ -29,7 +29,7 @@ jobs:
       env:
         INPUT_MODE: ${{ inputs.mode }}
       run: echo "KB_MODE=${INPUT_MODE:-normal}" >> "$GITHUB_ENV"
-    # credentials must persist for git-auto-commit to push
+    # credentials must persist for the commit step to push
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 # zizmor: ignore[artipacked]
       with:
         ref: ${{ github.head_ref }}
@@ -50,12 +50,20 @@ jobs:
     - name: Request stats summary
       if: ${{ !cancelled() && hashFiles('stats.md') != '' }}
       run: cat stats.md >> "$GITHUB_STEP_SUMMARY"
-    - uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+    - name: Commit data
       id: commit
-      with:
-        commit_message: Update KB Data
-        commit_author: 'github-actions[bot] <github-actions[bot]@users.noreply.github.com>'
-        file_pattern: "data.json discovery.txt backfill.json"
+      run: |
+        git config user.name 'github-actions[bot]'
+        git config user.email 'github-actions[bot]@users.noreply.github.com'
+        git add data.json discovery.txt backfill.json
+        if git diff --cached --quiet; then
+          echo "changes_detected=false" >> "$GITHUB_OUTPUT"
+          exit 0
+        fi
+        git commit -m "Update KB Data"
+        git pull --rebase
+        git push
+        echo "changes_detected=true" >> "$GITHUB_OUTPUT"
     - name: Push metrics
       if: ${{ !cancelled() && github.event_name == 'schedule' && env.KB_MODE != 'backfill' }}
       env:
