@@ -243,7 +243,9 @@ def backfill_queries(today=None):
         queries += [t.format(ym=f"{y}-{m:02d}") for t in CATALOG_MONTHLY]
         y, m = (y, m - 1) if m > 1 else (y - 1, 12)
     versions = ["2007", "2010", "2013", "2016", "2019"]
-    return queries + CATALOG_STATIC + [f"{q} {v}" for q in CATALOG_STATIC for v in versions]
+    # the Office queries exceed the 1000 result cap, so they are split by edition too
+    editions = [f"Security Update for Microsoft Office {v} {e}" for v in versions for e in ("32-Bit Edition", "64-Bit Edition")]
+    return queries + CATALOG_STATIC + [f"{q} {v}" for q in CATALOG_STATIC for v in versions] + editions
 
 def backfill(session):
     # works through the query plan across runs, remembering finished queries in backfill.json
