@@ -46,8 +46,8 @@ PENDING_FILE = "pending.json"
 REFRESH_FILE = "refresh.json"
 SITEMAPS = ["https://learn.microsoft.com/_sitemaps/officeupdates_en-us_1.xml",
             "https://learn.microsoft.com/_sitemaps/security-updates_en-us_1.xml"]
-# catalog-only entries get their release date from the support page, this many per run
-MAX_REFRESH = int(os.environ.get("KB_MAX_REFRESH", "150"))
+# catalog-only entries get their release date from the support page until the budget or Microsoft's blocks stop it
+MAX_REFRESH = int(os.environ.get("KB_MAX_REFRESH", "100000"))
 REFRESH_DAYS = 30
 
 def throttle(key="live", delay=None):
@@ -119,7 +119,7 @@ def parse_date(text, fmt):
 
 MAX_CONSECUTIVE_BLOCKS = 25
 # stop resolving after this long so data.json is saved before the job timeout
-DEADLINE = time.time() + float(os.environ.get("KB_MAX_MINUTES", "40")) * 60
+DEADLINE = time.time() + float(os.environ.get("KB_MAX_MINUTES", "50")) * 60
 
 class Blocked(Exception):
     pass
@@ -545,6 +545,9 @@ if __name__ == "__main__":
         kbs.setdefault(kb_id, "catalog")
     try:
         update_mapping(s, kbs)
+        # spend whatever budget is left on catalog queries not yet done
+        if time.time() < DEADLINE:
+            backfill(s)
     finally:
         done = load_json('data.json', {})
         save_json(PENDING_FILE, {k: v for k, v in kbs.items() if k not in done and v != "catalog"})
