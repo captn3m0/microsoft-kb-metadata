@@ -36400,7 +36400,7 @@
       "ecfce98b-324a-473b-8c6a-f6ed024329c4"
     ],
     "uuid_x64": [
-      "84d8dd32-6250-435c-8884-133c1daa4464"
+      "991fc501-95ee-4587-bd22-824ba4208f5b"
     ]
   },
   "5121000": {
@@ -39110,6 +39110,7 @@
     "slug": "kb5082089-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-april-14-2026-0b8e5a40-7904-4462-9790-68599077e583",
     "url": "https://support.microsoft.com/help/5082089",
     "uuid_x64": [
+      "0158fc31-9969-4b98-abee-140001b85e6b",
       "af9f9fe0-6990-416e-8bf5-fe71f7c8d202"
     ],
     "uuid_x86": [
@@ -80173,9 +80174,9 @@
     ]
   },
   "3035486": {
-    "date": "2015-05-12",
-    "uuid": "4b46395c-c051-410c-a779-f15fcb5de0df",
-    "slug": null,
+    "date": "2012-05-12",
+    "uuid": "25d64160-ff55-b823-44ad-32f469072b51",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-3-5-on-windows-8-and-windows-server-2012-may-12-2015-25d64160-ff55-b823-44ad-32f469072b51",
     "url": "https://support.microsoft.com/help/3035486",
     "uuid_x64": [
       "4b46395c-c051-410c-a779-f15fcb5de0df"
@@ -81616,8 +81617,8 @@
   },
   "2604115": {
     "date": "2012-05-08",
-    "uuid": "524c8a6c-3e52-4be2-912d-a58d42810184",
-    "slug": null,
+    "uuid": "16e04c0e-c5d7-a3e2-8f9e-3d14c6f6b811",
+    "slug": "ms12-035-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-may-8-2012-16e04c0e-c5d7-a3e2-8f9e-3d14c6f6b811",
     "url": "https://support.microsoft.com/help/2604115",
     "uuid_ia64": [
       "524c8a6c-3e52-4be2-912d-a58d42810184"
@@ -81625,8 +81626,8 @@
   },
   "2604114": {
     "date": "2012-05-08",
-    "uuid": "f34ceed1-df7a-4b13-9481-327a26d89a23",
-    "slug": null,
+    "uuid": "175b378c-648b-cc90-9d86-878438e39f4d",
+    "slug": "ms12-035-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-windows-server-2008-r2-may-8-2012-175b378c-648b-cc90-9d86-878438e39f4d",
     "url": "https://support.microsoft.com/help/2604114",
     "uuid_ia64": [
       "f34ceed1-df7a-4b13-9481-327a26d89a23"
@@ -82541,9 +82542,9 @@
     ]
   },
   "928365": {
-    "date": "2008-04-22",
-    "uuid": "28190a6c-bde4-4b91-83bc-1f0231b694b2",
-    "slug": null,
+    "date": "2000-07-10",
+    "uuid": "c92ce47f-673e-1114-2e01-b6d174f7c404",
+    "slug": "description-of-the-security-update-for-the-net-framework-2-0-for-windows-server-2003-windows-xp-and-windows-2000-july-10-2007-c92ce47f-673e-1114-2e01-b6d174f7c404",
     "url": "https://support.microsoft.com/help/928365",
     "uuid_any": [
       "28190a6c-bde4-4b91-83bc-1f0231b694b2"
@@ -85908,9 +85909,9 @@
     ]
   },
   "4015549": {
-    "date": "2017-05-30",
-    "uuid": "70661e31-0ffb-4414-a641-5329ad4b195f",
-    "slug": null,
+    "date": "2017-04-11",
+    "uuid": "cf05108f-7fe8-c02a-a1cd-35cc3501411c",
+    "slug": "april-11-2017-kb4015549-monthly-rollup-cf05108f-7fe8-c02a-a1cd-35cc3501411c",
     "url": "https://support.microsoft.com/help/4015549",
     "uuid_ia64": [
       "70661e31-0ffb-4414-a641-5329ad4b195f"
@@ -85918,17 +85919,17 @@
   },
   "3074547": {
     "date": "2015-09-08",
-    "uuid": "6e4518a2-c812-4117-bc8c-0a1ce3801033",
-    "slug": null,
+    "uuid": "d2703314-dfbf-33e0-e117-1b1ce18ea9cd",
+    "slug": "ms15-101-description-of-the-security-update-for-the-net-framework-4-on-windows-vista-windows-server-2008-windows-7-and-windows-server-2008-r2-september-8-2015-d2703314-dfbf-33e0-e117-1b1ce18ea9cd",
     "url": "https://support.microsoft.com/help/3074547",
     "uuid_x64": [
       "6e4518a2-c812-4117-bc8c-0a1ce3801033"
     ]
   },
   "2894854": {
-    "date": "2015-04-14",
-    "uuid": "cc0fd76b-48c7-43cd-98a0-59db19879391",
-    "slug": null,
+    "date": "2013-12-10",
+    "uuid": "385b59ff-6c32-7e07-55db-8f3986f6eaa2",
+    "slug": "description-of-the-security-update-for-the-net-framework-4-5-and-the-net-framework-4-5-1-on-windows-7-service-pack-1-windows-server-2008-r2-service-pack-1-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-december-10-2013-385b59ff-6c32-7e07-55db-8f3986f6eaa2",
     "url": "https://support.microsoft.com/help/2894854",
     "uuid_x64": [
       "cc0fd76b-48c7-43cd-98a0-59db19879391"
@@ -85945,8 +85946,8 @@
   },
   "3030398": {
     "date": "2015-03-10",
-    "uuid": "c0c7385b-4c00-47c0-8271-3885a9325fcd",
-    "slug": null,
+    "uuid": "eb9efa56-28f2-4bf8-9bbf-637685441604",
+    "slug": "ms15-019-description-of-the-security-update-for-vbscript-5-7-scripting-engine-march-10-2015-eb9efa56-28f2-4bf8-9bbf-637685441604",
     "url": "https://support.microsoft.com/help/3030398",
     "uuid_ia64": [
       "c0c7385b-4c00-47c0-8271-3885a9325fcd"
@@ -85980,9 +85981,9 @@
     ]
   },
   "2840642": {
-    "date": "2013-08-13",
-    "uuid": "75da5ea2-676c-48f3-a9c7-0d7771e42bcd",
-    "slug": null,
+    "date": "2013-07-09",
+    "uuid": "c8d112fb-b4de-6e50-8a31-838061eae5f7",
+    "slug": "ms13-052-description-of-the-security-update-for-the-net-framework-4-5-on-windows-vista-service-pack-2-windows-server-2008-service-pack-2-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-july-9-2013-c8d112fb-b4de-6e50-8a31-838061eae5f7",
     "url": "https://support.microsoft.com/help/2840642",
     "uuid_x64": [
       "75da5ea2-676c-48f3-a9c7-0d7771e42bcd"
@@ -85999,8 +86000,8 @@
   },
   "2737083": {
     "date": "2012-11-13",
-    "uuid": "9c40755a-1879-495a-9ff9-6b3173316ddc",
-    "slug": null,
+    "uuid": "09dc7262-1282-13df-9e41-c9ed5caa7473",
+    "slug": "ms12-074-description-of-the-security-update-for-the-net-framework-4-5-on-windows-7-service-pack-1-windows-server-2008-r2-service-pack-1-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-november-13-2012-09dc7262-1282-13df-9e41-c9ed5caa7473",
     "url": "https://support.microsoft.com/help/2737083",
     "uuid_x64": [
       "9c40755a-1879-495a-9ff9-6b3173316ddc"
@@ -86016,9 +86017,9 @@
     ]
   },
   "953297": {
-    "date": "2010-06-22",
-    "uuid": "a72e5a3c-38cc-4976-8e17-92d9d043bedf",
-    "slug": null,
+    "date": "2009-10-13",
+    "uuid": "00e7ff3e-3004-4023-c7de-e32fbcafa3e2",
+    "slug": "ms09-061-description-of-the-security-update-for-the-microsoft-net-framework-1-1-service-pack-1-october-13-2009-00e7ff3e-3004-4023-c7de-e32fbcafa3e2",
     "url": "https://support.microsoft.com/help/953297",
     "uuid_any": [
       "a72e5a3c-38cc-4976-8e17-92d9d043bedf"
