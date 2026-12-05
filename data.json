@@ -5736,9 +5736,7 @@
       "cd8c6b9b-3016-4d07-8435-54165be88222"
     ],
     "uuid_x64": [
-      "100e483c-fdd0-4798-98ff-749598eb44dc",
-      "84bb0a59-6adb-4f01-9b40-7399084ba7d0",
-      "fd259cd1-4c36-4295-b1a4-d2245e0d0472"
+      "100e483c-fdd0-4798-98ff-749598eb44dc"
     ],
     "uuid_x86": [
       "83d78c59-b11f-4ff3-872c-8a3de69b1886",
@@ -5998,7 +5996,6 @@
       "d37171ee-d6a2-4c88-9822-f78282cf9dc4"
     ],
     "uuid_x64": [
-      "a4f7dcc3-65f1-4a75-8635-ea596100c299",
       "c42dc613-fb5b-4c45-925c-4f508584a635"
     ],
     "uuid_x86": [
@@ -18370,6 +18367,9 @@
     "url": "https://support.microsoft.com/help/975560",
     "uuid_ia64": [
       "727aa3f7-4ee6-4cc5-88e0-954e5ed2f71e"
+    ],
+    "uuid_any": [
+      "b3461b9b-8979-4a30-926d-0ffac7fa188a"
     ]
   },
   "2761451": {
@@ -18607,7 +18607,10 @@
     "date": "2014-08-12",
     "uuid": "ec7fe146-1c4c-9144-4472-d6497ee827bf",
     "slug": "ms14-049-description-of-the-security-update-for-windows-installer-service-august-12-2014-ec7fe146-1c4c-9144-4472-d6497ee827bf",
-    "url": "https://support.microsoft.com/help/2918614"
+    "url": "https://support.microsoft.com/help/2918614",
+    "uuid_ia64": [
+      "b2fd1235-a872-4957-b567-4a9a37cf2a42"
+    ]
   },
   "3039766": {
     "date": "2015-09-08",
@@ -19291,8 +19294,7 @@
     ],
     "uuid_x64": [
       "88b49b93-5dd4-40a1-9ee6-f6423e271903",
-      "8cb492f6-90c2-402e-ac7d-8178981f38c7",
-      "a9956de6-685e-4a58-be76-0d7dce995dfc"
+      "c2625bb5-0968-42dd-9510-36e0ba6763ed"
     ]
   },
   "3138327": {
@@ -20964,6 +20966,9 @@
     "url": "https://support.microsoft.com/help/978601",
     "uuid_ia64": [
       "52e422c1-d209-457a-9e29-bf46897aac85"
+    ],
+    "uuid_any": [
+      "31aa5589-070a-4e72-b4c4-46bf1a0d0869"
     ]
   },
   "981332": {
@@ -21027,7 +21032,10 @@
     "date": "2011-01-11",
     "uuid": "6bda5ef9-82da-1bc9-e14d-12deb33afedf",
     "slug": "ms11-002-description-of-the-security-update-for-windows-data-access-components-6-0-january-11-2011-6bda5ef9-82da-1bc9-e14d-12deb33afedf",
-    "url": "https://support.microsoft.com/help/2419640"
+    "url": "https://support.microsoft.com/help/2419640",
+    "uuid_any": [
+      "5c25c003-510b-4eae-bf04-397fb39778ea"
+    ]
   },
   "2425227": {
     "date": "2011-02-08",
@@ -21108,6 +21116,9 @@
     "url": "https://support.microsoft.com/help/2506212",
     "uuid_ia64": [
       "62baf826-9b1f-4f8b-ba37-28c4f4b9547d"
+    ],
+    "uuid_any": [
+      "6c4a7497-f0fc-488d-9917-c0cc971114e1"
     ]
   },
   "2465373": {
@@ -21156,6 +21167,9 @@
     "url": "https://support.microsoft.com/help/2535512",
     "uuid_ia64": [
       "c6302244-3605-4398-b7a6-bb5f8042de37"
+    ],
+    "uuid_any": [
+      "6f5bac7c-87ee-40df-892a-f3d3eaea2d46"
     ]
   },
   "2536276": {
@@ -21240,6 +21254,9 @@
     "url": "https://support.microsoft.com/help/2507938",
     "uuid_ia64": [
       "ac67e2b7-01e8-440f-98d6-95dbfdce0c9e"
+    ],
+    "uuid_any": [
+      "6f52726f-2416-43af-b373-6588ca221d33"
     ]
   },
   "2546250": {
@@ -21294,7 +21311,10 @@
     "date": "2011-09-13",
     "uuid": "69ef1f69-e657-04b8-1f6d-e8909cce73d5",
     "slug": "ms11-070-vulnerability-in-wins-could-allow-elevation-of-privilege-september-13-2011-69ef1f69-e657-04b8-1f6d-e8909cce73d5",
-    "url": "https://support.microsoft.com/help/2571621"
+    "url": "https://support.microsoft.com/help/2571621",
+    "uuid_any": [
+      "7d2e014b-1a23-4267-a6a2-4709cd6fcd53"
+    ]
   },
   "2570947": {
     "date": "2011-09-13",
@@ -21390,7 +21410,10 @@
     "date": "2012-01-10",
     "uuid": "36d1b7ca-b8e4-2dc5-062e-08b3febddd64",
     "slug": "ms12-006-description-of-the-security-update-for-webio-winhttp-and-schannel-in-windows-january-10-2012-36d1b7ca-b8e4-2dc5-062e-08b3febddd64",
-    "url": "https://support.microsoft.com/help/2585542"
+    "url": "https://support.microsoft.com/help/2585542",
+    "uuid_any": [
+      "132b1e9c-33e3-4c32-95fd-efac619db607"
+    ]
   },
   "2645640": {
     "date": "2012-02-14",
@@ -21420,6 +21443,9 @@
     "url": "https://support.microsoft.com/help/2698365",
     "uuid_ia64": [
       "a0c13212-5f04-42a4-be98-7c4694618963"
+    ],
+    "uuid_any": [
+      "71f2bc50-1070-4f73-878a-c0830c099ec7"
     ]
   },
   "2707960": {
@@ -21731,7 +21757,8 @@
     "slug": "ms12-072-vulnerabilities-in-windows-shell-could-allow-remote-code-execution-november-13-2012-22bc1276-1c12-f19e-7271-4b8fed192454",
     "url": "https://support.microsoft.com/help/2727528",
     "uuid_any": [
-      "086a5afb-72d8-40e6-8685-94f37a73914c"
+      "086a5afb-72d8-40e6-8685-94f37a73914c",
+      "1eb507be-2040-4eeb-803d-abc55700b715"
     ]
   },
   "2733829": {
@@ -21843,7 +21870,10 @@
     "date": "2012-12-11",
     "uuid": "cc865baa-c9b7-acd5-31eb-88c6ca8d929e",
     "slug": "ms12-083-vulnerability-in-ip-https-component-could-allow-security-feature-bypass-december-11-2012-cc865baa-c9b7-acd5-31eb-88c6ca8d929e",
-    "url": "https://support.microsoft.com/help/2765809"
+    "url": "https://support.microsoft.com/help/2765809",
+    "uuid_any": [
+      "79e81e3e-97f6-4059-8a25-6732f8ec0a94"
+    ]
   },
   "2769369": {
     "date": "2013-01-08",
@@ -22034,8 +22064,7 @@
     "slug": "ms13-027-vulnerabilities-in-kernel-mode-drivers-could-allow-elevation-of-privilege-march-12-2013-2e746e79-4451-7686-5f79-365dcffeb1bf",
     "url": "https://support.microsoft.com/help/2807986",
     "uuid_any": [
-      "bec67f2f-7a02-489d-814c-08f385be0e62",
-      "fd51679a-fe56-4ca0-a4ac-cabf2d3f44be"
+      "bec67f2f-7a02-489d-814c-08f385be0e62"
     ]
   },
   "2817183": {
@@ -22475,7 +22504,10 @@
     "date": "2015-05-12",
     "uuid": "e5b7e0c8-e658-c1c7-fd0f-8d8d46dc5e81",
     "slug": "ms15-055-vulnerability-in-schannel-could-allow-information-disclosure-may-12-2015-e5b7e0c8-e658-c1c7-fd0f-8d8d46dc5e81",
-    "url": "https://support.microsoft.com/help/3061518"
+    "url": "https://support.microsoft.com/help/3061518",
+    "uuid_ia64": [
+      "1df9e335-3621-4e7f-afe9-8b17560381ef"
+    ]
   },
   "3058515": {
     "date": "2015-06-09",
@@ -22569,7 +22601,10 @@
     "date": "2015-07-14",
     "uuid": "faeb8c6b-7423-ddea-baba-61be48c4ef05",
     "slug": "ms15-076-vulnerability-in-windows-remote-procedure-call-could-allow-elevation-of-privilege-july-14-2015-faeb8c6b-7423-ddea-baba-61be48c4ef05",
-    "url": "https://support.microsoft.com/help/3067505"
+    "url": "https://support.microsoft.com/help/3067505",
+    "uuid_ia64": [
+      "d74cb4f0-482f-443c-b37b-6154af803195"
+    ]
   },
   "3077657": {
     "date": "2015-07-14",
@@ -24651,11 +24686,13 @@
     "slug": "ms12-043-description-of-the-security-update-for-xml-core-services-4-0-july-10-2012-9a26f9cd-be7a-37cd-5b24-bfd7dca4c092",
     "url": "https://support.microsoft.com/help/2721691",
     "uuid_any": [
-      "28afb215-0cd3-471a-8b2d-03dc50474c04",
-      "759f0039-ef07-4c2d-bf6f-daf5e084ddf8"
+      "28afb215-0cd3-471a-8b2d-03dc50474c04"
     ],
     "uuid_ia64": [
       "8786e1f0-a18f-40a4-ad52-920ca9d4ba4a"
+    ],
+    "uuid_x64": [
+      "b24df6c6-d4a6-4378-b05b-08099d998eef"
     ]
   },
   "2719985": {
@@ -24884,7 +24921,10 @@
     "date": "2014-03-11",
     "uuid": "9df11395-4d4b-7b24-2720-9b68710c73cf",
     "slug": "ms14-016-description-of-the-security-update-for-active-directory-march-11-2014-9df11395-4d4b-7b24-2720-9b68710c73cf",
-    "url": "https://support.microsoft.com/help/2923392"
+    "url": "https://support.microsoft.com/help/2923392",
+    "uuid_ia64": [
+      "89b088f5-f9da-40ba-b27d-50716f9760c5"
+    ]
   },
   "2878219": {
     "date": "2013-04-08",
@@ -25667,7 +25707,10 @@
     "date": "2003-06-10",
     "uuid": "1196969b-3b30-fcf7-6132-af962cbe17b3",
     "slug": "ms14-036-description-of-the-security-update-for-windows-7-windows-server-2008-r2-windows-server-2008-windows-vista-and-windows-server-2003-june-10-2014-1196969b-3b30-fcf7-6132-af962cbe17b3",
-    "url": "https://support.microsoft.com/help/2957509"
+    "url": "https://support.microsoft.com/help/2957509",
+    "uuid_ia64": [
+      "8db68197-8da5-4b8b-9468-74b77303f824"
+    ]
   },
   "2990931": {
     "date": "2014-09-09",
@@ -25930,7 +25973,6 @@
     "slug": "ms10-083-description-of-the-security-update-for-windows-shell-october-12-2010-7d9e84e5-cae5-45f1-409b-8f8004687e81",
     "url": "https://support.microsoft.com/help/979688",
     "uuid_ia64": [
-      "477abbba-d30e-4c82-9871-8c6348f83478",
       "9da8e0e2-1dcb-4cb5-9cbf-867e3051bb08"
     ]
   },
@@ -26004,7 +26046,10 @@
     "date": "2012-02-14",
     "uuid": "acf9dff1-7e64-5689-8880-941db91ae002",
     "slug": "ms12-013-vulnerability-in-c-run-time-library-could-allow-remote-code-execution-february-14-2012-acf9dff1-7e64-5689-8880-941db91ae002",
-    "url": "https://support.microsoft.com/help/2654428"
+    "url": "https://support.microsoft.com/help/2654428",
+    "uuid_any": [
+      "a4b58701-58f4-4bc6-94b0-ea96110a5efb"
+    ]
   },
   "2665364": {
     "date": "2012-03-13",
@@ -26190,7 +26235,10 @@
     "date": "2013-10-08",
     "uuid": "9cadebd4-def5-206b-a46d-a747e15c7391",
     "slug": "ms13-081-description-of-the-security-update-for-usb-drivers-october-8-2013-9cadebd4-def5-206b-a46d-a747e15c7391",
-    "url": "https://support.microsoft.com/help/2862335"
+    "url": "https://support.microsoft.com/help/2862335",
+    "uuid_ia64": [
+      "a98bf90e-b69e-4cc3-85d9-0733e4f4a30f"
+    ]
   },
   "2868038": {
     "date": "2013-10-08",
@@ -27311,8 +27359,7 @@
     "slug": "may-9-2023-kb5026370-os-build-20348-1726-8c5dc605-d613-46ea-9232-1425cfc91d62",
     "url": "https://support.microsoft.com/help/5026370",
     "uuid_x64": [
-      "07291034-8cf5-453d-8297-a74930abf1dc",
-      "98642411-e874-45e4-8603-2d499b695e77"
+      "07291034-8cf5-453d-8297-a74930abf1dc"
     ]
   },
   "5025230": {
@@ -27609,7 +27656,10 @@
     "date": "2015-01-13",
     "uuid": "7a90d923-7a4f-f1a6-629a-93c38f823918",
     "slug": "ms15-007-vulnerability-in-network-policy-server-radius-implementation-could-cause-denial-of-service-january-13-2015-7a90d923-7a4f-f1a6-629a-93c38f823918",
-    "url": "https://support.microsoft.com/help/3014029"
+    "url": "https://support.microsoft.com/help/3014029",
+    "uuid_ia64": [
+      "0ddc2de5-52c6-4545-a495-0c429deabc59"
+    ]
   },
   "3033857": {
     "date": "2015-02-10",
@@ -40403,8 +40453,8 @@
   },
   "2999465": {
     "date": "2016-06-14",
-    "uuid": "fd2d829e-efaf-4b83-b3eb-8cf1b0152b90",
-    "slug": null,
+    "uuid": "4538dfc4-c87c-466a-bd94-5adb7ace0a9a",
+    "slug": "ms16-070-description-of-the-security-update-for-visio-2010-viewer-june-14-2016-4538dfc4-c87c-466a-bd94-5adb7ace0a9a",
     "url": "https://support.microsoft.com/help/2999465",
     "uuid_x64": [
       "fd2d829e-efaf-4b83-b3eb-8cf1b0152b90"
@@ -40414,18 +40464,18 @@
     ]
   },
   "2597975": {
-    "date": "2018-12-11",
-    "uuid": "24ff290b-2bc9-4a40-95a4-7b24173de459",
-    "slug": null,
+    "date": "2007-12-11",
+    "uuid": "cee5139c-5f43-dd72-0229-19c40311e360",
+    "slug": "description-of-the-security-update-for-powerpoint-viewer-2007-december-11-2018-cee5139c-5f43-dd72-0229-19c40311e360",
     "url": "https://support.microsoft.com/help/2597975",
     "uuid_any": [
       "24ff290b-2bc9-4a40-95a4-7b24173de459"
     ]
   },
   "2596915": {
-    "date": "2016-06-14",
-    "uuid": "309c1fed-6856-4fb9-a84a-46cb4bc888af",
-    "slug": null,
+    "date": "2007-06-14",
+    "uuid": "15a0a632-882d-ac93-5c43-6334aaaa0994",
+    "slug": "ms16-070-description-of-the-security-update-for-visio-viewer-2007-june-14-2016-15a0a632-882d-ac93-5c43-6334aaaa0994",
     "url": "https://support.microsoft.com/help/2596915",
     "uuid_any": [
       "309c1fed-6856-4fb9-a84a-46cb4bc888af"
@@ -46816,7 +46866,6 @@
     "slug": "kb5034862-servicing-stack-update-for-windows-server-2016-february-13-2024-ac0b2a4e-bef4-4b67-8cdb-14be33220ffd",
     "url": "https://support.microsoft.com/help/5034862",
     "uuid_x64": [
-      "97dc1a0e-a7dd-4532-a359-c3bed04ffe80",
       "e1b56922-e6eb-420d-a3bd-056c489cb2e2"
     ],
     "uuid_x86": [
@@ -47175,8 +47224,7 @@
     "slug": "kb5039339-servicing-stack-update-for-windows-server-2008-r2-sp1-june-11-2024-2b366819-b61a-461c-8f5c-51f279e06ff2",
     "url": "https://support.microsoft.com/help/5039339",
     "uuid_x64": [
-      "45b648f8-fe6f-4895-bdd7-d386f780068f",
-      "9e311d18-f8d0-4c2f-a258-9e76a15d1cdc"
+      "45b648f8-fe6f-4895-bdd7-d386f780068f"
     ],
     "uuid_x86": [
       "3cf456a5-fbaf-43b7-89cd-0bbc30a5dc85"
@@ -51037,8 +51085,7 @@
     "slug": "kb5023791-servicing-stack-update-for-windows-server-2012-march-14-2023-0d2ef1f9-612b-4aae-a167-b979333744d7",
     "url": "https://support.microsoft.com/help/5023791",
     "uuid_x64": [
-      "746e73b8-37fd-4519-8757-49660f46df6f",
-      "b195a953-a616-4a94-8e10-c5461fc18573"
+      "746e73b8-37fd-4519-8757-49660f46df6f"
     ],
     "uuid_x86": [
       "b68d01cc-7ccd-472d-87ba-d0fefa217756"
@@ -51204,8 +51251,7 @@
     "slug": "kb5022922-servicing-stack-update-for-windows-server-2012-r2-february-28-2023-f2765a4d-5cc0-48bd-b367-5336c22d4821",
     "url": "https://support.microsoft.com/help/5022922",
     "uuid_x64": [
-      "82d43ead-5c74-4e67-a811-a1bdd5eb330b",
-      "b4b403a1-dde1-4684-bc7b-bd8bad798db9"
+      "82d43ead-5c74-4e67-a811-a1bdd5eb330b"
     ],
     "uuid_x86": [
       "9a476c28-7c42-4d79-9a3f-900eb13117bb"
@@ -54803,8 +54849,7 @@
     "slug": "kb5014027-servicing-stack-update-for-windows-server-2012-may-10-2022-0f6b508c-dd41-49aa-b69b-3202fcd3aada",
     "url": "https://support.microsoft.com/help/5014027",
     "uuid_x64": [
-      "399c831e-de7e-405f-87de-83574daa6803",
-      "cb73f61c-3238-4665-862e-7f2a3d757a7b"
+      "399c831e-de7e-405f-87de-83574daa6803"
     ],
     "uuid_x86": [
       "d5d280be-2496-4978-b82b-e53171fcab17"
@@ -55155,8 +55200,7 @@
     "slug": "kb5011571-servicing-stack-update-for-windows-server-2012-march-8-2022-49809c9f-1a2f-40d1-9ca3-791d820190e4",
     "url": "https://support.microsoft.com/help/5011571",
     "uuid_x64": [
-      "0609f824-e60d-4bd2-841c-28e29c80a6cf",
-      "5c98b4c3-530e-487b-b5d8-551fd614db59"
+      "0609f824-e60d-4bd2-841c-28e29c80a6cf"
     ],
     "uuid_x86": [
       "ff878138-625c-4585-b421-64e628b2336a"
@@ -57306,6 +57350,7 @@
     "slug": "kb5005260-servicing-stack-update-for-windows-10-version-2004-20h2-and-21h1-august-10-2021-ec4c5daa-2cec-4b06-be93-037f150fe3ba",
     "url": "https://support.microsoft.com/help/5005260",
     "uuid_arm64": [
+      "2058577f-59d5-4ee7-8e97-6f5d2e4eb838",
       "f07d7cab-4e02-4d23-af2b-06ae6a6eb540"
     ],
     "uuid_x64": [
@@ -57476,7 +57521,6 @@
       "e686fda9-911f-4c32-b4dd-10bcc757402b"
     ],
     "uuid_x64": [
-      "136617ca-0717-4392-8223-b4f89eda432c",
       "86d08eb8-0100-4aed-b1a0-752b6dacc185"
     ],
     "uuid_x86": [
@@ -57536,8 +57580,7 @@
     "slug": "kb5001402-servicing-stack-update-for-windows-10-version-1607-april-13-2021-0c0367b8-2389-4154-a17e-6df57123423d",
     "url": "https://support.microsoft.com/help/5001402",
     "uuid_x64": [
-      "95335a9a-923a-47b2-abb1-7584d685de6a",
-      "9fdcec2c-e6ce-4ac0-b672-768a7eb15567"
+      "95335a9a-923a-47b2-abb1-7584d685de6a"
     ],
     "uuid_x86": [
       "6ab99962-6e34-4a47-b840-96e116d16522"
@@ -57680,7 +57723,6 @@
       "30bb2c4c-36c8-4316-a5e2-9841c77fd5a7"
     ],
     "uuid_x64": [
-      "55b5052f-d999-4ee3-9681-aabf0a199c0c",
       "cf5d4486-9d0c-460f-90dc-3f4036f1e46e"
     ],
     "uuid_x86": [
@@ -57708,10 +57750,10 @@
     "slug": "servicing-stack-update-for-windows-10-version-2004-and-20h2-january-12-2021-c8a86bf7-6d49-b7fe-4369-44b1429b33cf",
     "url": "https://support.microsoft.com/help/4598481",
     "uuid_arm64": [
+      "c9c0ef8b-c6ba-4641-9d68-a4b84419ebe4",
       "cde129e3-71d4-47f8-845f-50eb556e056a"
     ],
     "uuid_x64": [
-      "21d537db-933e-4f33-a50a-19fab7dd624c",
       "63805296-e2c1-4ccc-ab70-1b5e1e487cbf"
     ],
     "uuid_x86": [
@@ -59787,7 +59829,8 @@
       "c3ec2e6a-e806-459c-a277-e6a46b7f125d"
     ],
     "uuid_x64": [
-      "970f2eb9-a396-42be-9252-3b50f9d7c174"
+      "970f2eb9-a396-42be-9252-3b50f9d7c174",
+      "a5631487-d6ea-4989-aa1b-72c2cdfb9780"
     ],
     "uuid_x86": [
       "20314e1f-9ed1-458d-815d-a873cfa0b875",
@@ -61215,11 +61258,11 @@
     "slug": "servicing-stack-update-for-windows-10-version-1903-and-1909-october-13-2020-f006dd0b-2d56-90f2-3a31-d0ee7b59dc27",
     "url": "https://support.microsoft.com/help/4577670",
     "uuid_arm64": [
+      "cf13c08c-6fd4-4f37-8fbe-9ac4ec7b8d6a",
       "f543be31-8dd3-4bd1-ba24-ad5c5b2f8824"
     ],
     "uuid_x64": [
-      "3d95c338-2392-4700-9f1e-3042198b41d2",
-      "3dc6679d-308d-4eca-88f7-a9b93c1e297f"
+      "3d95c338-2392-4700-9f1e-3042198b41d2"
     ],
     "uuid_x86": [
       "7ec30df6-d084-48e4-9bae-681f9c713afd",
@@ -61263,7 +61306,6 @@
       "ad7b5fdf-ccf3-41b9-9f16-fc35ffc1963b"
     ],
     "uuid_x64": [
-      "ac8faebc-f86a-48a3-9b95-ee35884382b5",
       "cf66aac9-4fda-4d87-bc3c-f1d8d9002210"
     ],
     "uuid_x86": [
@@ -61379,7 +61421,6 @@
       "6df8055d-b34d-49ee-ba70-9e1a11048b94"
     ],
     "uuid_x64": [
-      "3c91ba96-8afc-4eaf-a831-b05fa45c23ec",
       "47056470-c0fd-466f-845b-66f418c46420"
     ],
     "uuid_x86": [
@@ -61413,8 +61454,7 @@
       "15ea70e0-9d93-49e5-a5d4-18a56488dfb5"
     ],
     "uuid_x64": [
-      "40feca82-5ba9-4180-96ad-a76dea223a86",
-      "7020f9c7-b624-495c-b99e-fbc9bd64d761"
+      "40feca82-5ba9-4180-96ad-a76dea223a86"
     ],
     "uuid_x86": [
       "d65c7fe0-1c88-4559-a350-2d6211af97ee"
@@ -61456,7 +61496,6 @@
       "35af00d2-417e-4039-9f19-c539c59e5129"
     ],
     "uuid_x64": [
-      "0ef0d990-7077-4202-9d2c-b1d5786c17c5",
       "f0c3c151-c3f3-4c8f-bd93-5d10de18d8e4"
     ],
     "uuid_x86": [
@@ -61488,7 +61527,8 @@
       "f5f99fee-3872-4597-a62e-552c58479aae"
     ],
     "uuid_x64": [
-      "a6eb569f-6dc0-4753-a9af-094eef0a8904"
+      "a6eb569f-6dc0-4753-a9af-094eef0a8904",
+      "d26a5563-e55c-4885-809c-1a729ab17e71"
     ],
     "uuid_x86": [
       "0f7b833c-c87e-47b0-8d74-4cc80d08af8d",
@@ -61808,6 +61848,7 @@
       "ec3ac391-53b3-4991-8d34-3145d2f76d92"
     ],
     "uuid_x64": [
+      "245a4e34-3286-4386-a9e6-4b30771451cc",
       "762fe85d-e528-4bc4-95fb-799b7c60f427"
     ],
     "uuid_x86": [
@@ -62173,7 +62214,6 @@
     "slug": "servicing-stack-update-for-windows-server-2012-july-14-2020-2a89df81-5041-90d2-0111-e47c96c286e2",
     "url": "https://support.microsoft.com/help/4566426",
     "uuid_x64": [
-      "024a4faa-336b-42cc-8189-5dbd0f573ab8",
       "99c1bd51-75eb-4472-b085-8e6a6fa72f57"
     ],
     "uuid_x86": [
@@ -62484,8 +62524,6 @@
     "slug": "servicing-stack-update-for-windows-7-sp1-and-server-2008-r2-sp1-may-12-2020-43cd4022-7593-5480-2648-e87e19832b50",
     "url": "https://support.microsoft.com/help/4555449",
     "uuid_x64": [
-      "21fbc75e-41a8-46bd-8d21-c864f25114a6",
-      "77249ac0-fe32-43fd-ad56-dafb3d23bbbc",
       "c49c6d3d-d7be-4bee-b8ca-7cbc6e9610fa"
     ],
     "uuid_x86": [
@@ -62760,7 +62798,6 @@
     "slug": "servicing-stack-update-for-windows-8-1-rt-8-1-and-server-2012-r2-march-10-2020-cfa082a3-0b58-a8a3-7dc7-ab424de91b86",
     "url": "https://support.microsoft.com/help/4540725",
     "uuid_x64": [
-      "0c874624-11a4-4b6b-a05d-6a2311dea609",
       "ebfa39a3-52fe-4ff1-b7d4-375ad1654c04"
     ],
     "uuid_x86": [
@@ -62904,9 +62941,7 @@
     "slug": "servicing-stack-update-for-windows-7-sp1-and-server-2008-r2-sp1-february-11-2020-c006a5eb-af47-fcf7-5879-fcee7b659288",
     "url": "https://support.microsoft.com/help/4537829",
     "uuid_x64": [
-      "2e17a3d0-9ab0-4fa6-88fe-7b5c79324fc3",
-      "cddb5a82-4d6d-4f83-9c83-07ae530f4e51",
-      "d54d86cd-9e82-49b9-8ebc-6eadfa9b0f96"
+      "2e17a3d0-9ab0-4fa6-88fe-7b5c79324fc3"
     ],
     "uuid_x86": [
       "e6b1d9f3-e7dc-4e05-a905-a1dc8a0334f1",
@@ -63052,9 +63087,7 @@
       "165ffa62-081b-43f0-9656-aa1e1a6a305a"
     ],
     "uuid_x64": [
-      "19468110-6054-4a3f-a535-5155e32539aa",
-      "557aa18b-ff0d-4952-b1da-872185387b6d",
-      "ffb306be-28bd-4027-8f51-84a55bb9b522"
+      "557aa18b-ff0d-4952-b1da-872185387b6d"
     ],
     "uuid_x86": [
       "3cc14d64-9917-44c1-80e6-bbb56f1dad25",
@@ -64509,8 +64542,7 @@
       "bfd77103-101b-4146-8f01-38fdb3145e37"
     ],
     "uuid_x64": [
-      "1f8bc980-998e-4303-b698-0c9b622cbd4d",
-      "3af2e76f-3aff-4789-b4eb-382c4d4b28f8"
+      "1f8bc980-998e-4303-b698-0c9b622cbd4d"
     ]
   },
   "4507419": {
@@ -64522,8 +64554,7 @@
       "d604f041-a062-4d92-b803-450a21f0a00c"
     ],
     "uuid_x64": [
-      "2c4aa4b1-f417-490b-8552-c76f5b9a8807",
-      "b11287dc-683f-494b-af2f-047f1b83ca99"
+      "2c4aa4b1-f417-490b-8552-c76f5b9a8807"
     ]
   },
   "4506990": {
@@ -64535,7 +64566,6 @@
       "1020ad12-debf-4de3-ac31-3462f7cc588a"
     ],
     "uuid_x64": [
-      "02d6d27a-1f9b-4247-8686-421d7d3dacc1",
       "2d54721c-2292-406d-84d8-7416dd5fd21d"
     ]
   },
@@ -64548,7 +64578,6 @@
       "e0ff3d94-1fe2-4cfc-a672-c845666dc559"
     ],
     "uuid_x64": [
-      "60f479fb-479b-4529-8cf1-ad7f36811704",
       "a031e549-d93b-419b-8cdb-422ca5ab04e1"
     ]
   },
@@ -64725,8 +64754,7 @@
       "20f30b7c-93e5-45c8-8ebe-1c9822b24be6"
     ],
     "uuid_x64": [
-      "56da1195-0fe0-4ec3-a27b-1fdeb10e579c",
-      "a743bc90-9261-4226-8f1d-6a1914e042a3"
+      "56da1195-0fe0-4ec3-a27b-1fdeb10e579c"
     ]
   },
   "4495613": {
@@ -64750,8 +64778,7 @@
       "9319f393-a04b-4784-bdf4-7ce106f5ebcb"
     ],
     "uuid_x64": [
-      "6beeae0c-5eba-41e7-a36f-25d066e9996b",
-      "f2fb1ffc-8697-4a95-9550-3c480ea955ef"
+      "6beeae0c-5eba-41e7-a36f-25d066e9996b"
     ]
   },
   "4495590": {
@@ -65145,8 +65172,7 @@
     "slug": "servicing-stack-update-for-windows-8-1-rt-8-1-and-server-2012-r2-october-8-2019-bbd0f668-b5ad-8bc3-d8bf-089648301704",
     "url": "https://support.microsoft.com/help/4521864",
     "uuid_x64": [
-      "68ba05fd-f4e4-40c8-bbf7-91d68b311e82",
-      "d6831ed6-ceba-4227-954f-7aa9d9dc0a69"
+      "68ba05fd-f4e4-40c8-bbf7-91d68b311e82"
     ],
     "uuid_x86": [
       "c16baa95-8f70-4197-873d-0558ab37f0f0"
@@ -65173,8 +65199,7 @@
       "a33730f4-27d7-43ca-9e0f-7d55dc65672e"
     ],
     "uuid_x64": [
-      "b1546539-79d5-414f-9337-5e81352b0a79",
-      "c212c2c4-0634-4afb-8350-7917200bf427"
+      "b1546539-79d5-414f-9337-5e81352b0a79"
     ],
     "uuid_x86": [
       "2e219470-9e1d-40e9-9f69-084c27486f31"
@@ -65285,7 +65310,6 @@
       "41778df6-e0f4-47f7-8608-53a90845505f"
     ],
     "uuid_x64": [
-      "4da8ffdd-7c52-4868-a1c5-cdd7a0c1f518",
       "5e1a2801-0e13-45d6-8910-6a19f45283de"
     ],
     "uuid_x86": [
@@ -66071,8 +66095,6 @@
     "url": "https://support.microsoft.com/help/4504418",
     "uuid_x64": [
       "03eb6475-ce34-4e09-a0ac-feac7689c7d0",
-      "2a3e79df-576d-420a-a8db-2b41894d4bf5",
-      "351e14b8-9136-4c30-b1b6-6425e725ac2a",
       "b3a09f88-37ea-4b63-bc8e-753eaf07e7b1"
     ],
     "uuid_x86": [
@@ -69803,9 +69825,9 @@
     ]
   },
   "2566450": {
-    "date": "2012-04-05",
-    "uuid": "f88351ef-4606-4985-a6d8-f17b3a71cd69",
-    "slug": null,
+    "date": "2010-09-13",
+    "uuid": "851399fc-93fd-23aa-f367-1a5ebfd773cc",
+    "slug": "ms11-074-description-of-the-security-update-for-microsoft-word-online-2010-september-13-2011-851399fc-93fd-23aa-f367-1a5ebfd773cc",
     "url": "https://support.microsoft.com/help/2566450",
     "uuid_any": [
       "f88351ef-4606-4985-a6d8-f17b3a71cd69"
@@ -70058,9 +70080,9 @@
     ]
   },
   "2596760": {
-    "date": "2019-01-08",
-    "uuid": "4879b63f-2743-4384-b834-587a7d5b655c",
-    "slug": null,
+    "date": "2007-01-08",
+    "uuid": "d4d35c83-e131-bafa-f74b-0f6a7af75b25",
+    "slug": "description-of-the-security-update-for-excel-viewer-2007-january-8-2019-d4d35c83-e131-bafa-f74b-0f6a7af75b25",
     "url": "https://support.microsoft.com/help/2596760",
     "uuid_any": [
       "4879b63f-2743-4384-b834-587a7d5b655c"
@@ -70286,9 +70308,9 @@
     ]
   },
   "3017810": {
-    "date": "2021-04-13",
-    "uuid": "041a370f-6bb2-49ae-8b2b-f38eb3397db7",
-    "slug": null,
+    "date": "2010-04-13",
+    "uuid": "95d8dddf-e97d-2a0d-7b0a-e80b854087cd",
+    "slug": "description-of-the-security-update-for-excel-2010-april-13-2021-kb3017810-95d8dddf-e97d-2a0d-7b0a-e80b854087cd",
     "url": "https://support.microsoft.com/help/3017810",
     "uuid_x64": [
       "041a370f-6bb2-49ae-8b2b-f38eb3397db7"
@@ -71852,9 +71874,9 @@
     ]
   },
   "2920812": {
-    "date": "2015-03-10",
-    "uuid": "890ce52b-421c-49ce-ae46-f3aa196b733f",
-    "slug": null,
+    "date": "2010-03-10",
+    "uuid": "60961d85-3957-888b-b82a-efaeb35c6939",
+    "slug": "ms15-022-description-of-the-security-update-for-powerpoint-2010-march-10-2015-60961d85-3957-888b-b82a-efaeb35c6939",
     "url": "https://support.microsoft.com/help/2920812",
     "uuid_x64": [
       "890ce52b-421c-49ce-ae46-f3aa196b733f"
@@ -72852,9 +72874,9 @@
     ]
   },
   "2553164": {
-    "date": "2015-04-14",
-    "uuid": "ceb09728-e932-4c7c-a2f1-1d89382558bf",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "0dc75da8-55db-d7dc-519c-114b9c8fbde6",
+    "slug": "ms15-033-description-of-the-security-update-for-sharepoint-server-2010-april-14-2015-0dc75da8-55db-d7dc-519c-114b9c8fbde6",
     "url": "https://support.microsoft.com/help/2553164",
     "uuid_any": [
       "ceb09728-e932-4c7c-a2f1-1d89382558bf",
@@ -73654,9 +73676,9 @@
     ]
   },
   "2760554": {
-    "date": "2015-03-10",
-    "uuid": "aebb2924-4e89-4293-a566-7002eac47c4d",
-    "slug": null,
+    "date": "2013-03-10",
+    "uuid": "a1551930-4375-a412-57a2-6ae8b97c6f1d",
+    "slug": "ms15-022-description-of-the-security-update-for-sharepoint-server-2013-march-10-2015-a1551930-4375-a412-57a2-6ae8b97c6f1d",
     "url": "https://support.microsoft.com/help/2760554",
     "uuid_any": [
       "aebb2924-4e89-4293-a566-7002eac47c4d",
@@ -73674,9 +73696,9 @@
     ]
   },
   "2760361": {
-    "date": "2015-03-10",
-    "uuid": "afe5d6b6-d0a1-405d-8fc8-a232c3a41978",
-    "slug": null,
+    "date": "2013-03-10",
+    "uuid": "a0fc7334-193b-4498-f6e0-0cf045d2842a",
+    "slug": "ms15-022-description-of-the-security-update-for-sharepoint-server-2013-march-10-2015-a0fc7334-193b-4498-f6e0-0cf045d2842a",
     "url": "https://support.microsoft.com/help/2760361",
     "uuid_any": [
       "afe5d6b6-d0a1-405d-8fc8-a232c3a41978",
@@ -74752,9 +74774,9 @@
     ]
   },
   "2553491": {
-    "date": "2021-04-13",
-    "uuid": "9710f11c-fc6f-48a5-b3a8-147fe3dcc053",
-    "slug": null,
+    "date": "2010-04-13",
+    "uuid": "ad114532-5926-cfc4-476b-8b68881e3c10",
+    "slug": "description-of-the-security-update-for-office-2010-april-13-2021-kb2553491-ad114532-5926-cfc4-476b-8b68881e3c10",
     "url": "https://support.microsoft.com/help/2553491",
     "uuid_x64": [
       "9710f11c-fc6f-48a5-b3a8-147fe3dcc053"
@@ -74764,9 +74786,9 @@
     ]
   },
   "2589361": {
-    "date": "2021-04-13",
-    "uuid": "c9556e1c-910d-47c5-a662-941e82dacb34",
-    "slug": null,
+    "date": "2010-04-13",
+    "uuid": "bda45e75-e09f-0d22-159d-36f48066ecfe",
+    "slug": "description-of-the-security-update-for-office-2010-april-13-2021-kb2589361-bda45e75-e09f-0d22-159d-36f48066ecfe",
     "url": "https://support.microsoft.com/help/2589361",
     "uuid_x64": [
       "c9556e1c-910d-47c5-a662-941e82dacb34"
@@ -75424,9 +75446,9 @@
     ]
   },
   "2553332": {
-    "date": "2019-01-08",
-    "uuid": "84259651-cff2-4546-8e97-f718a683595e",
-    "slug": null,
+    "date": "2010-01-08",
+    "uuid": "c891d637-b7e6-3fbb-d591-b8f3eec5dc43",
+    "slug": "description-of-the-security-update-for-office-2010-january-8-2019-c891d637-b7e6-3fbb-d591-b8f3eec5dc43",
     "url": "https://support.microsoft.com/help/2553332",
     "uuid_x64": [
       "84259651-cff2-4546-8e97-f718a683595e"
@@ -75984,9 +76006,9 @@
     ]
   },
   "2553204": {
-    "date": "2017-11-14",
-    "uuid": "9f12486d-6bc8-4b44-b9cd-379217792fc9",
-    "slug": null,
+    "date": "2010-11-14",
+    "uuid": "fb76e474-0ecb-55d1-ad2e-541046d77950",
+    "slug": "description-of-the-security-update-for-office-2010-november-14-2017-fb76e474-0ecb-55d1-ad2e-541046d77950",
     "url": "https://support.microsoft.com/help/2553204",
     "uuid_x64": [
       "9f12486d-6bc8-4b44-b9cd-379217792fc9",
@@ -75998,9 +76020,9 @@
     ]
   },
   "2553338": {
-    "date": "2017-10-10",
-    "uuid": "8a73f701-8ca9-4457-a2c3-61776f288dae",
-    "slug": null,
+    "date": "2010-10-10",
+    "uuid": "f065c66b-621f-4473-5863-4ff6d0799da4",
+    "slug": "description-of-the-security-update-for-office-2010-october-10-2017-f065c66b-621f-4473-5863-4ff6d0799da4",
     "url": "https://support.microsoft.com/help/2553338",
     "uuid_x64": [
       "8a73f701-8ca9-4457-a2c3-61776f288dae"
@@ -76130,9 +76152,9 @@
     ]
   },
   "3191848": {
-    "date": "2017-06-13",
-    "uuid": "116a8e51-d9e9-4cd8-8604-8f311aedb603",
-    "slug": null,
+    "date": "2010-06-13",
+    "uuid": "1850ae73-8221-94a4-455b-ac6696520f57",
+    "slug": "description-of-the-security-update-for-office-2010-june-13-2017-1850ae73-8221-94a4-455b-ac6696520f57",
     "url": "https://support.microsoft.com/help/3191848",
     "uuid_x64": [
       "116a8e51-d9e9-4cd8-8604-8f311aedb603"
@@ -76199,9 +76221,9 @@
     ]
   },
   "2589382": {
-    "date": "2017-05-31",
-    "uuid": "e9ca8a92-d023-4bd4-a318-4b09d2d9fc02",
-    "slug": null,
+    "date": "2010-04-11",
+    "uuid": "8835087d-ad03-c451-690f-a5bf30bfcbbd",
+    "slug": "description-of-the-security-update-for-office-2010-april-11-2017-8835087d-ad03-c451-690f-a5bf30bfcbbd",
     "url": "https://support.microsoft.com/help/2589382",
     "uuid_x64": [
       "e9ca8a92-d023-4bd4-a318-4b09d2d9fc02"
@@ -76295,9 +76317,9 @@
     ]
   },
   "2553432": {
-    "date": "2016-09-13",
-    "uuid": "0c5350b7-7ff1-4e3f-b758-0eace735fd4f",
-    "slug": null,
+    "date": "2010-09-13",
+    "uuid": "fcee83a8-eef1-8329-f890-55c47fca91fa",
+    "slug": "ms16-107-description-of-the-security-update-for-office-2010-september-13-2016-fcee83a8-eef1-8329-f890-55c47fca91fa",
     "url": "https://support.microsoft.com/help/2553432",
     "uuid_x64": [
       "0c5350b7-7ff1-4e3f-b758-0eace735fd4f"
@@ -76442,9 +76464,9 @@
     ]
   },
   "2553313": {
-    "date": "2015-08-11",
-    "uuid": "4bebed5b-036a-49c4-b6a1-02d8d747ed9c",
-    "slug": null,
+    "date": "2010-08-11",
+    "uuid": "d10e063b-c3be-3057-27cf-8d8b31ade4d5",
+    "slug": "ms15-081-description-of-the-security-update-for-office-2010-august-11-2015-d10e063b-c3be-3057-27cf-8d8b31ade4d5",
     "url": "https://support.microsoft.com/help/2553313",
     "uuid_x64": [
       "4bebed5b-036a-49c4-b6a1-02d8d747ed9c"
@@ -76454,9 +76476,9 @@
     ]
   },
   "2598244": {
-    "date": "2015-08-11",
-    "uuid": "de51c232-9e7c-4682-a818-71d2de1a644a",
-    "slug": null,
+    "date": "2010-08-11",
+    "uuid": "eff330a6-7f72-cc76-aa42-cf53234d6116",
+    "slug": "ms15-081-description-of-the-security-update-for-office-2010-august-11-2015-eff330a6-7f72-cc76-aa42-cf53234d6116",
     "url": "https://support.microsoft.com/help/2598244",
     "uuid_x64": [
       "de51c232-9e7c-4682-a818-71d2de1a644a"
@@ -76550,9 +76572,9 @@
     ]
   },
   "2920748": {
-    "date": "2015-02-10",
-    "uuid": "5b4131e2-b6c5-47a3-a373-897e93f5496a",
-    "slug": null,
+    "date": "2010-02-10",
+    "uuid": "03caa706-512e-cb02-a116-319ef2cf7954",
+    "slug": "ms15-013-description-of-the-security-update-for-microsoft-office-2010-february-10-2015-03caa706-512e-cb02-a116-319ef2cf7954",
     "url": "https://support.microsoft.com/help/2920748",
     "uuid_x64": [
       "5b4131e2-b6c5-47a3-a373-897e93f5496a"
@@ -76562,9 +76584,9 @@
     ]
   },
   "2553154": {
-    "date": "2014-12-09",
-    "uuid": "51e74766-9f6d-4e29-a14a-630b11a303b7",
-    "slug": null,
+    "date": "2010-12-09",
+    "uuid": "45fef4ef-e7e6-e000-7bbb-00c97da4a836",
+    "slug": "ms14-082-description-of-the-security-update-for-microsoft-office-2010-december-9-2014-45fef4ef-e7e6-e000-7bbb-00c97da4a836",
     "url": "https://support.microsoft.com/help/2553154",
     "uuid_x64": [
       "51e74766-9f6d-4e29-a14a-630b11a303b7"
@@ -77519,9 +77541,9 @@
     ]
   },
   "2920723": {
-    "date": "2017-10-10",
-    "uuid": "0b2bb3ea-f5d8-4c9e-8ff7-d498faeca673",
-    "slug": null,
+    "date": "2016-10-10",
+    "uuid": "f8488aaf-3e3c-fada-bae3-c4f35ecea6e1",
+    "slug": "description-of-the-security-update-for-office-2016-october-10-2017-f8488aaf-3e3c-fada-bae3-c4f35ecea6e1",
     "url": "https://support.microsoft.com/help/2920723",
     "uuid_x64": [
       "0b2bb3ea-f5d8-4c9e-8ff7-d498faeca673"
@@ -77591,9 +77613,9 @@
     ]
   },
   "3191882": {
-    "date": "2017-06-13",
-    "uuid": "5d1bdda9-11b4-45db-8146-32984dc63b0f",
-    "slug": null,
+    "date": "2016-06-13",
+    "uuid": "7dfa80fa-24a5-684e-e17e-db0cfdb31bfc",
+    "slug": "description-of-the-security-update-for-office-2016-june-13-2017-7dfa80fa-24a5-684e-e17e-db0cfdb31bfc",
     "url": "https://support.microsoft.com/help/3191882",
     "uuid_x64": [
       "5d1bdda9-11b4-45db-8146-32984dc63b0f"
@@ -77663,9 +77685,9 @@
     ]
   },
   "2920726": {
-    "date": "2015-11-10",
-    "uuid": "cf098a73-ff41-4442-b8dd-becd342fe915",
-    "slug": null,
+    "date": "2016-11-10",
+    "uuid": "944606f3-5650-4a41-7293-d4fc63e8e9ce",
+    "slug": "ms15-116-description-of-the-security-update-for-onenote-2016-november-10-2015-944606f3-5650-4a41-7293-d4fc63e8e9ce",
     "url": "https://support.microsoft.com/help/2920726",
     "uuid_x64": [
       "cf098a73-ff41-4442-b8dd-becd342fe915"
@@ -77675,9 +77697,9 @@
     ]
   },
   "2920680": {
-    "date": "2015-11-10",
-    "uuid": "f41828db-20e8-4a3b-8e75-d53cb66ac62f",
-    "slug": null,
+    "date": "2016-11-10",
+    "uuid": "c8ea9f23-9cdd-0054-ecc4-29f56f79a7d4",
+    "slug": "ms15-116-description-of-the-security-update-for-publisher-2016-november-10-2015-c8ea9f23-9cdd-0054-ecc4-29f56f79a7d4",
     "url": "https://support.microsoft.com/help/2920680",
     "uuid_x64": [
       "f41828db-20e8-4a3b-8e75-d53cb66ac62f"
@@ -77892,7 +77914,6 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/4506961",
     "uuid_x64": [
-      "2bda529a-2127-4e97-8b0a-29044a4d6fe1",
       "6deb01c0-c76f-48d3-894a-53b1b4f83861"
     ]
   },
@@ -77992,7 +78013,6 @@
       "8215de38-893d-47d5-88c0-cca9fc283606"
     ],
     "uuid_x64": [
-      "567d5538-3109-48ed-ad17-7d95e1d4dcac",
       "8d68be45-0f36-4ac5-9d0c-8991ce9358f9"
     ]
   },
@@ -78053,7 +78073,6 @@
       "6b1d9e5a-7ec6-412c-a0a2-9134a119d0d4"
     ],
     "uuid_x64": [
-      "b5a363b9-11f5-4ecd-9b02-30118b49dee9",
       "f505d023-606f-4606-b900-bde5498e20d3"
     ]
   },
@@ -78066,8 +78085,7 @@
       "fc6e297d-9c44-491a-b1d8-e635ecc2cfa1"
     ],
     "uuid_x64": [
-      "0677b0b9-1c51-4c0c-a146-dd62089ae78e",
-      "2b71d9f1-6e07-42f9-a0c2-975a18f0e8f0"
+      "0677b0b9-1c51-4c0c-a146-dd62089ae78e"
     ]
   },
   "4506974": {
@@ -78232,8 +78250,7 @@
       "2d06aa6f-058b-4638-a158-25bf63f62d22"
     ],
     "uuid_x64": [
-      "4257f8eb-a7c1-4e20-b5fb-0eb0af31288c",
-      "ccbe2ce0-f83f-4224-984b-e891424df67d"
+      "4257f8eb-a7c1-4e20-b5fb-0eb0af31288c"
     ]
   },
   "4346407": {
@@ -78242,8 +78259,7 @@
     "slug": "update-for-net-framework-4-6-4-6-1-4-6-2-4-7-4-7-1-and-4-7-2-on-windows-7-sp1-and-server-2008-r2-sp1-and-net-framework-4-6-on-server-2008-sp2-kb-4346407-july-30-2018-ae3cbad5-c6b4-a233-4e33-f6b5444f3cc2",
     "url": "https://support.microsoft.com/help/4346407",
     "uuid_any": [
-      "23c61541-d946-479b-8873-eeea09066a53",
-      "f3a23136-495a-4e19-99ed-d1f6f17beaaf"
+      "23c61541-d946-479b-8873-eeea09066a53"
     ],
     "uuid_x64": [
       "2b518255-184c-444b-b4a1-5dfeb423542c",
@@ -78259,8 +78275,7 @@
       "3a34f766-e24a-49ba-8291-98d5e90e6c7b"
     ],
     "uuid_x64": [
-      "4d94a9f8-d1c2-4d7d-893f-bf7dcd69b4f0",
-      "da39b13b-6777-4ccc-985f-77318eb7c408"
+      "4d94a9f8-d1c2-4d7d-893f-bf7dcd69b4f0"
     ]
   },
   "4346739": {
@@ -78272,8 +78287,7 @@
       "7f32e658-80c6-4e62-aa92-b03438fb1d5f"
     ],
     "uuid_x64": [
-      "00ea538d-28ba-4c2e-b417-c53b21c8a647",
-      "eef10d35-ecb3-4dc3-8801-86bcf1b580ac"
+      "00ea538d-28ba-4c2e-b417-c53b21c8a647"
     ]
   },
   "4346743": {
@@ -78381,8 +78395,7 @@
       "31f13fa5-cfe3-411e-9048-5de152f2485f"
     ],
     "uuid_x64": [
-      "370c3401-f6b9-41fb-a31e-aaeb69e69c2e",
-      "d92cbae4-c736-4cb6-805b-6d4964a2e88b"
+      "370c3401-f6b9-41fb-a31e-aaeb69e69c2e"
     ]
   },
   "4055271": {
@@ -78609,8 +78622,7 @@
       "a3357325-c16d-4b46-8bc3-33c9204d54b0"
     ],
     "uuid_x64": [
-      "b30b29b6-86a3-4895-9fed-58c70b2eaae3",
-      "e751f321-c8aa-4fac-b85b-267b52b0ad9c"
+      "b30b29b6-86a3-4895-9fed-58c70b2eaae3"
     ]
   },
   "4041090": {
@@ -78758,9 +78770,9 @@
     ]
   },
   "2789646": {
-    "date": "2017-05-31",
-    "uuid": "c133ec0c-22be-43c1-adb8-90738eedcca6",
-    "slug": null,
+    "date": "2013-02-12",
+    "uuid": "90df9044-aa53-9997-2399-088dcec5f505",
+    "slug": "ms13-015-description-of-the-security-update-for-the-net-framework-2-0-service-pack-2-on-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-february-12-2013-90df9044-aa53-9997-2399-088dcec5f505",
     "url": "https://support.microsoft.com/help/2789646",
     "uuid_ia64": [
       "c133ec0c-22be-43c1-adb8-90738eedcca6"
@@ -78854,9 +78866,9 @@
     ]
   },
   "2789644": {
-    "date": "2017-05-30",
-    "uuid": "539213c6-355a-414c-9676-5e8bb507b87c",
-    "slug": null,
+    "date": "2013-02-12",
+    "uuid": "f7109912-7dd5-6f58-2847-5ead98d9c603",
+    "slug": "ms13-015-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-windows-server-2008-r2-february-12-2013-f7109912-7dd5-6f58-2847-5ead98d9c603",
     "url": "https://support.microsoft.com/help/2789644",
     "uuid_ia64": [
       "539213c6-355a-414c-9676-5e8bb507b87c"
@@ -78881,9 +78893,9 @@
     ]
   },
   "2789645": {
-    "date": "2017-05-30",
-    "uuid": "12a23f51-7fd9-43a8-b2a0-2639835d2b0f",
-    "slug": null,
+    "date": "2013-02-12",
+    "uuid": "004f24d7-8fe4-8fb8-ab0f-6646a0ecdee5",
+    "slug": "ms13-015-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-february-12-2013-004f24d7-8fe4-8fb8-ab0f-6646a0ecdee5",
     "url": "https://support.microsoft.com/help/2789645",
     "uuid_ia64": [
       "12a23f51-7fd9-43a8-b2a0-2639835d2b0f"
@@ -78937,8 +78949,7 @@
       "6d5bd20e-1cfc-422a-ab5f-0cd020ec7aea"
     ],
     "uuid_x64": [
-      "40cb8f77-97e6-4b6a-a0bd-b09cbf3b2690",
-      "c89b1fc4-b8b8-4fba-941d-81a63639564b"
+      "40cb8f77-97e6-4b6a-a0bd-b09cbf3b2690"
     ]
   },
   "3023224": {
@@ -78947,7 +78958,6 @@
     "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-4-5-4-5-1-and-4-5-2-on-windows-7-service-pack-1-windows-server-2008-r2-service-pack-1-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-may-12-2015-4ab9d6c2-f44e-7377-38cb-659ff85c6274",
     "url": "https://support.microsoft.com/help/3023224",
     "uuid_x64": [
-      "5070cdf8-b1b0-457a-b48b-d23b95034c74",
       "84baf93f-3645-4ef2-887a-d1e5e883adc7"
     ],
     "uuid_x86": [
@@ -78973,7 +78983,6 @@
     "slug": "ms15-101-description-of-the-security-update-for-the-net-framework-4-5-4-5-1-and-4-5-2-on-windows-7-service-pack-1-windows-server-2008-r2-service-pack-1-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-september-8-2015-e06f555c-ae02-876e-0bd9-9f22a024c487",
     "url": "https://support.microsoft.com/help/3074550",
     "uuid_x64": [
-      "17da0cd4-3c0f-474b-9dc1-4ea01eb12dd1",
       "2f7719fa-8a6d-4b16-9c69-66447f308ee7"
     ],
     "uuid_x86": [
@@ -78986,8 +78995,7 @@
     "slug": "ms14-057-description-of-the-security-update-for-the-net-framework-4-5-the-net-framework-4-5-1-and-the-net-framework-4-5-2-for-windows-vista-sp2-windows-server-2008-sp2-windows-7-sp1-and-windows-server-2008-r2-sp1-october-14-2014-5a7dc659-5f97-101e-21e2-9705fceb022c",
     "url": "https://support.microsoft.com/help/2972107",
     "uuid_x64": [
-      "151e15f7-fa7a-40c4-a58a-721cb88e8071",
-      "da7cf6c8-0c9f-41fc-871b-edee423f1d27"
+      "151e15f7-fa7a-40c4-a58a-721cb88e8071"
     ],
     "uuid_x86": [
       "96a281c5-06af-4741-9f4d-e9536142a4ff"
@@ -79002,7 +79010,6 @@
       "fe2fdeba-b8fa-4b1a-829d-e546616b9973"
     ],
     "uuid_x64": [
-      "2db2af23-422b-4c13-adfd-4cdee38a38a1",
       "d0baf87d-e8ec-4ddc-b8b0-89f668ee6504"
     ],
     "uuid_x86": [
@@ -79018,8 +79025,7 @@
       "2dfa27e7-5f1f-4f66-af34-dfabea014b8b"
     ],
     "uuid_x64": [
-      "6c8c0ac4-f40b-4e4b-aa83-1694fe0dbec2",
-      "db290bc6-a1af-431a-838b-004016b6f071"
+      "6c8c0ac4-f40b-4e4b-aa83-1694fe0dbec2"
     ],
     "uuid_x86": [
       "1588efae-bffc-4231-af89-5e4b3b8905e8"
@@ -79078,8 +79084,7 @@
     "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-4-5-4-5-1-and-4-5-2-on-windows-7-service-pack-1-windows-server-2008-r2-service-pack-1-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-may-12-2015-785cda59-9925-a103-c9af-0660b2f87f38",
     "url": "https://support.microsoft.com/help/3035490",
     "uuid_x64": [
-      "922de694-c7e6-42ac-8738-95f5a8e2390e",
-      "d000065c-c195-4c38-8971-dde279579cc9"
+      "922de694-c7e6-42ac-8738-95f5a8e2390e"
     ],
     "uuid_x86": [
       "31ee5d41-d7d6-4ba5-8773-a08b9e464a43"
@@ -79180,8 +79185,7 @@
       "57765bf4-c9e5-44e0-84c9-3f331ad49cbf"
     ],
     "uuid_x64": [
-      "0d788942-e288-4be0-9509-dda277bfe2a6",
-      "dd61280a-65c4-4f66-8e6e-9801b0d1b1ee"
+      "0d788942-e288-4be0-9509-dda277bfe2a6"
     ]
   },
   "3142027": {
@@ -79248,8 +79252,7 @@
       "9c7e82ac-4b8b-4984-8695-b60d7d55b119"
     ],
     "uuid_x64": [
-      "3e0bcf1a-0404-41b2-94e3-72cdfd3844ad",
-      "c58bb508-48a4-4839-bd71-403c8b2a48fd"
+      "3e0bcf1a-0404-41b2-94e3-72cdfd3844ad"
     ]
   },
   "3135995": {
@@ -79491,8 +79494,7 @@
       "859c489e-16b3-40b7-9647-a38ba0d0ca1b"
     ],
     "uuid_x64": [
-      "8f49f137-0741-498e-9f7c-754862054221",
-      "c7e4d2fb-bb55-42f4-a911-ddd75f8900dd"
+      "8f49f137-0741-498e-9f7c-754862054221"
     ]
   },
   "3122658": {
@@ -79670,9 +79672,9 @@
     ]
   },
   "3098785": {
-    "date": "2016-02-09",
-    "uuid": "c478a423-9ddc-458d-b267-3013a65778dc",
-    "slug": null,
+    "date": "2015-11-10",
+    "uuid": "66f10dc0-5350-284d-88c4-b4f00f9a015b",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-4-6-and-4-6-1-on-windows-8-1-and-windows-server-2012-r2-november-10-2015-66f10dc0-5350-284d-88c4-b4f00f9a015b",
     "url": "https://support.microsoft.com/help/3098785",
     "uuid_x64": [
       "c478a423-9ddc-458d-b267-3013a65778dc"
@@ -79693,7 +79695,6 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/3127233",
     "uuid_x64": [
-      "19c467ab-25bc-42b1-ab64-527b7e99c8dd",
       "621790bd-1f93-42ae-93f6-ce1a1288f7c5"
     ]
   },
@@ -79749,9 +79750,9 @@
     ]
   },
   "3099863": {
-    "date": "2015-12-08",
-    "uuid": "f07f83f9-7379-483e-aee0-9cf5fa8e0da4",
-    "slug": null,
+    "date": "2012-12-08",
+    "uuid": "b6a4c32c-9102-21f8-6e35-0f103a873e63",
+    "slug": "ms15-128-description-of-the-security-update-for-the-net-framework-3-5-in-windows-8-and-windows-server-2012-december-8-2015-b6a4c32c-9102-21f8-6e35-0f103a873e63",
     "url": "https://support.microsoft.com/help/3099863",
     "uuid_any": [
       "e0b95587-cedd-46ee-bd07-af1b18bf216b"
@@ -79762,8 +79763,8 @@
   },
   "3099864": {
     "date": "2015-12-08",
-    "uuid": "691f4ba9-b2ad-4521-b825-400f8d27a856",
-    "slug": null,
+    "uuid": "4c7681b6-d70d-cf1e-0825-e6fba4c71f8e",
+    "slug": "ms15-128-description-of-the-security-update-for-the-net-framework-3-5-in-windows-8-1-and-windows-server-2012-r2-december-8-2015-4c7681b6-d70d-cf1e-0825-e6fba4c71f8e",
     "url": "https://support.microsoft.com/help/3099864",
     "uuid_any": [
       "5cd9964d-808d-41c3-9678-f59375ce7f80"
@@ -79795,8 +79796,8 @@
   },
   "3097997": {
     "date": "2015-11-10",
-    "uuid": "fa8b1451-89ad-44ea-ad22-d14ac8106ad3",
-    "slug": null,
+    "uuid": "7a7c1ec0-4e3a-a5d6-556b-38143fa0d4d6",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-4-5-1-and-4-5-2-on-windows-8-1-windows-rt-8-1-and-windows-server-2012-r2-november-10-2015-7a7c1ec0-4e3a-a5d6-556b-38143fa0d4d6",
     "url": "https://support.microsoft.com/help/3097997",
     "uuid_any": [
       "e80c4528-02e5-41e5-95a2-c114da2fc381"
@@ -79807,8 +79808,8 @@
   },
   "3098781": {
     "date": "2015-11-10",
-    "uuid": "4ed6e065-7e37-44bb-8798-245649851dec",
-    "slug": null,
+    "uuid": "a623531b-622d-eba8-5f9f-05bc5455bd05",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-4-5-4-5-1-and-4-5-2-on-windows-vista-sp2-windows-server-2008-sp2-windows-7-sp1-and-windows-server-2008-r2-sp1-november-10-2015-a623531b-622d-eba8-5f9f-05bc5455bd05",
     "url": "https://support.microsoft.com/help/3098781",
     "uuid_x64": [
       "4ed6e065-7e37-44bb-8798-245649851dec"
@@ -79833,9 +79834,9 @@
     ]
   },
   "3097991": {
-    "date": "2015-11-10",
-    "uuid": "e0ca93c7-7d73-4864-a530-a7cdebda1c00",
-    "slug": null,
+    "date": "2012-11-10",
+    "uuid": "287f5de4-3cfb-db22-3028-6a474997649e",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-3-5-on-windows-8-and-windows-server-2012-november-10-2015-287f5de4-3cfb-db22-3028-6a474997649e",
     "url": "https://support.microsoft.com/help/3097991",
     "uuid_any": [
       "435372a3-4114-453f-b64b-ce74755c6e3e"
@@ -79846,8 +79847,8 @@
   },
   "3098779": {
     "date": "2015-11-10",
-    "uuid": "760b2119-c55c-48c4-89e0-d57a6c7f456b",
-    "slug": null,
+    "uuid": "64bc0bf0-2b02-3ff9-14e8-23bf0b365bc9",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-4-5-1-and-4-5-2-on-windows-8-1-windows-rt-8-1-and-windows-server-2012-r2-november-10-2015-64bc0bf0-2b02-3ff9-14e8-23bf0b365bc9",
     "url": "https://support.microsoft.com/help/3098779",
     "uuid_any": [
       "3dc17b26-da0a-426f-9116-f8315a8c6b0c"
@@ -79870,8 +79871,8 @@
   },
   "3098786": {
     "date": "2015-11-10",
-    "uuid": "556023be-2d9e-4968-a20c-d738b8940ae4",
-    "slug": null,
+    "uuid": "03775cd5-1590-1a9b-72c6-2dfeb53516cf",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-4-6-and-4-6-rc-on-windows-vista-sp2-windows-server-2008-sp2-windows-7-sp1-and-windows-server-2008-r2-sp1-november-10-2015-03775cd5-1590-1a9b-72c6-2dfeb53516cf",
     "url": "https://support.microsoft.com/help/3098786",
     "uuid_x86": [
       "556023be-2d9e-4968-a20c-d738b8940ae4"
@@ -79879,8 +79880,8 @@
   },
   "3098778": {
     "date": "2015-11-10",
-    "uuid": "ffd23c1b-dd30-4e56-91a7-3dea6624c74f",
-    "slug": null,
+    "uuid": "62ef7a9b-a18f-f36c-9698-e90344a9b5d0",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-4-on-windows-vista-sp2-windows-server-2008-sp2-windows-7-sp1-and-windows-server-2008-r2-sp1-november-10-2015-62ef7a9b-a18f-f36c-9698-e90344a9b5d0",
     "url": "https://support.microsoft.com/help/3098778",
     "uuid_any": [
       "c62fb57e-1124-42ac-a412-2be4c3264fc9"
@@ -79915,8 +79916,8 @@
   },
   "3098000": {
     "date": "2015-11-10",
-    "uuid": "54edbf30-7460-495b-a5e1-c5bf75185057",
-    "slug": null,
+    "uuid": "f59b47c7-a146-3c5b-96a7-facb5e7036db",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-4-6-and-4-6-rc-on-windows-8-1-windows-rt-8-1-and-windows-server-2012-r2-november-10-2015-f59b47c7-a146-3c5b-96a7-facb5e7036db",
     "url": "https://support.microsoft.com/help/3098000",
     "uuid_any": [
       "b0e7a5c5-4f95-4416-9b2d-69a7fd97fc64"
@@ -79936,17 +79937,17 @@
   },
   "3097992": {
     "date": "2015-11-10",
-    "uuid": "79ee2dcd-1520-4e81-b3db-d78cb7b400de",
-    "slug": null,
+    "uuid": "8467526f-8b70-ef13-78a6-7ac56079d7ff",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-3-5-on-windows-8-1-and-windows-server-2012-r2-november-10-2015-8467526f-8b70-ef13-78a6-7ac56079d7ff",
     "url": "https://support.microsoft.com/help/3097992",
     "uuid_x64": [
       "79ee2dcd-1520-4e81-b3db-d78cb7b400de"
     ]
   },
   "3097995": {
-    "date": "2015-11-10",
-    "uuid": "2c6ef5aa-fb78-41fa-9147-88a0bcc92086",
-    "slug": null,
+    "date": "2012-11-10",
+    "uuid": "a45df316-2380-40dd-6fbb-0eb29c4d75c7",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-4-5-4-5-1-and-4-5-2-on-windows-8-windows-rt-and-windows-server-2012-november-10-2015-a45df316-2380-40dd-6fbb-0eb29c4d75c7",
     "url": "https://support.microsoft.com/help/3097995",
     "uuid_any": [
       "e27a889a-56ce-47f7-a002-31fd606d77bf"
@@ -79957,8 +79958,8 @@
   },
   "3097989": {
     "date": "2015-11-10",
-    "uuid": "0e9f26e3-c341-4b63-82ae-682f4f5bcf04",
-    "slug": null,
+    "uuid": "8f2fd983-daaf-d58e-8fcb-794a2f198e2b",
+    "slug": "ms15-118-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-sp1-and-windows-server-2008-r2-sp1-november-10-2015-8f2fd983-daaf-d58e-8fcb-794a2f198e2b",
     "url": "https://support.microsoft.com/help/3097989",
     "uuid_x86": [
       "0e9f26e3-c341-4b63-82ae-682f4f5bcf04"
@@ -80206,8 +80207,8 @@
   },
   "3032663": {
     "date": "2015-05-12",
-    "uuid": "9b29d104-997f-475e-99b1-854c30cb4e88",
-    "slug": null,
+    "uuid": "5ce121e9-5964-6d63-8405-4bf089300ba0",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-4-5-1-and-4-5-2-on-windows-8-1-windows-rt-8-1-and-windows-server-2012-r2-may-12-2015-5ce121e9-5964-6d63-8405-4bf089300ba0",
     "url": "https://support.microsoft.com/help/3032663",
     "uuid_any": [
       "38af5a92-349a-4f0b-8bed-4fdfa0de1388"
@@ -80217,9 +80218,9 @@
     ]
   },
   "3023217": {
-    "date": "2015-05-12",
-    "uuid": "386e5b9b-ef70-4c65-8720-2a5445aaf000",
-    "slug": null,
+    "date": "2012-05-12",
+    "uuid": "1f391655-737f-64cb-417a-59beb8060a5a",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-3-5-on-windows-8-and-windows-server-2012-may-12-2015-1f391655-737f-64cb-417a-59beb8060a5a",
     "url": "https://support.microsoft.com/help/3023217",
     "uuid_x64": [
       "386e5b9b-ef70-4c65-8720-2a5445aaf000"
@@ -80239,8 +80240,8 @@
   },
   "3023222": {
     "date": "2015-05-12",
-    "uuid": "34cbb58a-0567-4183-80a2-4659766883dc",
-    "slug": null,
+    "uuid": "63439a78-9a6f-c404-6973-58556e60c9bc",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-4-5-1-and-4-5-2-on-windows-8-1-windows-rt-8-1-and-windows-server-2012-r2-may-12-2015-63439a78-9a6f-c404-6973-58556e60c9bc",
     "url": "https://support.microsoft.com/help/3023222",
     "uuid_x64": [
       "34cbb58a-0567-4183-80a2-4659766883dc"
@@ -80248,8 +80249,8 @@
   },
   "3023215": {
     "date": "2015-05-12",
-    "uuid": "6d155681-7172-4dd7-9341-46d42ec794f5",
-    "slug": null,
+    "uuid": "e9cee91c-48ad-b0d1-8917-5c10ee355cc9",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-may-12-2015-e9cee91c-48ad-b0d1-8917-5c10ee355cc9",
     "url": "https://support.microsoft.com/help/3023215",
     "uuid_x64": [
       "6d155681-7172-4dd7-9341-46d42ec794f5"
@@ -80278,17 +80279,17 @@
   },
   "3023219": {
     "date": "2015-05-12",
-    "uuid": "506662d1-d120-4f0f-820d-9a49155e5553",
-    "slug": null,
+    "uuid": "3302a8f0-6ec6-8a34-ae4b-99cac8729964",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-3-5-on-windows-8-1-and-windows-server-2012-r2-may-12-2015-3302a8f0-6ec6-8a34-ae4b-99cac8729964",
     "url": "https://support.microsoft.com/help/3023219",
     "uuid_x64": [
       "506662d1-d120-4f0f-820d-9a49155e5553"
     ]
   },
   "3023223": {
-    "date": "2015-05-12",
-    "uuid": "e393ad50-3ddb-47f6-8c27-f5c613adc8f8",
-    "slug": null,
+    "date": "2012-05-12",
+    "uuid": "824441ad-9ec8-7d5d-faf2-7b927e027c71",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-4-5-4-5-1-and-4-5-2-on-windows-8-windows-rt-and-windows-server-2012-may-12-2015-824441ad-9ec8-7d5d-faf2-7b927e027c71",
     "url": "https://support.microsoft.com/help/3023223",
     "uuid_any": [
       "e499bd74-4c7e-4f07-a9e8-ac54680981b1"
@@ -80322,9 +80323,9 @@
     ]
   },
   "3035489": {
-    "date": "2015-05-12",
-    "uuid": "ea73c461-1d96-4915-ba07-43f9b0299736",
-    "slug": null,
+    "date": "2012-05-12",
+    "uuid": "a62f2aca-bd27-d947-3c5d-c74e727f4aa2",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-4-5-4-5-1-and-4-5-2-on-windows-8-windows-rt-and-windows-server-2012-may-12-2015-a62f2aca-bd27-d947-3c5d-c74e727f4aa2",
     "url": "https://support.microsoft.com/help/3035489",
     "uuid_any": [
       "17989ff2-c211-4cb4-91a5-9219582f72b8"
@@ -80362,8 +80363,8 @@
   },
   "3032655": {
     "date": "2015-05-12",
-    "uuid": "726b8d92-d183-4a25-9588-d45d0dc86e5f",
-    "slug": null,
+    "uuid": "f7c928aa-9013-d006-b0fd-cf5c9ac2339c",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-may-12-2015-f7c928aa-9013-d006-b0fd-cf5c9ac2339c",
     "url": "https://support.microsoft.com/help/3032655",
     "uuid_x64": [
       "726b8d92-d183-4a25-9588-d45d0dc86e5f"
@@ -80389,8 +80390,8 @@
   },
   "3023221": {
     "date": "2015-05-12",
-    "uuid": "089872fb-ec7e-432d-b05c-01c263407033",
-    "slug": null,
+    "uuid": "86d0dd78-b967-0b99-aeac-e08483ab022e",
+    "slug": "ms15-048-description-of-the-security-update-for-the-net-framework-4-on-windows-server-2003-windows-vista-windows-server-2008-windows-7-and-windows-server-2008-r2-may-12-2015-86d0dd78-b967-0b99-aeac-e08483ab022e",
     "url": "https://support.microsoft.com/help/3023221",
     "uuid_any": [
       "0568ae0f-ceeb-49e6-9781-1963ecc96fba"
@@ -80944,8 +80945,8 @@
   },
   "2931356": {
     "date": "2014-05-13",
-    "uuid": "68a622ca-c41e-4ad9-ae63-8656271ca957",
-    "slug": null,
+    "uuid": "0818661a-acf4-d756-b773-05e641faef79",
+    "slug": "ms14-026-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-may-13-2014-0818661a-acf4-d756-b773-05e641faef79",
     "url": "https://support.microsoft.com/help/2931356",
     "uuid_x64": [
       "68a622ca-c41e-4ad9-ae63-8656271ca957"
@@ -80965,8 +80966,8 @@
   },
   "2931358": {
     "date": "2014-05-13",
-    "uuid": "b599ba5b-31f6-40ef-af75-3406e4d6e687",
-    "slug": null,
+    "uuid": "c08f5fde-d3c0-1a6a-3efd-343524867160",
+    "slug": "ms14-026-description-of-the-security-update-for-the-net-framework-3-5-on-windows-8-1-and-windows-server-2012-r2-for-systems-that-have-update-2919355-installed-may-13-2014-c08f5fde-d3c0-1a6a-3efd-343524867160",
     "url": "https://support.microsoft.com/help/2931358",
     "uuid_x64": [
       "b599ba5b-31f6-40ef-af75-3406e4d6e687"
@@ -80974,8 +80975,8 @@
   },
   "2931366": {
     "date": "2014-05-13",
-    "uuid": "0148b3b6-ef90-4529-9549-b02e29fb8042",
-    "slug": null,
+    "uuid": "5fa9d63d-e6db-6b8b-9778-57d49966e586",
+    "slug": "ms14-026-description-of-the-security-update-for-the-net-framework-4-5-1-on-windows-8-1-windows-rt-8-1-and-windows-server-2012-r2-for-systems-that-have-update-2919355-installed-may-13-2014-5fa9d63d-e6db-6b8b-9778-57d49966e586",
     "url": "https://support.microsoft.com/help/2931366",
     "uuid_x64": [
       "0148b3b6-ef90-4529-9549-b02e29fb8042"
@@ -81058,8 +81059,8 @@
   },
   "2911502": {
     "date": "2014-02-11",
-    "uuid": "c41c3b74-3733-4b5d-9d9f-cf4484baf8fb",
-    "slug": null,
+    "uuid": "af587eff-dee9-ba01-508e-ade52094e5d7",
+    "slug": "ms14-009-description-of-the-security-update-for-the-net-framework-2-0-service-pack-2-for-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-february-11-2014-af587eff-dee9-ba01-508e-ade52094e5d7",
     "url": "https://support.microsoft.com/help/2911502",
     "uuid_x64": [
       "c41c3b74-3733-4b5d-9d9f-cf4484baf8fb"
@@ -81348,8 +81349,8 @@
   },
   "2804579": {
     "date": "2013-05-14",
-    "uuid": "28d18297-4c1f-453c-bfc7-18fabd0bf064",
-    "slug": null,
+    "uuid": "b2f5a33b-1c91-79e2-401c-75efa1b44fdf",
+    "slug": "ms13-040-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-may-14-2013-b2f5a33b-1c91-79e2-401c-75efa1b44fdf",
     "url": "https://support.microsoft.com/help/2804579",
     "uuid_ia64": [
       "28d18297-4c1f-453c-bfc7-18fabd0bf064"
@@ -81425,36 +81426,36 @@
     ]
   },
   "2686833": {
-    "date": "2012-08-29",
-    "uuid": "644c6a5f-df04-4a2d-9ab4-49129948cca4",
-    "slug": null,
+    "date": "2012-06-12",
+    "uuid": "64f4aed5-5c57-27f6-f9cf-70e39c87d184",
+    "slug": "ms12-038-description-of-the-security-update-for-the-net-framework-2-0-service-pack-2-on-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-june-12-2012-64f4aed5-5c57-27f6-f9cf-70e39c87d184",
     "url": "https://support.microsoft.com/help/2686833",
     "uuid_ia64": [
       "644c6a5f-df04-4a2d-9ab4-49129948cca4"
     ]
   },
   "2686831": {
-    "date": "2012-08-29",
-    "uuid": "a441afd8-47ff-4328-8bb0-bf439a3b2f51",
-    "slug": null,
+    "date": "2012-06-12",
+    "uuid": "07ffeee1-b441-8cac-4895-f8f5f0ba3832",
+    "slug": "ms12-038-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-june-12-2012-07ffeee1-b441-8cac-4895-f8f5f0ba3832",
     "url": "https://support.microsoft.com/help/2686831",
     "uuid_ia64": [
       "a441afd8-47ff-4328-8bb0-bf439a3b2f51"
     ]
   },
   "2686830": {
-    "date": "2012-08-29",
-    "uuid": "c52eb15f-b70b-43a1-9c36-d80d9feb44c4",
-    "slug": null,
+    "date": "2012-06-12",
+    "uuid": "a3ffe127-255f-b2d4-afc2-d7c2ea960e4a",
+    "slug": "ms12-038-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-windows-server-2008-r2-june-12-2012-a3ffe127-255f-b2d4-afc2-d7c2ea960e4a",
     "url": "https://support.microsoft.com/help/2686830",
     "uuid_ia64": [
       "c52eb15f-b70b-43a1-9c36-d80d9feb44c4"
     ]
   },
   "2656373": {
-    "date": "2012-08-29",
-    "uuid": "cc9a76d2-6dc1-423c-8839-2fdd069fa154",
-    "slug": null,
+    "date": "2012-04-10",
+    "uuid": "848d572a-c207-54f0-0cac-7fb21aef4e60",
+    "slug": "ms12-025-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-april-10-2012-848d572a-c207-54f0-0cac-7fb21aef4e60",
     "url": "https://support.microsoft.com/help/2656373",
     "uuid_ia64": [
       "cc9a76d2-6dc1-423c-8839-2fdd069fa154"
@@ -81476,12 +81477,15 @@
     "url": "https://support.microsoft.com/help/2656370",
     "uuid_any": [
       "1adf58bd-d392-4969-8922-85966dcf0501"
+    ],
+    "uuid_x64": [
+      "e99e3ac7-85a0-43cc-9d13-e605eeefbceb"
     ]
   },
   "2656372": {
-    "date": "2012-08-29",
-    "uuid": "a7aa3bee-695f-4f6b-a888-1c3cb04c48b1",
-    "slug": null,
+    "date": "2012-04-10",
+    "uuid": "c53ba427-d59a-ba09-ca47-7bd75d0f0698",
+    "slug": "ms12-025-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-windows-server-2008-r2-april-10-2012-c53ba427-d59a-ba09-ca47-7bd75d0f0698",
     "url": "https://support.microsoft.com/help/2656372",
     "uuid_ia64": [
       "4d2a221f-de2d-4465-8681-6bf466aae3ee"
@@ -81491,9 +81495,9 @@
     ]
   },
   "2656374": {
-    "date": "2012-08-29",
-    "uuid": "8e22d96a-afe5-4b89-bb12-432ac2be9b57",
-    "slug": null,
+    "date": "2012-04-10",
+    "uuid": "587f0fb9-cea4-4ed3-d3a0-a37baa4859b3",
+    "slug": "ms12-025-description-of-the-security-update-for-the-net-framework-2-0-service-pack-2-on-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-april-10-2012-587f0fb9-cea4-4ed3-d3a0-a37baa4859b3",
     "url": "https://support.microsoft.com/help/2656374",
     "uuid_ia64": [
       "8e22d96a-afe5-4b89-bb12-432ac2be9b57"
@@ -81515,15 +81519,18 @@
     ]
   },
   "2604111": {
-    "date": "2012-07-10",
-    "uuid": "72f715d0-63c7-4b79-bdb2-51776510fc1d",
-    "slug": null,
+    "date": "2008-05-08",
+    "uuid": "24124009-34f2-6960-711d-e3c647487607",
+    "slug": "ms12-035-description-of-the-security-update-for-the-net-framework-3-5-service-pack-1-on-windows-xp-windows-server-2003-windows-vista-and-windows-server-2008-may-8-2012-24124009-34f2-6960-711d-e3c647487607",
     "url": "https://support.microsoft.com/help/2604111",
     "uuid_any": [
       "829205c6-149b-416b-9e03-b18bb7278018"
     ],
     "uuid_x64": [
       "72f715d0-63c7-4b79-bdb2-51776510fc1d"
+    ],
+    "uuid_x86": [
+      "7d4f18d7-9e56-4b2c-b6de-36ba66a4e1e1"
     ]
   },
   "2657424": {
@@ -81536,6 +81543,9 @@
     ],
     "uuid_x86": [
       "0660b399-f744-4b16-a9cf-fc80e1f040f3"
+    ],
+    "uuid_x64": [
+      "f13c5d74-1354-4e6b-9ead-bfbdb54df6d4"
     ]
   },
   "2572073": {
@@ -81578,9 +81588,9 @@
     ]
   },
   "2604092": {
-    "date": "2012-05-22",
-    "uuid": "30ec8805-ace0-4cc8-8cd5-e1bf885d0171",
-    "slug": null,
+    "date": "2003-05-08",
+    "uuid": "db9ebcfb-6050-7531-9871-b10bae1c2b54",
+    "slug": "ms12-035-description-of-the-security-update-for-the-net-framework-2-0-service-pack-2-on-windows-xp-and-windows-server-2003-may-8-2012-db9ebcfb-6050-7531-9871-b10bae1c2b54",
     "url": "https://support.microsoft.com/help/2604092",
     "uuid_ia64": [
       "30ec8805-ace0-4cc8-8cd5-e1bf885d0171"
@@ -81588,8 +81598,8 @@
   },
   "2656411": {
     "date": "2012-05-08",
-    "uuid": "02b4d95e-3bc4-4d23-b63a-b7689d63897a",
-    "slug": null,
+    "uuid": "857426d3-bc2a-d257-6e92-8bae817b2069",
+    "slug": "ms12-034-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-may-8-2012-857426d3-bc2a-d257-6e92-8bae817b2069",
     "url": "https://support.microsoft.com/help/2656411",
     "uuid_x86": [
       "02b4d95e-3bc4-4d23-b63a-b7689d63897a"
@@ -81597,8 +81607,8 @@
   },
   "2656410": {
     "date": "2012-05-08",
-    "uuid": "68284093-8e68-4d05-9206-ec2f4288fcf9",
-    "slug": null,
+    "uuid": "b92f0716-c3f2-85f5-5e4a-27fd36b759ed",
+    "slug": "ms12-034-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-windows-server-2008-r2-may-8-2012-b92f0716-c3f2-85f5-5e4a-27fd36b759ed",
     "url": "https://support.microsoft.com/help/2656410",
     "uuid_x86": [
       "68284093-8e68-4d05-9206-ec2f4288fcf9"
@@ -81633,8 +81643,8 @@
   },
   "2633874": {
     "date": "2012-02-14",
-    "uuid": "991d44e5-5124-4437-a6da-440e42c69413",
-    "slug": null,
+    "uuid": "dcc01cb2-dd5c-b043-31b5-7b6d3e11b8c9",
+    "slug": "ms12-016-description-of-the-security-update-for-the-net-framework-2-0-service-pack-2-on-windows-vista-service-pack-2-and-windows-server-2008-service-pack-2-february-14-2012-dcc01cb2-dd5c-b043-31b5-7b6d3e11b8c9",
     "url": "https://support.microsoft.com/help/2633874",
     "uuid_ia64": [
       "991d44e5-5124-4437-a6da-440e42c69413"
@@ -81642,8 +81652,8 @@
   },
   "2633879": {
     "date": "2012-02-14",
-    "uuid": "d7a59410-5e0d-4d2e-9f0f-9fa0e6c580af",
-    "slug": null,
+    "uuid": "1592b40e-4f28-63c6-d788-bbbaae4d4a7d",
+    "slug": "ms12-016-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-windows-server-2008-r2-february-14-2012-1592b40e-4f28-63c6-d788-bbbaae4d4a7d",
     "url": "https://support.microsoft.com/help/2633879",
     "uuid_ia64": [
       "d7a59410-5e0d-4d2e-9f0f-9fa0e6c580af"
@@ -81651,8 +81661,8 @@
   },
   "2633873": {
     "date": "2012-02-14",
-    "uuid": "c1eb5642-f4c3-4e65-a0f1-02f44acde3a4",
-    "slug": null,
+    "uuid": "093c416c-4886-a30a-986c-09ab7d329726",
+    "slug": "ms12-016-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-february-14-2012-093c416c-4886-a30a-986c-09ab7d329726",
     "url": "https://support.microsoft.com/help/2633873",
     "uuid_ia64": [
       "c1eb5642-f4c3-4e65-a0f1-02f44acde3a4"
@@ -81681,8 +81691,8 @@
   },
   "2656356": {
     "date": "2011-12-29",
-    "uuid": "b7e87087-e630-4384-9fef-9ac2fadc7598",
-    "slug": null,
+    "uuid": "864c05ed-8902-a67e-6fb0-1004412f3745",
+    "slug": "ms11-100-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-sp1-and-windows-server-2008-r2-sp1-december-29-2011-864c05ed-8902-a67e-6fb0-1004412f3745",
     "url": "https://support.microsoft.com/help/2656356",
     "uuid_ia64": [
       "b7e87087-e630-4384-9fef-9ac2fadc7598"
@@ -81690,8 +81700,8 @@
   },
   "2656355": {
     "date": "2011-12-29",
-    "uuid": "62a8343f-0da1-4fd1-9af8-51b10b4890f2",
-    "slug": null,
+    "uuid": "070b82b4-c0f5-408c-305c-92a3d2582235",
+    "slug": "ms11-100-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-windows-server-2008-r2-december-29-2011-070b82b4-c0f5-408c-305c-92a3d2582235",
     "url": "https://support.microsoft.com/help/2656355",
     "uuid_ia64": [
       "62a8343f-0da1-4fd1-9af8-51b10b4890f2"
@@ -81735,8 +81745,8 @@
   },
   "2572077": {
     "date": "2011-10-11",
-    "uuid": "33ecbd4c-e061-45d2-b1e0-d0c47cfdcf8c",
-    "slug": null,
+    "uuid": "9b0cb9ab-d98d-1df8-47a7-2e3d89d3e77d",
+    "slug": "ms11-078-description-of-the-security-update-for-net-framework-3-5-1-for-windows-7-sp1-and-windows-server-2008-r2-sp1-october-11-2011-9b0cb9ab-d98d-1df8-47a7-2e3d89d3e77d",
     "url": "https://support.microsoft.com/help/2572077",
     "uuid_ia64": [
       "33ecbd4c-e061-45d2-b1e0-d0c47cfdcf8c"
@@ -81744,8 +81754,8 @@
   },
   "2572076": {
     "date": "2011-10-11",
-    "uuid": "49883299-2470-4fea-9c1c-8c36706d0010",
-    "slug": null,
+    "uuid": "594e2249-7390-91dc-5d44-767fe8edb1ed",
+    "slug": "ms11-078-description-of-the-security-update-for-the-net-framework-3-5-1-for-windows-7-and-windows-server-2008-r2-october-11-2011-594e2249-7390-91dc-5d44-767fe8edb1ed",
     "url": "https://support.microsoft.com/help/2572076",
     "uuid_ia64": [
       "49883299-2470-4fea-9c1c-8c36706d0010"
@@ -81798,8 +81808,8 @@
   },
   "2539634": {
     "date": "2011-08-09",
-    "uuid": "41831776-aeb7-4dd7-8c95-0e1062a1768b",
-    "slug": null,
+    "uuid": "54044197-b2f3-d1be-c366-79f3e7830b8b",
+    "slug": "ms11-069-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-windows-server-2008-r2-august-9-2011-54044197-b2f3-d1be-c366-79f3e7830b8b",
     "url": "https://support.microsoft.com/help/2539634",
     "uuid_ia64": [
       "8c19539f-f0ca-498e-9414-1fb53b581591"
@@ -81813,8 +81823,8 @@
   },
   "2539635": {
     "date": "2011-08-09",
-    "uuid": "acac8c6c-5bec-43c2-93ef-8b8cd8d55bb0",
-    "slug": null,
+    "uuid": "6c457560-8c0c-f625-cf26-019d7d8b8039",
+    "slug": "ms11-069-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-sp1-and-windows-server-2008-r2-sp1-august-9-2011-6c457560-8c0c-f625-cf26-019d7d8b8039",
     "url": "https://support.microsoft.com/help/2539635",
     "uuid_ia64": [
       "25cd516f-d14d-4a38-a904-4e537a69d24a"
@@ -81903,8 +81913,8 @@
   },
   "2478661": {
     "date": "2011-06-14",
-    "uuid": "f733e831-4933-4a26-a8c8-7e4464de8f70",
-    "slug": null,
+    "uuid": "038dfab9-c392-0c22-ca44-275ecff43f0a",
+    "slug": "ms11-039-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-on-windows-server-2008-r2-june-14-2011-038dfab9-c392-0c22-ca44-275ecff43f0a",
     "url": "https://support.microsoft.com/help/2478661",
     "uuid_ia64": [
       "730cdc44-7b08-4dc4-af4b-94b60841327c"
@@ -81963,8 +81973,8 @@
   },
   "2518867": {
     "date": "2011-06-14",
-    "uuid": "45a25b79-2748-4618-8577-98e9862cacd4",
-    "slug": null,
+    "uuid": "9d8c75bc-5e15-9c1d-6138-f4d481d32c10",
+    "slug": "ms11-044-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-and-on-windows-server-2008-r2-june-14-2011-9d8c75bc-5e15-9c1d-6138-f4d481d32c10",
     "url": "https://support.microsoft.com/help/2518867",
     "uuid_ia64": [
       "0758e681-28c5-4d1d-830d-17ea46b2fe98"
@@ -81978,8 +81988,8 @@
   },
   "2518869": {
     "date": "2011-06-14",
-    "uuid": "5cc5d348-10b2-4eb6-b446-b0f814d5b80e",
-    "slug": null,
+    "uuid": "74b8ae5b-261c-9066-cc3e-c9f5d5160aad",
+    "slug": "ms11-044-description-of-the-security-update-for-the-net-framework-3-5-1-on-windows-7-service-pack-1-and-on-windows-server-2008-r2-service-pack-1-june-14-2011-74b8ae5b-261c-9066-cc3e-c9f5d5160aad",
     "url": "https://support.microsoft.com/help/2518869",
     "uuid_ia64": [
       "fdf42f2c-ac2d-4771-a930-37fda760ab19"
@@ -82248,8 +82258,8 @@
   },
   "983590": {
     "date": "2010-08-10",
-    "uuid": "ee0d8ac1-4e23-4541-b91f-3c6ff99c5e33",
-    "slug": null,
+    "uuid": "52ebfcb9-23aa-ee67-0c43-06b187716e67",
+    "slug": "ms10-060-description-of-the-security-update-for-the-microsoft-net-framework-3-5-in-windows-7-and-in-windows-server-2008-r2-august-10-2010-52ebfcb9-23aa-ee67-0c43-06b187716e67",
     "url": "https://support.microsoft.com/help/983590",
     "uuid_ia64": [
       "2107261f-ce40-4a2d-9be5-43ffe842dc02"
@@ -82405,8 +82415,8 @@
   },
   "979916": {
     "date": "2010-06-08",
-    "uuid": "a9655fb6-5398-4989-8fbe-9baa626b94a1",
-    "slug": null,
+    "uuid": "d3b683f9-3d8e-3ccf-b2de-8015db3b78da",
+    "slug": "ms10-041-description-of-the-security-update-for-the-net-framework-3-5-service-pack-1-for-windows-7-and-for-windows-server-2008-r2-june-8-2010-d3b683f9-3d8e-3ccf-b2de-8015db3b78da",
     "url": "https://support.microsoft.com/help/979916",
     "uuid_ia64": [
       "aba8bcb1-2ae6-459b-ad3c-22acf6d8ed57"
@@ -83298,9 +83308,9 @@
     ]
   },
   "2789642": {
-    "date": "2017-05-30",
-    "uuid": "6135bc9c-dc1d-4565-8a53-8b09a4a38c9e",
-    "slug": null,
+    "date": "2013-02-12",
+    "uuid": "b2e1914c-01af-7960-0eb4-06adc81cd25c",
+    "slug": "ms13-015-description-of-the-security-update-for-the-net-framework-4-on-windows-xp-windows-server-2003-windows-vista-windows-server-2008-windows-7-and-windows-server-2008-r2-february-12-2013-b2e1914c-01af-7960-0eb4-06adc81cd25c",
     "url": "https://support.microsoft.com/help/2789642",
     "uuid_any": [
       "18f2bf03-c39b-402a-9417-e1ec3c31da7a"
@@ -83602,8 +83612,8 @@
   },
   "3006226": {
     "date": "2014-11-11",
-    "uuid": "2dd16c1d-b9c3-49c0-a7eb-d2d5c5e271c4",
-    "slug": null,
+    "uuid": "1d0f2f33-52e4-2f7c-1f51-678e224d0593",
+    "slug": "ms14-064-description-of-the-security-update-for-windows-ole-november-11-2014-1d0f2f33-52e4-2f7c-1f51-678e224d0593",
     "url": "https://support.microsoft.com/help/3006226",
     "uuid_any": [
       "2dd16c1d-b9c3-49c0-a7eb-d2d5c5e271c4"
@@ -83881,8 +83891,8 @@
   },
   "2676562": {
     "date": "2012-05-08",
-    "uuid": "25230396-b6ea-4a06-bc72-6b5a350b163a",
-    "slug": null,
+    "uuid": "d0c7ca3f-57e6-0257-e38f-36ab71c6ea41",
+    "slug": "ms12-034-description-of-the-security-update-for-windows-kernel-mode-drivers-may-8-2012-d0c7ca3f-57e6-0257-e38f-36ab71c6ea41",
     "url": "https://support.microsoft.com/help/2676562",
     "uuid_any": [
       "67f1954b-94b8-430b-b0c6-82e895a15788"
@@ -83905,8 +83915,8 @@
   },
   "2604121": {
     "date": "2012-05-08",
-    "uuid": "1700c876-39fa-439b-87c3-d3865c281069",
-    "slug": null,
+    "uuid": "6af92276-273f-03d6-c3cd-1857a8f61307",
+    "slug": "ms12-035-description-of-the-security-update-for-the-net-framework-4-on-windows-xp-windows-server-2003-windows-vista-windows-server-2008-windows-7-and-windows-server-2008-r2-may-8-2012-6af92276-273f-03d6-c3cd-1857a8f61307",
     "url": "https://support.microsoft.com/help/2604121",
     "uuid_any": [
       "5fcad7ae-4490-41ec-af06-14ed1dfa5e16"
@@ -83944,8 +83954,8 @@
   },
   "2656351": {
     "date": "2011-12-29",
-    "uuid": "6622ac5b-27b7-41af-8d09-fc3128218525",
-    "slug": null,
+    "uuid": "caa92d20-e153-f73d-3251-a0e0d2c85d24",
+    "slug": "ms11-100-description-of-the-security-update-for-the-net-framework-4-on-windows-xp-windows-server-2003-windows-vista-windows-server-2008-windows-7-and-windows-server-2008-r2-december-29-2011-caa92d20-e153-f73d-3251-a0e0d2c85d24",
     "url": "https://support.microsoft.com/help/2656351",
     "uuid_any": [
       "79bb635b-b00c-4d9e-9c6f-27c85fac1a32"
@@ -84006,6 +84016,9 @@
     "url": "https://support.microsoft.com/help/2524426",
     "uuid_ia64": [
       "b0a700f9-266f-46da-81d2-257d7b5f1e8a"
+    ],
+    "uuid_any": [
+      "a720496e-50af-48a2-94a1-1df8ff48dc82"
     ]
   },
   "2412687": {
@@ -84019,8 +84032,8 @@
   },
   "2508272": {
     "date": "2011-04-12",
-    "uuid": "0483e28f-8394-4db6-8fc6-25ccc3ed55e6",
-    "slug": null,
+    "uuid": "cd6aa815-9506-d4f7-87ff-66029e5d2ab6",
+    "slug": "ms11-027-cumulative-security-update-for-activex-kill-bits-april-12-2011-cd6aa815-9506-d4f7-87ff-66029e5d2ab6",
     "url": "https://support.microsoft.com/help/2508272",
     "uuid_ia64": [
       "0483e28f-8394-4db6-8fc6-25ccc3ed55e6"
@@ -84182,6 +84195,9 @@
     "url": "https://support.microsoft.com/help/2207559",
     "uuid_ia64": [
       "364e6eb0-517d-43e6-be5c-5d28f62be2ed"
+    ],
+    "uuid_x64": [
+      "649c9f87-4a47-4210-b777-1c1dc40d2794"
     ]
   },
   "2296199": {
@@ -84454,13 +84470,11 @@
   },
   "979482": {
     "date": "2010-06-08",
-    "uuid": "30b9cea6-6c37-4be0-b36b-467e893838f4",
-    "slug": null,
+    "uuid": "ac9ad4b2-4289-33d3-5796-fbfaab0a274f",
+    "slug": "ms10-033-description-of-the-security-update-for-asycfilt-dll-com-component-june-8-2010-ac9ad4b2-4289-33d3-5796-fbfaab0a274f",
     "url": "https://support.microsoft.com/help/979482",
     "uuid_ia64": [
-      "30b9cea6-6c37-4be0-b36b-467e893838f4",
-      "8156143d-818f-49e5-8e6b-b5951afa8bea",
-      "d532d837-bb1c-4754-8a62-1d800c43ad62"
+      "30b9cea6-6c37-4be0-b36b-467e893838f4"
     ]
   },
   "980218": {
@@ -84479,6 +84493,9 @@
     "url": "https://support.microsoft.com/help/983444",
     "uuid_any": [
       "dcbb2e76-d136-4f72-aad6-5b17315c522b"
+    ],
+    "uuid_x64": [
+      "8e169615-6f29-46b7-8742-b5b73a554686"
     ]
   },
   "978542": {
@@ -84497,6 +84514,9 @@
     "url": "https://support.microsoft.com/help/978338",
     "uuid_ia64": [
       "89410197-396a-4505-ada9-2a4e24ea3c38"
+    ],
+    "uuid_any": [
+      "29c00236-8925-4a0b-889f-5712f428b10b"
     ]
   },
   "979683": {
@@ -84542,6 +84562,9 @@
     "url": "https://support.microsoft.com/help/979309",
     "uuid_ia64": [
       "863fa2bf-5c1c-415e-8093-cce9d9eb80ee"
+    ],
+    "uuid_any": [
+      "a00796c4-1310-42fd-bfbe-7d3140ab612b"
     ]
   },
   "977816": {
@@ -84742,6 +84765,9 @@
     "url": "https://support.microsoft.com/help/974571",
     "uuid_ia64": [
       "51c588c1-bb11-4d3a-84cb-a8ee0dff17fd"
+    ],
+    "uuid_any": [
+      "9e4b852f-83d6-4170-8ce6-060093643e34"
     ]
   },
   "975254": {
@@ -84892,6 +84918,9 @@
     "url": "https://support.microsoft.com/help/971557",
     "uuid_ia64": [
       "bcc81a23-d258-4040-a240-659ab3850401"
+    ],
+    "uuid_any": [
+      "9714c40d-077e-4347-a387-420262d9f8d8"
     ]
   },
   "958469": {
@@ -84993,7 +85022,8 @@
       "c875469f-7dc4-4841-8b9a-a4c28be4f06d"
     ],
     "uuid_ia64": [
-      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9"
+      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9",
+      "9267dc0d-a85c-458f-866a-98e5bdd53bdd"
     ],
     "uuid_x64": [
       "ee106fca-ca29-4a90-976d-4efb22c5efe8"
@@ -85005,6 +85035,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/958644",
     "uuid_ia64": [
+      "0b8bea98-be70-41f8-9861-e924dd7d0071",
       "1e806ffe-574e-4ea5-b274-e22d63a5fbef"
     ],
     "uuid_x64": [
@@ -85054,6 +85085,9 @@
     "url": "https://support.microsoft.com/help/924667",
     "uuid_ia64": [
       "d3ae06d4-e209-4c77-90e6-a2b3f9092db9"
+    ],
+    "uuid_x64": [
+      "594de931-b79b-46c2-bd11-a76321055892"
     ]
   },
   "927978": {
@@ -85062,7 +85096,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/927978",
     "uuid_any": [
-      "95a13763-d07b-4bd1-9a31-b38435ce259d"
+      "3dc8aa5a-f09e-4c2b-9b7d-589561dac2ec"
     ]
   },
   "911280": {
@@ -85871,6 +85905,159 @@
     ],
     "uuid_x64": [
       "d6d5a073-78be-4eb8-bca2-32bc781ebbab"
+    ]
+  },
+  "4015549": {
+    "date": "2017-05-30",
+    "uuid": "70661e31-0ffb-4414-a641-5329ad4b195f",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4015549",
+    "uuid_ia64": [
+      "70661e31-0ffb-4414-a641-5329ad4b195f"
+    ]
+  },
+  "3074547": {
+    "date": "2015-09-08",
+    "uuid": "6e4518a2-c812-4117-bc8c-0a1ce3801033",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3074547",
+    "uuid_x64": [
+      "6e4518a2-c812-4117-bc8c-0a1ce3801033"
+    ]
+  },
+  "2894854": {
+    "date": "2015-04-14",
+    "uuid": "cc0fd76b-48c7-43cd-98a0-59db19879391",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2894854",
+    "uuid_x64": [
+      "cc0fd76b-48c7-43cd-98a0-59db19879391"
+    ]
+  },
+  "3030403": {
+    "date": "2015-03-10",
+    "uuid": "175f0088-8b26-4f44-a572-0a0b44e0f95e",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3030403",
+    "uuid_ia64": [
+      "175f0088-8b26-4f44-a572-0a0b44e0f95e"
+    ]
+  },
+  "3030398": {
+    "date": "2015-03-10",
+    "uuid": "c0c7385b-4c00-47c0-8271-3885a9325fcd",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/3030398",
+    "uuid_ia64": [
+      "c0c7385b-4c00-47c0-8271-3885a9325fcd"
+    ]
+  },
+  "2898864": {
+    "date": "2014-02-11",
+    "uuid": "bda50e11-36ac-4fb9-a56b-665dba467c2b",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2898864",
+    "uuid_x64": [
+      "bda50e11-36ac-4fb9-a56b-665dba467c2b"
+    ]
+  },
+  "2596911": {
+    "date": "2014-01-14",
+    "uuid": "3b018a2a-430d-4fe7-b8db-a3705bf327dd",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2596911",
+    "uuid_x64": [
+      "3b018a2a-430d-4fe7-b8db-a3705bf327dd"
+    ]
+  },
+  "2760420": {
+    "date": "2013-09-10",
+    "uuid": "fc01faa7-5b71-4f31-b66e-cebdd308437d",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2760420",
+    "uuid_x64": [
+      "fc01faa7-5b71-4f31-b66e-cebdd308437d"
+    ]
+  },
+  "2840642": {
+    "date": "2013-08-13",
+    "uuid": "75da5ea2-676c-48f3-a9c7-0d7771e42bcd",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2840642",
+    "uuid_x64": [
+      "75da5ea2-676c-48f3-a9c7-0d7771e42bcd"
+    ]
+  },
+  "2833957": {
+    "date": "2013-07-09",
+    "uuid": "f4677186-ef15-4f83-8800-d9ebc88618c7",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2833957",
+    "uuid_x64": [
+      "f4677186-ef15-4f83-8800-d9ebc88618c7"
+    ]
+  },
+  "2737083": {
+    "date": "2012-11-13",
+    "uuid": "9c40755a-1879-495a-9ff9-6b3173316ddc",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2737083",
+    "uuid_x64": [
+      "9c40755a-1879-495a-9ff9-6b3173316ddc"
+    ]
+  },
+  "2729460": {
+    "date": "2012-11-13",
+    "uuid": "531b60cc-e126-433e-b70c-c06d4fa18777",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2729460",
+    "uuid_x64": [
+      "531b60cc-e126-433e-b70c-c06d4fa18777"
+    ]
+  },
+  "953297": {
+    "date": "2010-06-22",
+    "uuid": "a72e5a3c-38cc-4976-8e17-92d9d043bedf",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/953297",
+    "uuid_any": [
+      "a72e5a3c-38cc-4976-8e17-92d9d043bedf"
+    ]
+  },
+  "971726": {
+    "date": "2009-12-08",
+    "uuid": "acc2c65f-90cb-455d-af7f-07b0ba4c0eb1",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/971726",
+    "uuid_any": [
+      "acc2c65f-90cb-455d-af7f-07b0ba4c0eb1"
+    ]
+  },
+  "952004": {
+    "date": "2009-04-14",
+    "uuid": "4a5fb093-02b8-48ab-a3db-eb791af2ac8c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/952004",
+    "uuid_ia64": [
+      "4a5fb093-02b8-48ab-a3db-eb791af2ac8c"
+    ]
+  },
+  "958623": {
+    "date": "2008-12-09",
+    "uuid": "38a41d72-0e5a-4161-b57a-d095150c7616",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/958623",
+    "uuid_ia64": [
+      "38a41d72-0e5a-4161-b57a-d095150c7616"
+    ]
+  },
+  "925672": {
+    "date": "2007-04-10",
+    "uuid": "5f0157f9-faa2-4e22-bf9b-cc92c6a40834",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/925672",
+    "uuid_any": [
+      "5f0157f9-faa2-4e22-bf9b-cc92c6a40834"
     ]
   }
 }
