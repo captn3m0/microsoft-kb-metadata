@@ -36350,7 +36350,7 @@
       "ecfce98b-324a-473b-8c6a-f6ed024329c4"
     ],
     "uuid_x64": [
-      "84d8dd32-6250-435c-8884-133c1daa4464"
+      "991fc501-95ee-4587-bd22-824ba4208f5b"
     ]
   },
   "5121000": {
@@ -39060,6 +39060,7 @@
     "slug": "kb5082089-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-april-14-2026-0b8e5a40-7904-4462-9790-68599077e583",
     "url": "https://support.microsoft.com/help/5082089",
     "uuid_x64": [
+      "0158fc31-9969-4b98-abee-140001b85e6b",
       "af9f9fe0-6990-416e-8bf5-fe71f7c8d202"
     ],
     "uuid_x86": [
@@ -39968,9 +39969,9 @@
     ]
   },
   "4504720": {
-    "date": "2023-08-08",
-    "uuid": "864c712d-67a6-45eb-884c-2107e2face5b",
-    "slug": null,
+    "date": "2016-08-08",
+    "uuid": "56f26526-9127-4720-8cfc-49be85e4c276",
+    "slug": "description-of-the-security-update-for-powerpoint-2016-august-8-2023-kb4504720-56f26526-9127-4720-8cfc-49be85e4c276",
     "url": "https://support.microsoft.com/help/4504720",
     "uuid_x64": [
       "864c712d-67a6-45eb-884c-2107e2face5b"
@@ -39980,9 +39981,9 @@
     ]
   },
   "4504712": {
-    "date": "2021-04-13",
-    "uuid": "ce118b9a-bfab-40c5-b105-098671feb9e1",
-    "slug": null,
+    "date": "2016-04-13",
+    "uuid": "a6f51042-96bf-1727-e2c8-d6192bdf3416",
+    "slug": "description-of-the-security-update-for-outlook-2016-april-13-2021-kb4504712-a6f51042-96bf-1727-e2c8-d6192bdf3416",
     "url": "https://support.microsoft.com/help/4504712",
     "uuid_x64": [
       "ce118b9a-bfab-40c5-b105-098671feb9e1"
@@ -40137,9 +40138,9 @@
     ]
   },
   "4484246": {
-    "date": "2020-04-14",
-    "uuid": "8255a11c-f036-4720-98c4-8057746417c1",
-    "slug": null,
+    "date": "2016-04-14",
+    "uuid": "74e6f4c1-d6cc-94cc-465d-37708e8cd2bd",
+    "slug": "description-of-the-security-update-for-powerpoint-2016-april-14-2020-74e6f4c1-d6cc-94cc-465d-37708e8cd2bd",
     "url": "https://support.microsoft.com/help/4484246",
     "uuid_x64": [
       "8255a11c-f036-4720-98c4-8057746417c1"
@@ -40149,9 +40150,9 @@
     ]
   },
   "4484244": {
-    "date": "2020-04-14",
-    "uuid": "2b00b96d-429a-45ef-b0bf-708ba557e78f",
-    "slug": null,
+    "date": "2016-04-14",
+    "uuid": "421dd582-d981-28c9-06c7-7dcd0168809b",
+    "slug": "description-of-the-security-update-for-visio-2016-april-14-2020-421dd582-d981-28c9-06c7-7dcd0168809b",
     "url": "https://support.microsoft.com/help/4484244",
     "uuid_x64": [
       "2b00b96d-429a-45ef-b0bf-708ba557e78f"
@@ -40161,9 +40162,9 @@
     ]
   },
   "4484235": {
-    "date": "2020-04-14",
-    "uuid": "24a5bbaf-1c83-49b2-ba9d-2711e06890ac",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "0fd35093-a568-cc32-c45c-dfd4623c9a6a",
+    "slug": "description-of-the-security-update-for-powerpoint-2010-april-14-2020-0fd35093-a568-cc32-c45c-dfd4623c9a6a",
     "url": "https://support.microsoft.com/help/4484235",
     "uuid_x64": [
       "24a5bbaf-1c83-49b2-ba9d-2711e06890ac"
@@ -40173,9 +40174,9 @@
     ]
   },
   "4484226": {
-    "date": "2020-04-14",
-    "uuid": "027a0882-6e67-4930-977c-1cc35255384b",
-    "slug": null,
+    "date": "2013-04-14",
+    "uuid": "9562f9ef-0559-e54a-127e-254f2bbb56bc",
+    "slug": "description-of-the-security-update-for-powerpoint-2013-april-14-2020-9562f9ef-0559-e54a-127e-254f2bbb56bc",
     "url": "https://support.microsoft.com/help/4484226",
     "uuid_x64": [
       "027a0882-6e67-4930-977c-1cc35255384b"
@@ -40185,9 +40186,9 @@
     ]
   },
   "4484167": {
-    "date": "2020-04-14",
-    "uuid": "2364944c-cdd6-4222-82b2-87adce6fd856",
-    "slug": null,
+    "date": "2016-04-14",
+    "uuid": "e646a4cf-3f66-5af3-6773-0fb1c5d36117",
+    "slug": "description-of-the-security-update-for-access-2016-april-14-2020-e646a4cf-3f66-5af3-6773-0fb1c5d36117",
     "url": "https://support.microsoft.com/help/4484167",
     "uuid_x64": [
       "2364944c-cdd6-4222-82b2-87adce6fd856"
@@ -40197,9 +40198,9 @@
     ]
   },
   "4464544": {
-    "date": "2020-04-14",
-    "uuid": "51f8cd2e-1525-4dac-9dda-10cee7874702",
-    "slug": null,
+    "date": "2013-04-14",
+    "uuid": "b933d52a-6599-0ec7-c8a7-be98114bb702",
+    "slug": "description-of-the-security-update-for-visio-2013-april-14-2020-b933d52a-6599-0ec7-c8a7-be98114bb702",
     "url": "https://support.microsoft.com/help/4464544",
     "uuid_x64": [
       "51f8cd2e-1525-4dac-9dda-10cee7874702"
@@ -40209,9 +40210,9 @@
     ]
   },
   "4464527": {
-    "date": "2020-04-14",
-    "uuid": "db319ebc-f251-4756-9651-1a8d82490712",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "0fc11adf-3c99-b73b-d7d0-9589d7b75d9a",
+    "slug": "description-of-the-security-update-for-access-2010-april-14-2020-0fc11adf-3c99-b73b-d7d0-9589d7b75d9a",
     "url": "https://support.microsoft.com/help/4464527",
     "uuid_x64": [
       "db319ebc-f251-4756-9651-1a8d82490712"
@@ -40221,9 +40222,9 @@
     ]
   },
   "4462225": {
-    "date": "2020-04-14",
-    "uuid": "e1bf9ce7-f12e-4a7e-87cb-760a00f0ed7c",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "ea0f4c52-8518-bd5f-9498-c19b4146430e",
+    "slug": "description-of-the-security-update-for-visio-2010-april-14-2020-ea0f4c52-8518-bd5f-9498-c19b4146430e",
     "url": "https://support.microsoft.com/help/4462225",
     "uuid_x64": [
       "e1bf9ce7-f12e-4a7e-87cb-760a00f0ed7c"
@@ -40233,9 +40234,9 @@
     ]
   },
   "4462210": {
-    "date": "2020-04-14",
-    "uuid": "09d565e7-fd16-464f-88fa-f9b57bbd7df5",
-    "slug": null,
+    "date": "2013-04-14",
+    "uuid": "b62b06d0-2492-c72f-fa6d-d5974a6ba667",
+    "slug": "description-of-the-security-update-for-access-2013-april-14-2020-b62b06d0-2492-c72f-fa6d-d5974a6ba667",
     "url": "https://support.microsoft.com/help/4462210",
     "uuid_x64": [
       "09d565e7-fd16-464f-88fa-f9b57bbd7df5"
@@ -40245,9 +40246,9 @@
     ]
   },
   "4461613": {
-    "date": "2019-12-10",
-    "uuid": "bd157dfb-1314-486c-ae88-e00d7f26730f",
-    "slug": null,
+    "date": "2010-12-10",
+    "uuid": "a8ef3b2d-301b-2de0-d559-e8c4de384146",
+    "slug": "description-of-the-security-update-for-powerpoint-2010-december-10-2019-a8ef3b2d-301b-2de0-d559-e8c4de384146",
     "url": "https://support.microsoft.com/help/4461613",
     "uuid_x64": [
       "bd157dfb-1314-486c-ae88-e00d7f26730f"
@@ -40257,9 +40258,9 @@
     ]
   },
   "4461521": {
-    "date": "2018-12-11",
-    "uuid": "2ff16ff8-200f-4780-9c6e-c5ea88f24d16",
-    "slug": null,
+    "date": "2010-12-11",
+    "uuid": "1966162f-5ce2-0fa6-9667-3120ee140db7",
+    "slug": "description-of-the-security-update-for-powerpoint-2010-december-11-2018-1966162f-5ce2-0fa6-9667-3120ee140db7",
     "url": "https://support.microsoft.com/help/4461521",
     "uuid_x64": [
       "2ff16ff8-200f-4780-9c6e-c5ea88f24d16"
@@ -40269,9 +40270,9 @@
     ]
   },
   "4092482": {
-    "date": "2018-10-09",
-    "uuid": "bb2e4200-42eb-4a37-a2dc-869408416c42",
-    "slug": null,
+    "date": "2010-10-09",
+    "uuid": "7a7501f7-94e1-e23d-b78c-63ae09cfefd4",
+    "slug": "description-of-the-security-update-for-powerpoint-2010-october-9-2018-7a7501f7-94e1-e23d-b78c-63ae09cfefd4",
     "url": "https://support.microsoft.com/help/4092482",
     "uuid_x86": [
       "bb2e4200-42eb-4a37-a2dc-869408416c42"
@@ -40281,9 +40282,9 @@
     ]
   },
   "4092041": {
-    "date": "2018-05-08",
-    "uuid": "58a4bccd-2698-4db4-8d77-16d455f61120",
-    "slug": null,
+    "date": "2016-05-08",
+    "uuid": "f1fea817-4bc2-4911-367e-9249f1ae2501",
+    "slug": "description-of-the-security-update-for-microsoft-exchange-server-2013-and-2016-may-8-2018-f1fea817-4bc2-4911-367e-9249f1ae2501",
     "url": "https://support.microsoft.com/help/4092041",
     "uuid_any": [
       "58a4bccd-2698-4db4-8d77-16d455f61120",
@@ -40304,8 +40305,8 @@
   },
   "4073392": {
     "date": "2018-03-13",
-    "uuid": "a9f83ab9-fdfa-48cc-802e-ee43af088b73",
-    "slug": null,
+    "uuid": "c7bad86b-4e8c-80fa-d943-c74c0b9b3491",
+    "slug": "description-of-the-security-update-for-microsoft-exchange-march-13-2018-c7bad86b-4e8c-80fa-d943-c74c0b9b3491",
     "url": "https://support.microsoft.com/help/4073392",
     "uuid_any": [
       "a9f83ab9-fdfa-48cc-802e-ee43af088b73"
@@ -60791,8 +60792,8 @@
   },
   "4537480": {
     "date": "2020-02-25",
-    "uuid": "ca3af54a-b237-4268-8cbc-45c2fdd762e9",
-    "slug": null,
+    "uuid": "295a2df1-4db7-c72d-e88f-6342397d8f56",
+    "slug": "february-25-2020-kb4537480-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-1809-and-windows-server-2019-295a2df1-4db7-c72d-e88f-6342397d8f56",
     "url": "https://support.microsoft.com/help/4537480",
     "uuid_any": [
       "5f28ee18-b6e9-43e2-94f2-3e01cd506265"
@@ -60817,8 +60818,8 @@
   },
   "4537490": {
     "date": "2020-02-25",
-    "uuid": "1ff8b6ba-e62a-42e2-923f-847d173ee403",
-    "slug": null,
+    "uuid": "c6059c07-9a10-212c-57d9-fa5a33bf4fb8",
+    "slug": "february-25-2020-kb4537490-cumulative-update-for-net-framework-3-5-and-4-7-2-for-windows-10-version-1809-and-windows-server-2019-c6059c07-9a10-212c-57d9-fa5a33bf4fb8",
     "url": "https://support.microsoft.com/help/4537490",
     "uuid_any": [
       "ea168e3f-23c9-4bfd-a360-05bcdb8e08ac"
@@ -61227,9 +61228,9 @@
     ]
   },
   "4560366": {
-    "date": "2020-06-09",
-    "uuid": "0e9f2177-6aff-4449-bb2c-31855fe5f397",
-    "slug": null,
+    "date": "2004-06-09",
+    "uuid": "c2dc633d-afd5-7036-44bd-51d0258fc6f9",
+    "slug": "servicing-stack-update-for-windows-10-version-2004-june-9-2020-c2dc633d-afd5-7036-44bd-51d0258fc6f9",
     "url": "https://support.microsoft.com/help/4560366",
     "uuid_arm64": [
       "22566be0-469a-40a7-9238-99d74a088ba5"
@@ -61422,8 +61423,8 @@
   },
   "4558997": {
     "date": "2020-07-14",
-    "uuid": "10b0c0f5-36b6-49f0-b244-982f7c2f7613",
-    "slug": null,
+    "uuid": "a73e69b9-8c80-0d7a-7f05-7814ed94564a",
+    "slug": "servicing-stack-update-for-windows-10-version-1809-july-14-2020-a73e69b9-8c80-0d7a-7f05-7814ed94564a",
     "url": "https://support.microsoft.com/help/4558997",
     "uuid_arm64": [
       "fa5e2b07-be33-40b4-b511-0f0e9a8be7b4"
@@ -63217,9 +63218,9 @@
     ]
   },
   "4470502": {
-    "date": "2019-05-14",
-    "uuid": "4d5a7caf-8bb5-4e00-b734-e82547492ad2",
-    "slug": null,
+    "date": "2018-12-11",
+    "uuid": "6d3fa8f1-317d-4879-1ddf-7520cd65eb24",
+    "slug": "december-11-2018-kb4470502-cumulative-update-for-net-framework-3-5-and-4-7-2-for-windows-10-version-1809-and-windows-server-2019-6d3fa8f1-317d-4879-1ddf-7520cd65eb24",
     "url": "https://support.microsoft.com/help/4470502",
     "uuid_any": [
       "d6832e59-d22f-45db-b806-2625ce300f6e"
@@ -63449,8 +63450,8 @@
   },
   "4524135": {
     "date": "2019-10-03",
-    "uuid": "16216817-6043-4587-a803-9b3a9f3a58cc",
-    "slug": null,
+    "uuid": "202ba376-ba12-08c9-2521-a5919c5fcf46",
+    "slug": "cumulative-security-update-for-internet-explorer-october-3-2019-202ba376-ba12-08c9-2521-a5919c5fcf46",
     "url": "https://support.microsoft.com/help/4524135",
     "uuid_x64": [
       "16216817-6043-4587-a803-9b3a9f3a58cc",
@@ -63691,9 +63692,9 @@
     ]
   },
   "4469041": {
-    "date": "2019-02-15",
-    "uuid": "0b18b4e9-edda-43af-8d26-c1f83849044d",
-    "slug": null,
+    "date": "2018-12-05",
+    "uuid": "080ddd44-8d8c-995b-edd4-dda7dc8397c4",
+    "slug": "december-5-2018-kb4469041-preview-of-cumulative-update-for-net-framework-3-5-and-4-7-2-for-windows-10-version-1809-and-windows-server-2019-080ddd44-8d8c-995b-edd4-dda7dc8397c4",
     "url": "https://support.microsoft.com/help/4469041",
     "uuid_any": [
       "90eb914f-8445-47a5-b824-9fc718596519"
@@ -64120,8 +64121,8 @@
   },
   "4524099": {
     "date": "2019-10-08",
-    "uuid": "11333f94-32be-497f-b236-95946ce17744",
-    "slug": null,
+    "uuid": "64c897cc-5ed5-095b-321a-a0dec7c72f92",
+    "slug": "october-8-2019-kb4524099-cumulative-update-for-net-framework-3-5-4-7-2-and-4-8-for-windows-10-version-1809-and-windows-server-2019-64c897cc-5ed5-095b-321a-a0dec7c72f92",
     "url": "https://support.microsoft.com/help/4524099",
     "uuid_any": [
       "79169bc6-b446-4184-a84c-a48a3740f2c7"
@@ -64146,8 +64147,8 @@
   },
   "4524098": {
     "date": "2019-10-08",
-    "uuid": "9a88e22a-9cf6-4082-8e35-29557310bd91",
-    "slug": null,
+    "uuid": "f5a68ab8-d978-1423-b91c-1904943d30ff",
+    "slug": "october-8-2019-kb4524098-cumulative-update-for-net-framework-4-8-for-windows-10-version-1803-f5a68ab8-d978-1423-b91c-1904943d30ff",
     "url": "https://support.microsoft.com/help/4524098",
     "uuid_any": [
       "216d1a1d-6b43-45e0-acdb-a153d758ba9e"
@@ -64183,8 +64184,8 @@
   },
   "4524100": {
     "date": "2019-10-08",
-    "uuid": "3366e6b4-a8fa-492a-b1cc-c73dd0819176",
-    "slug": null,
+    "uuid": "ea79bf59-280f-24d7-2a56-4b7e378daefa",
+    "slug": "october-8-2019-kb4524100-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-1903-and-windows-server-1903-rtm-ea79bf59-280f-24d7-2a56-4b7e378daefa",
     "url": "https://support.microsoft.com/help/4524100",
     "uuid_any": [
       "73b19c9a-40d7-4fe9-9bd6-3fe016e70801"
@@ -64862,9 +64863,9 @@
     ]
   },
   "4483452": {
-    "date": "2019-02-15",
-    "uuid": "915a6b1a-f556-4d83-8f50-b2e75a9a7e58",
-    "slug": null,
+    "date": "2019-02-12",
+    "uuid": "b478546e-e13a-a662-3cab-6c820b48357c",
+    "slug": "february-12-2019-kb4483452-cumulative-update-for-net-framework-3-5-and-4-7-2-for-windows-10-version-1809-and-windows-server-2019-b478546e-e13a-a662-3cab-6c820b48357c",
     "url": "https://support.microsoft.com/help/4483452",
     "uuid_any": [
       "f95ceb32-37a1-442d-99d9-9f827046d4b8"
@@ -64949,8 +64950,8 @@
   },
   "4524156": {
     "date": "2019-10-03",
-    "uuid": "1d1674b2-88a7-4ccc-8012-08fae9904873",
-    "slug": null,
+    "uuid": "35e2d913-9f73-b8cb-1792-f426a6a4d167",
+    "slug": "october-3-2019-kb4524156-monthly-rollup-35e2d913-9f73-b8cb-1792-f426a6a4d167",
     "url": "https://support.microsoft.com/help/4524156",
     "uuid_x64": [
       "1d1674b2-88a7-4ccc-8012-08fae9904873",
@@ -64962,8 +64963,8 @@
   },
   "4524154": {
     "date": "2019-10-03",
-    "uuid": "3a3511e1-e2ec-4169-b614-ec438dcc5c99",
-    "slug": null,
+    "uuid": "61345ad6-70ed-7478-0177-850b9d494d5c",
+    "slug": "october-3-2019-kb4524154-monthly-rollup-61345ad6-70ed-7478-0177-850b9d494d5c",
     "url": "https://support.microsoft.com/help/4524154",
     "uuid_x64": [
       "3a3511e1-e2ec-4169-b614-ec438dcc5c99"
@@ -65588,8 +65589,8 @@
   },
   "4493510": {
     "date": "2019-04-02",
-    "uuid": "80b5943e-09b3-4803-a295-970f75263d07",
-    "slug": null,
+    "uuid": "25fc2a59-882c-b70f-82ee-cebb2f486233",
+    "slug": "servicing-stack-update-for-windows-10-version-1809-april-2-2019-25fc2a59-882c-b70f-82ee-cebb2f486233",
     "url": "https://support.microsoft.com/help/4493510",
     "uuid_arm64": [
       "866b0869-dfc0-44ef-ba2a-9c9375489e28"
@@ -66323,8 +66324,8 @@
   },
   "4493472": {
     "date": "2019-04-09",
-    "uuid": "6423fc53-61a7-4d6a-bbc4-ffe73d90443b",
-    "slug": null,
+    "uuid": "c89b494e-379e-4a23-5caa-a6b36783b967",
+    "slug": "april-9-2019-kb4493472-monthly-rollup-c89b494e-379e-4a23-5caa-a6b36783b967",
     "url": "https://support.microsoft.com/help/4493472",
     "uuid_ia64": [
       "8deccdb9-fd26-4924-a2a2-7fe1fcf82588"
@@ -66668,8 +66669,8 @@
   },
   "4480972": {
     "date": "2019-01-08",
-    "uuid": "9b2ec529-de15-4b19-b8bf-83a138788f48",
-    "slug": null,
+    "uuid": "897162ce-aa3b-69b6-f41f-33ff36b727c2",
+    "slug": "january-8-2019-kb4480972-security-only-update-897162ce-aa3b-69b6-f41f-33ff36b727c2",
     "url": "https://support.microsoft.com/help/4480972",
     "uuid_x64": [
       "9b2ec529-de15-4b19-b8bf-83a138788f48",
@@ -66727,8 +66728,8 @@
   },
   "4483187": {
     "date": "2018-12-19",
-    "uuid": "3c54c4c1-423b-40d1-8079-931eba06eff1",
-    "slug": null,
+    "uuid": "68e7a1a3-a138-7a59-2054-e19508f6de06",
+    "slug": "cumulative-security-update-for-internet-explorer-december-19-2018-68e7a1a3-a138-7a59-2054-e19508f6de06",
     "url": "https://support.microsoft.com/help/4483187",
     "uuid_x64": [
       "3c54c4c1-423b-40d1-8079-931eba06eff1",
@@ -66751,8 +66752,8 @@
   },
   "4470199": {
     "date": "2018-12-11",
-    "uuid": "29de5b12-dba0-4a33-9b5c-de012d0618ed",
-    "slug": null,
+    "uuid": "d00b826b-2a6b-b080-4e2f-917a98a3ba6f",
+    "slug": "cumulative-security-update-for-internet-explorer-december-11-2018-d00b826b-2a6b-b080-4e2f-917a98a3ba6f",
     "url": "https://support.microsoft.com/help/4470199",
     "uuid_x64": [
       "29de5b12-dba0-4a33-9b5c-de012d0618ed",
@@ -66775,8 +66776,8 @@
   },
   "4471318": {
     "date": "2018-12-11",
-    "uuid": "3df43753-6cbf-40d1-9249-db8009bbbc7a",
-    "slug": null,
+    "uuid": "a91e6156-0314-2d28-0c7c-2fe59db9a473",
+    "slug": "december-11-2018-kb4471318-monthly-rollup-a91e6156-0314-2d28-0c7c-2fe59db9a473",
     "url": "https://support.microsoft.com/help/4471318",
     "uuid_ia64": [
       "f4a61963-0f0f-4093-81ac-b63e0dcde75f"
@@ -66793,8 +66794,8 @@
   },
   "4471325": {
     "date": "2018-12-11",
-    "uuid": "850b86ce-0e8e-4311-b259-48c442c3ddbd",
-    "slug": null,
+    "uuid": "f6aeec44-ba95-4ae7-aafb-221a4d95df7f",
+    "slug": "december-11-2018-kb4471325-monthly-rollup-f6aeec44-ba95-4ae7-aafb-221a4d95df7f",
     "url": "https://support.microsoft.com/help/4471325",
     "uuid_ia64": [
       "3bba7942-ae04-4c46-a0ca-32a679a1fdd6"
@@ -66808,8 +66809,8 @@
   },
   "4471320": {
     "date": "2018-12-11",
-    "uuid": "a768bb01-e3e3-41af-8495-6b3d9c76dae7",
-    "slug": null,
+    "uuid": "49e45876-c8c3-0c7e-fad9-7de855959a47",
+    "slug": "december-11-2018-kb4471320-monthly-rollup-49e45876-c8c3-0c7e-fad9-7de855959a47",
     "url": "https://support.microsoft.com/help/4471320",
     "uuid_x64": [
       "a768bb01-e3e3-41af-8495-6b3d9c76dae7",
@@ -66821,8 +66822,8 @@
   },
   "4471330": {
     "date": "2018-12-11",
-    "uuid": "4e1e7288-4811-4c07-902f-6ee194443d03",
-    "slug": null,
+    "uuid": "55fdab93-fbed-b498-dac0-7ba30634422a",
+    "slug": "december-11-2018-kb4471330-monthly-rollup-55fdab93-fbed-b498-dac0-7ba30634422a",
     "url": "https://support.microsoft.com/help/4471330",
     "uuid_x64": [
       "4e1e7288-4811-4c07-902f-6ee194443d03"
@@ -66830,8 +66831,8 @@
   },
   "4471322": {
     "date": "2018-12-11",
-    "uuid": "39654137-cb30-429e-b09a-2c39055716c1",
-    "slug": null,
+    "uuid": "a2abee8c-3f5c-441a-8ae1-847dbefbeb8c",
+    "slug": "december-11-2018-kb4471322-security-only-update-a2abee8c-3f5c-441a-8ae1-847dbefbeb8c",
     "url": "https://support.microsoft.com/help/4471322",
     "uuid_x64": [
       "39654137-cb30-429e-b09a-2c39055716c1",
@@ -66843,8 +66844,8 @@
   },
   "4471326": {
     "date": "2018-12-11",
-    "uuid": "64108385-ce77-40f4-bd2c-e26ee53ea94a",
-    "slug": null,
+    "uuid": "d817bb29-3fd7-c9d7-93ec-fa3acd744986",
+    "slug": "december-11-2018-kb4471326-security-only-update-d817bb29-3fd7-c9d7-93ec-fa3acd744986",
     "url": "https://support.microsoft.com/help/4471326",
     "uuid_x64": [
       "64108385-ce77-40f4-bd2c-e26ee53ea94a",
@@ -66856,8 +66857,8 @@
   },
   "4471328": {
     "date": "2018-12-11",
-    "uuid": "5a2ac57b-10da-460f-bc0e-83034074c293",
-    "slug": null,
+    "uuid": "ac908f12-aae9-3814-bff8-081a94333f79",
+    "slug": "december-11-2018-kb4471328-security-only-update-ac908f12-aae9-3814-bff8-081a94333f79",
     "url": "https://support.microsoft.com/help/4471328",
     "uuid_ia64": [
       "2ba588ed-ee5a-4e23-87fe-ee2c66364f56"
@@ -66874,8 +66875,8 @@
   },
   "4471319": {
     "date": "2018-12-11",
-    "uuid": "d7b224d2-3ed1-452b-b5fb-3c57644e6edb",
-    "slug": null,
+    "uuid": "a04d1aed-00e9-e42b-008d-15906408d71b",
+    "slug": "december-11-2018-kb4471319-security-only-update-a04d1aed-00e9-e42b-008d-15906408d71b",
     "url": "https://support.microsoft.com/help/4471319",
     "uuid_ia64": [
       "df6d8a77-d088-4e9c-95b6-6eb2c4b28ab2"
@@ -66889,8 +66890,8 @@
   },
   "4466536": {
     "date": "2018-11-13",
-    "uuid": "0526ae4b-c992-407c-b6e1-a64dc75574a3",
-    "slug": null,
+    "uuid": "f4b8a556-80d6-5684-2fe3-5c2c33e351f1",
+    "slug": "cumulative-security-update-for-internet-explorer-november-13-2018-f4b8a556-80d6-5684-2fe3-5c2c33e351f1",
     "url": "https://support.microsoft.com/help/4466536",
     "uuid_x64": [
       "0526ae4b-c992-407c-b6e1-a64dc75574a3",
@@ -66911,8 +66912,8 @@
   },
   "4462949": {
     "date": "2018-10-09",
-    "uuid": "258a098a-2202-4df7-af09-41bc5fb7053c",
-    "slug": null,
+    "uuid": "69cb2709-43fd-1ad1-9a27-98bd25635bff",
+    "slug": "cumulative-security-update-for-internet-explorer-october-09-2018-69cb2709-43fd-1ad1-9a27-98bd25635bff",
     "url": "https://support.microsoft.com/help/4462949",
     "uuid_x64": [
       "258a098a-2202-4df7-af09-41bc5fb7053c",
@@ -66933,8 +66934,8 @@
   },
   "4457426": {
     "date": "2018-09-11",
-    "uuid": "3ffe3622-fdd7-4a3c-bb79-8b7d20fddb8f",
-    "slug": null,
+    "uuid": "ca1bee8a-5d6c-7ca9-b205-99cb2a2bc8c6",
+    "slug": "cumulative-security-update-for-internet-explorer-september-11-2018-ca1bee8a-5d6c-7ca9-b205-99cb2a2bc8c6",
     "url": "https://support.microsoft.com/help/4457426",
     "uuid_x64": [
       "3ffe3622-fdd7-4a3c-bb79-8b7d20fddb8f",
@@ -66955,8 +66956,8 @@
   },
   "4467107": {
     "date": "2018-11-13",
-    "uuid": "117a7952-5b25-4ab2-8afd-fda4762adf45",
-    "slug": null,
+    "uuid": "46d1f389-f8af-b497-42dd-d4a4f3a74b38",
+    "slug": "november-13-2018-kb4467107-monthly-rollup-46d1f389-f8af-b497-42dd-d4a4f3a74b38",
     "url": "https://support.microsoft.com/help/4467107",
     "uuid_ia64": [
       "cd28b3d7-e297-4032-babb-acddf089a10f"
@@ -66973,8 +66974,8 @@
   },
   "4467697": {
     "date": "2018-11-13",
-    "uuid": "8de98d93-c2de-4255-aeea-903b48c93505",
-    "slug": null,
+    "uuid": "934cf985-391a-1b21-a452-be72ae0ee64f",
+    "slug": "november-13-2018-kb4467697-monthly-rollup-934cf985-391a-1b21-a452-be72ae0ee64f",
     "url": "https://support.microsoft.com/help/4467697",
     "uuid_x64": [
       "8de98d93-c2de-4255-aeea-903b48c93505",
@@ -66986,8 +66987,8 @@
   },
   "4467706": {
     "date": "2018-11-13",
-    "uuid": "ed90fc55-1474-4e21-95e4-a880a4fae01d",
-    "slug": null,
+    "uuid": "687cf5e1-9ef9-d0e1-3ae2-2ec75a399a65",
+    "slug": "november-13-2018-kb4467706-monthly-rollup-687cf5e1-9ef9-d0e1-3ae2-2ec75a399a65",
     "url": "https://support.microsoft.com/help/4467706",
     "uuid_ia64": [
       "a964225d-953e-41d9-90d9-bed1418f5acc"
@@ -67001,8 +67002,8 @@
   },
   "4467701": {
     "date": "2018-11-13",
-    "uuid": "83fdad5d-4a7b-4f3a-8fe4-7587ff1434e7",
-    "slug": null,
+    "uuid": "4f3527ca-1722-9b2d-bd80-4629dbfae509",
+    "slug": "november-13-2018-kb4467701-monthly-rollup-4f3527ca-1722-9b2d-bd80-4629dbfae509",
     "url": "https://support.microsoft.com/help/4467701",
     "uuid_x64": [
       "83fdad5d-4a7b-4f3a-8fe4-7587ff1434e7"
@@ -67010,8 +67011,8 @@
   },
   "4467700": {
     "date": "2018-11-13",
-    "uuid": "88fc944d-8d44-406d-97c7-e993f465119b",
-    "slug": null,
+    "uuid": "491c87e7-6ada-3ac8-66e8-be28cec88665",
+    "slug": "november-13-2018-kb4467700-security-only-update-491c87e7-6ada-3ac8-66e8-be28cec88665",
     "url": "https://support.microsoft.com/help/4467700",
     "uuid_ia64": [
       "060491ac-5f08-4c0c-8994-34b40e6cea54"
@@ -67025,8 +67026,8 @@
   },
   "4467106": {
     "date": "2018-11-13",
-    "uuid": "339c91f5-6d1d-4a41-909b-af57c1ac99a3",
-    "slug": null,
+    "uuid": "7cfd0f44-bee6-159c-e827-a86c8bf40569",
+    "slug": "november-13-2018-kb4467106-security-only-update-7cfd0f44-bee6-159c-e827-a86c8bf40569",
     "url": "https://support.microsoft.com/help/4467106",
     "uuid_ia64": [
       "aec57e1b-7d44-4547-9e12-cb875413faf2"
@@ -67043,8 +67044,8 @@
   },
   "4467678": {
     "date": "2018-11-13",
-    "uuid": "11014fbd-a577-4e68-99a5-1dd1ce3d6b5a",
-    "slug": null,
+    "uuid": "cbfa6258-825b-a989-a85f-3df1a505ed18",
+    "slug": "november-13-2018-kb4467678-security-only-update-cbfa6258-825b-a989-a85f-3df1a505ed18",
     "url": "https://support.microsoft.com/help/4467678",
     "uuid_x64": [
       "11014fbd-a577-4e68-99a5-1dd1ce3d6b5a",
@@ -67056,8 +67057,8 @@
   },
   "4467703": {
     "date": "2018-11-13",
-    "uuid": "579a9a1e-0b54-4f92-a48b-2086de3e44c5",
-    "slug": null,
+    "uuid": "b6674043-e638-d74f-2a08-a371050a428c",
+    "slug": "november-13-2018-kb4467703-security-only-update-b6674043-e638-d74f-2a08-a371050a428c",
     "url": "https://support.microsoft.com/help/4467703",
     "uuid_x64": [
       "579a9a1e-0b54-4f92-a48b-2086de3e44c5",
@@ -67068,9 +67069,9 @@
     ]
   },
   "4087658": {
-    "date": "2018-03-13",
-    "uuid": "996ef213-1bfe-4eb4-9843-b87de115b014",
-    "slug": null,
+    "date": "2018-03-12",
+    "uuid": "5e823678-fdb5-1319-b649-123c929a4413",
+    "slug": "compatibility-update-for-upgrading-to-windows-10-march-12-2018-5e823678-fdb5-1319-b649-123c929a4413",
     "url": "https://support.microsoft.com/help/4087658",
     "uuid_arm64": [
       "1e93ef5e-e222-463e-8063-ded9f51e53ff"
@@ -67091,8 +67092,8 @@
   },
   "4462923": {
     "date": "2018-10-09",
-    "uuid": "7d0b35dc-4c1f-4555-bba5-a6ddf8c12847",
-    "slug": null,
+    "uuid": "8ccc9c0a-0fe7-f00c-c0ed-f7e5a23f42d5",
+    "slug": "october-9-2018-kb4462923-monthly-rollup-8ccc9c0a-0fe7-f00c-c0ed-f7e5a23f42d5",
     "url": "https://support.microsoft.com/help/4462923",
     "uuid_ia64": [
       "b8f6b3dc-6570-40b1-b3be-ef48fc93765c"
@@ -67109,8 +67110,8 @@
   },
   "4463097": {
     "date": "2018-10-09",
-    "uuid": "e4f19748-7655-421d-ae65-78b3a6591e15",
-    "slug": null,
+    "uuid": "740e29bf-3112-51f3-e58c-f4f3c27f7ae9",
+    "slug": "october-9-2018-kb4463097-monthly-rollup-740e29bf-3112-51f3-e58c-f4f3c27f7ae9",
     "url": "https://support.microsoft.com/help/4463097",
     "uuid_ia64": [
       "90df96fb-efc8-4123-8c68-f03f617d4c74"
@@ -67133,8 +67134,8 @@
   },
   "4462926": {
     "date": "2018-10-09",
-    "uuid": "60f202a9-c887-487c-bffa-fd1d752c89c2",
-    "slug": null,
+    "uuid": "ae138889-9682-9273-2774-d34a6cc0c9f4",
+    "slug": "october-9-2018-kb4462926-monthly-rollup-ae138889-9682-9273-2774-d34a6cc0c9f4",
     "url": "https://support.microsoft.com/help/4462926",
     "uuid_x64": [
       "60f202a9-c887-487c-bffa-fd1d752c89c2",
@@ -67159,8 +67160,8 @@
   },
   "4462915": {
     "date": "2018-10-09",
-    "uuid": "12aa589f-eae8-42ea-a2e8-eb41a36c43b6",
-    "slug": null,
+    "uuid": "daee8907-271b-1ac7-b446-1fd557fd9db6",
+    "slug": "october-9-2018-kb4462915-security-only-update-daee8907-271b-1ac7-b446-1fd557fd9db6",
     "url": "https://support.microsoft.com/help/4462915",
     "uuid_ia64": [
       "4d032d7e-1aed-452c-844f-fd86dd5385ff"
@@ -67177,8 +67178,8 @@
   },
   "4462941": {
     "date": "2018-10-09",
-    "uuid": "07cf0ca5-397c-46ee-9093-b1e5dbce59bb",
-    "slug": null,
+    "uuid": "550ee988-bcc3-1e02-0c4d-7a017de9660b",
+    "slug": "october-9-2018-kb4462941-security-only-update-550ee988-bcc3-1e02-0c4d-7a017de9660b",
     "url": "https://support.microsoft.com/help/4462941",
     "uuid_x64": [
       "07cf0ca5-397c-46ee-9093-b1e5dbce59bb",
@@ -67190,8 +67191,8 @@
   },
   "4463104": {
     "date": "2018-10-09",
-    "uuid": "fd05d33e-8393-4f33-a0cc-d54bf139fecc",
-    "slug": null,
+    "uuid": "5c9265ff-2253-05b6-b887-90261747a9ea",
+    "slug": "october-9-2018-kb4463104-security-only-update-5c9265ff-2253-05b6-b887-90261747a9ea",
     "url": "https://support.microsoft.com/help/4463104",
     "uuid_ia64": [
       "76137abc-ba72-42bc-852e-f3e35b6fd580"
@@ -67205,8 +67206,8 @@
   },
   "4457129": {
     "date": "2018-09-11",
-    "uuid": "33a526a7-b5b0-4755-bc54-812ecf1c77c7",
-    "slug": null,
+    "uuid": "c57b877e-9c97-2291-3c3c-919ca8703485",
+    "slug": "september-11-2018-kb4457129-monthly-rollup-c57b877e-9c97-2291-3c3c-919ca8703485",
     "url": "https://support.microsoft.com/help/4457129",
     "uuid_x64": [
       "33a526a7-b5b0-4755-bc54-812ecf1c77c7",
@@ -67218,8 +67219,8 @@
   },
   "4457144": {
     "date": "2018-09-11",
-    "uuid": "0840260a-2612-4531-8c76-dad595f11df3",
-    "slug": null,
+    "uuid": "ae7c5829-27ec-6da6-3a7b-5748ddd376b9",
+    "slug": "september-11-2018-kb4457144-monthly-rollup-ae7c5829-27ec-6da6-3a7b-5748ddd376b9",
     "url": "https://support.microsoft.com/help/4457144",
     "uuid_ia64": [
       "a136ef39-d597-4ded-b725-a2ff7066ea61"
@@ -67236,8 +67237,8 @@
   },
   "4458010": {
     "date": "2018-09-11",
-    "uuid": "82c7cf07-f8f2-4d16-82c5-33adcd2abbc0",
-    "slug": null,
+    "uuid": "a67483c5-f22c-1a37-2196-58573f6c1a4c",
+    "slug": "september-11-2018-kb4458010-monthly-rollup-a67483c5-f22c-1a37-2196-58573f6c1a4c",
     "url": "https://support.microsoft.com/help/4458010",
     "uuid_ia64": [
       "335c2763-14de-4fc3-a911-b4674f2a018a"
@@ -67251,8 +67252,8 @@
   },
   "4457135": {
     "date": "2018-09-11",
-    "uuid": "e6c9d36f-7008-4623-a908-bc99456088e4",
-    "slug": null,
+    "uuid": "873e38a6-a51d-cfe1-93ee-c81bce4917e5",
+    "slug": "september-11-2018-kb4457135-monthly-rollup-873e38a6-a51d-cfe1-93ee-c81bce4917e5",
     "url": "https://support.microsoft.com/help/4457135",
     "uuid_x64": [
       "e6c9d36f-7008-4623-a908-bc99456088e4"
@@ -67260,8 +67261,8 @@
   },
   "4457984": {
     "date": "2018-09-11",
-    "uuid": "99218fd4-d475-4f9b-8b7e-23771f47c86b",
-    "slug": null,
+    "uuid": "75553b73-0ee6-6a7b-4065-a61b0e8b436d",
+    "slug": "september-11-2018-kb4457984-security-only-update-75553b73-0ee6-6a7b-4065-a61b0e8b436d",
     "url": "https://support.microsoft.com/help/4457984",
     "uuid_ia64": [
       "a944dea7-38fb-4233-95df-96ac1c73dc67"
@@ -67275,8 +67276,8 @@
   },
   "4457145": {
     "date": "2018-09-11",
-    "uuid": "3476b964-fc89-4bdb-abe7-186990e49877",
-    "slug": null,
+    "uuid": "766aa744-c792-b0a4-5ae1-7e0994550400",
+    "slug": "september-11-2018-kb4457145-security-only-update-766aa744-c792-b0a4-5ae1-7e0994550400",
     "url": "https://support.microsoft.com/help/4457145",
     "uuid_ia64": [
       "5ea03284-2bc0-46e2-96ea-cb2175514dbd"
@@ -67293,8 +67294,8 @@
   },
   "4457140": {
     "date": "2018-09-11",
-    "uuid": "5d75b1e9-f821-4b17-89c6-40d7e6b24ca7",
-    "slug": null,
+    "uuid": "14eb5b37-1dce-def8-c4a5-3b2accb62c53",
+    "slug": "september-11-2018-kb4457140-security-only-update-14eb5b37-1dce-def8-c4a5-3b2accb62c53",
     "url": "https://support.microsoft.com/help/4457140",
     "uuid_x64": [
       "5d75b1e9-f821-4b17-89c6-40d7e6b24ca7",
@@ -67306,8 +67307,8 @@
   },
   "4457143": {
     "date": "2018-09-11",
-    "uuid": "3f52105e-8bb6-4180-ba02-bf0798bb670c",
-    "slug": null,
+    "uuid": "ed90e5c3-ec66-0ee3-39b3-1620091f669e",
+    "slug": "september-11-2018-kb4457143-security-only-update-ed90e5c3-ec66-0ee3-39b3-1620091f669e",
     "url": "https://support.microsoft.com/help/4457143",
     "uuid_x64": [
       "3f52105e-8bb6-4180-ba02-bf0798bb670c",
@@ -67319,8 +67320,8 @@
   },
   "4343900": {
     "date": "2018-08-14",
-    "uuid": "02b97830-9be4-4c16-a8aa-1e795483c644",
-    "slug": null,
+    "uuid": "e6aa2e05-8025-df90-e915-396b9ed863f7",
+    "slug": "august-14-2018-kb4343900-monthly-rollup-e6aa2e05-8025-df90-e915-396b9ed863f7",
     "url": "https://support.microsoft.com/help/4343900",
     "uuid_ia64": [
       "7bcc7c74-61dc-40af-9d21-a7c1493bbb1b"
@@ -67337,8 +67338,8 @@
   },
   "4343901": {
     "date": "2018-08-14",
-    "uuid": "43ad7c48-d794-433d-b5e6-19b6c5f15da1",
-    "slug": null,
+    "uuid": "c4d864fa-7979-d39f-14ed-4602a4e2a517",
+    "slug": "august-14-2018-kb4343901-monthly-rollup-c4d864fa-7979-d39f-14ed-4602a4e2a517",
     "url": "https://support.microsoft.com/help/4343901",
     "uuid_x64": [
       "43ad7c48-d794-433d-b5e6-19b6c5f15da1"
@@ -67346,8 +67347,8 @@
   },
   "4343898": {
     "date": "2018-08-14",
-    "uuid": "69fe7f01-5bc8-4470-8d2c-5a248b306ff2",
-    "slug": null,
+    "uuid": "43f943c3-60ba-fd92-58de-78fd10f0b1e5",
+    "slug": "august-14-2018-kb4343898-monthly-rollup-43f943c3-60ba-fd92-58de-78fd10f0b1e5",
     "url": "https://support.microsoft.com/help/4343898",
     "uuid_x64": [
       "69fe7f01-5bc8-4470-8d2c-5a248b306ff2",
@@ -67359,8 +67360,8 @@
   },
   "4343896": {
     "date": "2018-08-14",
-    "uuid": "783c9942-77a6-4a3f-80b8-3a2aa7a32018",
-    "slug": null,
+    "uuid": "ebcad6fa-3a1e-3ba0-ce5a-16fd3713aa0b",
+    "slug": "august-14-2018-kb4343896-security-only-update-ebcad6fa-3a1e-3ba0-ce5a-16fd3713aa0b",
     "url": "https://support.microsoft.com/help/4343896",
     "uuid_x64": [
       "783c9942-77a6-4a3f-80b8-3a2aa7a32018",
@@ -67372,8 +67373,8 @@
   },
   "4343899": {
     "date": "2018-08-14",
-    "uuid": "244359a9-56fe-4fea-9470-5c43186bcfc1",
-    "slug": null,
+    "uuid": "03891335-4e35-8190-bf98-02f0c1d41131",
+    "slug": "august-14-2018-kb4343899-security-only-update-03891335-4e35-8190-bf98-02f0c1d41131",
     "url": "https://support.microsoft.com/help/4343899",
     "uuid_ia64": [
       "f8dc5b2f-402d-46e3-ad8a-8d5c461a60d6"
@@ -67390,8 +67391,8 @@
   },
   "4343888": {
     "date": "2018-08-14",
-    "uuid": "a66d6492-e84f-418a-84dd-8a5ad6ae0ba5",
-    "slug": null,
+    "uuid": "9ae22063-bd05-2c84-ba21-f98196908c25",
+    "slug": "august-14-2018-kb4343888-security-only-update-9ae22063-bd05-2c84-ba21-f98196908c25",
     "url": "https://support.microsoft.com/help/4343888",
     "uuid_x64": [
       "a66d6492-e84f-418a-84dd-8a5ad6ae0ba5",
@@ -67412,8 +67413,8 @@
   },
   "4338818": {
     "date": "2018-07-10",
-    "uuid": "16da4ae5-5bed-4cc7-92c2-c0c1c6e64cbc",
-    "slug": null,
+    "uuid": "35520adc-d200-5811-e4c8-f51c9477f0ea",
+    "slug": "july-10-2018-kb4338818-monthly-rollup-35520adc-d200-5811-e4c8-f51c9477f0ea",
     "url": "https://support.microsoft.com/help/4338818",
     "uuid_ia64": [
       "31b54fbe-fd4c-44d0-b851-1e437857d511"
@@ -67430,8 +67431,8 @@
   },
   "4338815": {
     "date": "2018-07-10",
-    "uuid": "0e31e9f2-ca11-4937-9a32-8c6f527030e1",
-    "slug": null,
+    "uuid": "78d92a00-049f-c15a-a551-48fb60143b2b",
+    "slug": "july-10-2018-kb4338815-monthly-rollup-78d92a00-049f-c15a-a551-48fb60143b2b",
     "url": "https://support.microsoft.com/help/4338815",
     "uuid_x64": [
       "0e31e9f2-ca11-4937-9a32-8c6f527030e1",
@@ -67443,8 +67444,8 @@
   },
   "4338824": {
     "date": "2018-07-10",
-    "uuid": "007ce1f3-3a12-40ef-8389-322068b780a7",
-    "slug": null,
+    "uuid": "b955e8f0-d090-61b8-a6c8-609df52f0666",
+    "slug": "july-10-2018-kb4338824-security-only-update-b955e8f0-d090-61b8-a6c8-609df52f0666",
     "url": "https://support.microsoft.com/help/4338824",
     "uuid_x64": [
       "007ce1f3-3a12-40ef-8389-322068b780a7",
@@ -67456,8 +67457,8 @@
   },
   "4338823": {
     "date": "2018-07-10",
-    "uuid": "aad98b57-eed4-4a0e-a44a-6ad82f339406",
-    "slug": null,
+    "uuid": "d5d29c9e-4aa5-e63b-bc18-44a7c57ccf09",
+    "slug": "july-10-2018-kb4338823-security-only-update-d5d29c9e-4aa5-e63b-bc18-44a7c57ccf09",
     "url": "https://support.microsoft.com/help/4338823",
     "uuid_ia64": [
       "350c8547-b462-47a7-9150-012b5e59cae5"
@@ -67474,8 +67475,8 @@
   },
   "4338820": {
     "date": "2018-07-10",
-    "uuid": "42ded291-a440-4b4d-9efd-877384896802",
-    "slug": null,
+    "uuid": "18344942-3a44-37e7-0474-ace4b0e98c31",
+    "slug": "july-10-2018-kb4338820-security-only-update-18344942-3a44-37e7-0474-ace4b0e98c31",
     "url": "https://support.microsoft.com/help/4338820",
     "uuid_x64": [
       "42ded291-a440-4b4d-9efd-877384896802",
@@ -67487,8 +67488,8 @@
   },
   "4284826": {
     "date": "2018-06-12",
-    "uuid": "5ff6360f-28a2-43fc-a46c-5da5a980c1a3",
-    "slug": null,
+    "uuid": "df00f61b-cb88-709d-3e75-2049ed87342a",
+    "slug": "june-12-2018-kb4284826-monthly-rollup-df00f61b-cb88-709d-3e75-2049ed87342a",
     "url": "https://support.microsoft.com/help/4284826",
     "uuid_ia64": [
       "debfb1a6-82bf-42c4-98b2-235ab30bad73"
@@ -67505,8 +67506,8 @@
   },
   "4284815": {
     "date": "2018-06-12",
-    "uuid": "4de489b6-6c35-4ca9-8d05-d775712f49bd",
-    "slug": null,
+    "uuid": "62422ea0-ce0a-06d7-b04d-145db105c6aa",
+    "slug": "june-12-2018-kb4284815-monthly-rollup-62422ea0-ce0a-06d7-b04d-145db105c6aa",
     "url": "https://support.microsoft.com/help/4284815",
     "uuid_x64": [
       "4de489b6-6c35-4ca9-8d05-d775712f49bd",
@@ -67518,8 +67519,8 @@
   },
   "4284855": {
     "date": "2018-06-12",
-    "uuid": "bf375710-8a93-403b-a4ce-15063c8aff9a",
-    "slug": null,
+    "uuid": "4f6c1108-426a-968b-4c3f-e7f3367235e1",
+    "slug": "june-12-2018-kb4284855-monthly-rollup-4f6c1108-426a-968b-4c3f-e7f3367235e1",
     "url": "https://support.microsoft.com/help/4284855",
     "uuid_x64": [
       "bf375710-8a93-403b-a4ce-15063c8aff9a"
@@ -67527,8 +67528,8 @@
   },
   "4284867": {
     "date": "2018-06-12",
-    "uuid": "886f5701-c858-4b84-9222-1de1455020c6",
-    "slug": null,
+    "uuid": "27e80b79-bf1b-5ff0-ef81-defdb34b1f6e",
+    "slug": "june-12-2018-kb4284867-security-only-update-27e80b79-bf1b-5ff0-ef81-defdb34b1f6e",
     "url": "https://support.microsoft.com/help/4284867",
     "uuid_ia64": [
       "44e75293-87aa-4492-bc0c-1c7a8cabd0f1"
@@ -67545,8 +67546,8 @@
   },
   "4284846": {
     "date": "2018-06-12",
-    "uuid": "7224573a-6e40-488e-9fc4-b9fe63ac4f30",
-    "slug": null,
+    "uuid": "eaa35a10-12f2-3173-8506-1e2ca153215d",
+    "slug": "june-12-2018-kb4284846-security-only-update-eaa35a10-12f2-3173-8506-1e2ca153215d",
     "url": "https://support.microsoft.com/help/4284846",
     "uuid_x64": [
       "7224573a-6e40-488e-9fc4-b9fe63ac4f30",
@@ -67558,8 +67559,8 @@
   },
   "4284878": {
     "date": "2018-06-12",
-    "uuid": "0a54ebd2-54fe-40f5-9639-b72023b7a808",
-    "slug": null,
+    "uuid": "ffc6b42f-430f-e808-b6d8-c120d27c0560",
+    "slug": "june-12-2018-kb4284878-security-only-update-ffc6b42f-430f-e808-b6d8-c120d27c0560",
     "url": "https://support.microsoft.com/help/4284878",
     "uuid_x64": [
       "0a54ebd2-54fe-40f5-9639-b72023b7a808",
@@ -67571,8 +67572,8 @@
   },
   "4103718": {
     "date": "2018-05-08",
-    "uuid": "3163c327-4557-46b7-bdda-06ecef4a896d",
-    "slug": null,
+    "uuid": "c4c01989-faca-af5f-46f4-2bdc2d0171fd",
+    "slug": "may-8-2018-kb4103718-monthly-rollup-c4c01989-faca-af5f-46f4-2bdc2d0171fd",
     "url": "https://support.microsoft.com/help/4103718",
     "uuid_ia64": [
       "767e7a12-02ed-4525-8a36-8ea304cbbe8e"
@@ -67589,8 +67590,8 @@
   },
   "4103730": {
     "date": "2018-05-08",
-    "uuid": "bfdb9786-0c43-40be-ab19-654fc8d32dd8",
-    "slug": null,
+    "uuid": "8e50cc9c-f568-b496-cdbb-21faeff788e7",
+    "slug": "may-8-2018-kb4103730-monthly-rollup-8e50cc9c-f568-b496-cdbb-21faeff788e7",
     "url": "https://support.microsoft.com/help/4103730",
     "uuid_x64": [
       "bfdb9786-0c43-40be-ab19-654fc8d32dd8"
@@ -67598,8 +67599,8 @@
   },
   "4103725": {
     "date": "2018-05-08",
-    "uuid": "a572b0e6-5292-4446-98aa-f34033f41131",
-    "slug": null,
+    "uuid": "d21414d7-5e16-0760-3f93-b58f57850d4a",
+    "slug": "may-8-2018-kb4103725-monthly-rollup-d21414d7-5e16-0760-3f93-b58f57850d4a",
     "url": "https://support.microsoft.com/help/4103725",
     "uuid_x64": [
       "a572b0e6-5292-4446-98aa-f34033f41131",
@@ -67611,8 +67612,8 @@
   },
   "4103726": {
     "date": "2018-05-08",
-    "uuid": "a7aeeaa3-5971-4250-852a-cce0d132b757",
-    "slug": null,
+    "uuid": "9911f498-3678-d5ec-7201-b4d415e265b4",
+    "slug": "may-8-2018-kb4103726-security-only-update-9911f498-3678-d5ec-7201-b4d415e265b4",
     "url": "https://support.microsoft.com/help/4103726",
     "uuid_x64": [
       "a7aeeaa3-5971-4250-852a-cce0d132b757",
@@ -67624,8 +67625,8 @@
   },
   "4103712": {
     "date": "2018-05-08",
-    "uuid": "37b5b334-c8cc-4a13-b84c-48e1bea48d6b",
-    "slug": null,
+    "uuid": "27a28552-6c7a-1296-8be3-1e3f889f5c19",
+    "slug": "may-8-2018-kb4103712-security-only-update-27a28552-6c7a-1296-8be3-1e3f889f5c19",
     "url": "https://support.microsoft.com/help/4103712",
     "uuid_ia64": [
       "83a7090f-3e70-4edb-b2af-18ee3c8c8539"
@@ -67642,8 +67643,8 @@
   },
   "4103715": {
     "date": "2018-05-08",
-    "uuid": "196f3a64-83fb-4123-a71b-3e7aa0534b4a",
-    "slug": null,
+    "uuid": "cd0ddc26-e1ea-3c7a-e8a1-8f8e3b379177",
+    "slug": "may-8-2018-kb4103715-security-only-update-cd0ddc26-e1ea-3c7a-e8a1-8f8e3b379177",
     "url": "https://support.microsoft.com/help/4103715",
     "uuid_x64": [
       "196f3a64-83fb-4123-a71b-3e7aa0534b4a",
@@ -67654,9 +67655,9 @@
     ]
   },
   "4093118": {
-    "date": "2018-04-23",
-    "uuid": "3ca74ab7-d2bf-47aa-905f-108760444ef5",
-    "slug": null,
+    "date": "2018-04-10",
+    "uuid": "12820398-c42d-c019-efc6-2db1e5204a54",
+    "slug": "april-10-2018-kb4093118-monthly-rollup-12820398-c42d-c019-efc6-2db1e5204a54",
     "url": "https://support.microsoft.com/help/4093118",
     "uuid_ia64": [
       "fdde29dd-bb50-4794-92da-51f56f942a0c"
@@ -67673,8 +67674,8 @@
   },
   "4093114": {
     "date": "2018-04-10",
-    "uuid": "6a415d53-84b6-4f30-8017-0c85814cac24",
-    "slug": null,
+    "uuid": "cf8d5c65-5f6c-9c8c-e8a7-c248d9ccfda7",
+    "slug": "april-10-2018-kb4093114-monthly-rollup-cf8d5c65-5f6c-9c8c-e8a7-c248d9ccfda7",
     "url": "https://support.microsoft.com/help/4093114",
     "uuid_x64": [
       "6a415d53-84b6-4f30-8017-0c85814cac24",
@@ -67686,8 +67687,8 @@
   },
   "4093123": {
     "date": "2018-04-10",
-    "uuid": "8f0a0b6c-3e41-41ef-be72-792b907c4798",
-    "slug": null,
+    "uuid": "d6aa6de0-8790-478b-b60b-4c918b90cba9",
+    "slug": "april-10-2018-kb4093123-monthly-rollup-d6aa6de0-8790-478b-b60b-4c918b90cba9",
     "url": "https://support.microsoft.com/help/4093123",
     "uuid_x64": [
       "8f0a0b6c-3e41-41ef-be72-792b907c4798"
@@ -67695,8 +67696,8 @@
   },
   "4093108": {
     "date": "2018-04-10",
-    "uuid": "1d1cb9c6-7ef7-4e83-9f52-95e1d0ef54bb",
-    "slug": null,
+    "uuid": "e000e5d8-f5f7-947e-3a2f-a8b9f56acdb9",
+    "slug": "april-10-2018-kb4093108-security-only-update-e000e5d8-f5f7-947e-3a2f-a8b9f56acdb9",
     "url": "https://support.microsoft.com/help/4093108",
     "uuid_ia64": [
       "ddf70c2c-fdf0-4bc4-832a-b4bdd9a9bd5a"
@@ -67713,8 +67714,8 @@
   },
   "4093115": {
     "date": "2018-04-10",
-    "uuid": "33be9fcf-aef5-44fd-8164-e6b8baa88549",
-    "slug": null,
+    "uuid": "0496ecdd-dee4-3c23-5ee2-9fc2ece288ab",
+    "slug": "april-10-2018-kb4093115-security-only-update-0496ecdd-dee4-3c23-5ee2-9fc2ece288ab",
     "url": "https://support.microsoft.com/help/4093115",
     "uuid_x64": [
       "33be9fcf-aef5-44fd-8164-e6b8baa88549",
@@ -67726,8 +67727,8 @@
   },
   "4093122": {
     "date": "2018-04-10",
-    "uuid": "7b6c7ed3-bab7-4d73-ad38-cfcdaab846e5",
-    "slug": null,
+    "uuid": "a5372bc2-7150-dfc8-6a35-4ff2021c5bc2",
+    "slug": "april-10-2018-kb4093122-security-only-update-a5372bc2-7150-dfc8-6a35-4ff2021c5bc2",
     "url": "https://support.microsoft.com/help/4093122",
     "uuid_x64": [
       "7b6c7ed3-bab7-4d73-ad38-cfcdaab846e5",
@@ -67738,9 +67739,9 @@
     ]
   },
   "4088875": {
-    "date": "2018-04-04",
-    "uuid": "03df6731-e0a6-4917-9da3-161a0b7f6b09",
-    "slug": null,
+    "date": "2018-03-13",
+    "uuid": "f8794140-a3c7-9cd9-c100-919f2ed51d19",
+    "slug": "march-13-2018-kb4088875-monthly-rollup-f8794140-a3c7-9cd9-c100-919f2ed51d19",
     "url": "https://support.microsoft.com/help/4088875",
     "uuid_ia64": [
       "fe688560-7ebb-4b47-96fd-679a3791e8cb"
@@ -67757,8 +67758,8 @@
   },
   "4088877": {
     "date": "2018-03-13",
-    "uuid": "4909411a-0ed6-4761-bdf8-9be2ff71909a",
-    "slug": null,
+    "uuid": "3880b13a-adb1-98c9-bb8f-7c7aeb2e20d1",
+    "slug": "march-13-2018-kb4088877-monthly-rollup-3880b13a-adb1-98c9-bb8f-7c7aeb2e20d1",
     "url": "https://support.microsoft.com/help/4088877",
     "uuid_x64": [
       "4909411a-0ed6-4761-bdf8-9be2ff71909a"
@@ -67766,8 +67767,8 @@
   },
   "4088876": {
     "date": "2018-03-13",
-    "uuid": "92d26bbb-8afd-4d9f-b865-81b26326e538",
-    "slug": null,
+    "uuid": "19e5bb94-34b7-6d4c-02b9-309fa23fe464",
+    "slug": "march-13-2018-kb4088876-monthly-rollup-19e5bb94-34b7-6d4c-02b9-309fa23fe464",
     "url": "https://support.microsoft.com/help/4088876",
     "uuid_x64": [
       "92d26bbb-8afd-4d9f-b865-81b26326e538",
@@ -67778,9 +67779,9 @@
     ]
   },
   "4088878": {
-    "date": "2018-04-04",
-    "uuid": "3eccb222-8147-418c-b824-32e3963b52c1",
-    "slug": null,
+    "date": "2018-03-13",
+    "uuid": "110d3a09-810a-c447-72a7-d52c561364cd",
+    "slug": "march-13-2018-kb4088878-security-only-update-110d3a09-810a-c447-72a7-d52c561364cd",
     "url": "https://support.microsoft.com/help/4088878",
     "uuid_ia64": [
       "54e97a4a-39f4-4bb4-bec4-c20626c69b4f"
@@ -67797,8 +67798,8 @@
   },
   "4088880": {
     "date": "2018-03-13",
-    "uuid": "289ecc78-2b4d-450f-9497-0eb70a22c752",
-    "slug": null,
+    "uuid": "ee14ed12-5166-9fcb-f74f-02aa027846cf",
+    "slug": "march-13-2018-kb4088880-security-only-update-ee14ed12-5166-9fcb-f74f-02aa027846cf",
     "url": "https://support.microsoft.com/help/4088880",
     "uuid_x64": [
       "289ecc78-2b4d-450f-9497-0eb70a22c752",
@@ -67810,8 +67811,8 @@
   },
   "4088879": {
     "date": "2018-03-13",
-    "uuid": "913c1d08-eb63-4b74-aeff-a476d1fbaa2c",
-    "slug": null,
+    "uuid": "06a593bc-9e5d-95fd-a4d4-99883850434f",
+    "slug": "march-13-2018-kb4088879-security-only-update-06a593bc-9e5d-95fd-a4d4-99883850434f",
     "url": "https://support.microsoft.com/help/4088879",
     "uuid_x64": [
       "913c1d08-eb63-4b74-aeff-a476d1fbaa2c",
@@ -67823,8 +67824,8 @@
   },
   "4074598": {
     "date": "2018-02-13",
-    "uuid": "73d175ea-2483-46d4-a8e3-1832178eb474",
-    "slug": null,
+    "uuid": "71d8cade-66ea-9646-8cf4-bad3d09a2cd6",
+    "slug": "february-13-2018-kb4074598-monthly-rollup-71d8cade-66ea-9646-8cf4-bad3d09a2cd6",
     "url": "https://support.microsoft.com/help/4074598",
     "uuid_ia64": [
       "99136feb-acc1-4646-b69e-209d8b38316d"
@@ -67841,8 +67842,8 @@
   },
   "4074594": {
     "date": "2018-02-13",
-    "uuid": "26229d10-fdb8-427e-8d0e-bd8755cd95b8",
-    "slug": null,
+    "uuid": "82c790ee-c655-41aa-b2f9-3925969ff81d",
+    "slug": "february-13-2018-kb4074594-monthly-rollup-82c790ee-c655-41aa-b2f9-3925969ff81d",
     "url": "https://support.microsoft.com/help/4074594",
     "uuid_x64": [
       "26229d10-fdb8-427e-8d0e-bd8755cd95b8",
@@ -67854,8 +67855,8 @@
   },
   "4074593": {
     "date": "2018-02-13",
-    "uuid": "d185f3fd-f31e-4a15-80b3-56962a3536a7",
-    "slug": null,
+    "uuid": "eb714558-3493-4cd2-2b14-2741eee39dac",
+    "slug": "february-13-2018-kb4074593-monthly-rollup-eb714558-3493-4cd2-2b14-2741eee39dac",
     "url": "https://support.microsoft.com/help/4074593",
     "uuid_x64": [
       "d185f3fd-f31e-4a15-80b3-56962a3536a7"
@@ -67863,8 +67864,8 @@
   },
   "4074589": {
     "date": "2018-02-13",
-    "uuid": "0f25d490-4286-470c-8d1d-6a9ad4106b42",
-    "slug": null,
+    "uuid": "b8523747-a604-c455-7608-de4456d2ff79",
+    "slug": "february-13-2018-kb4074589-security-only-update-b8523747-a604-c455-7608-de4456d2ff79",
     "url": "https://support.microsoft.com/help/4074589",
     "uuid_x64": [
       "0f25d490-4286-470c-8d1d-6a9ad4106b42",
@@ -67876,8 +67877,8 @@
   },
   "4074597": {
     "date": "2018-02-13",
-    "uuid": "ef515c36-d5d5-4d6d-8413-fdced1c51834",
-    "slug": null,
+    "uuid": "3d439a22-f6bc-8ac3-29b6-2514f6a77612",
+    "slug": "february-13-2018-kb4074597-security-only-update-3d439a22-f6bc-8ac3-29b6-2514f6a77612",
     "url": "https://support.microsoft.com/help/4074597",
     "uuid_x64": [
       "ef515c36-d5d5-4d6d-8413-fdced1c51834",
@@ -67889,8 +67890,8 @@
   },
   "4074587": {
     "date": "2018-02-13",
-    "uuid": "038b7343-567a-489c-9a7b-99359061b585",
-    "slug": null,
+    "uuid": "438afe50-1cd6-53e4-5a2e-e79970bbf96d",
+    "slug": "february-13-2018-kb4074587-security-only-update-438afe50-1cd6-53e4-5a2e-e79970bbf96d",
     "url": "https://support.microsoft.com/help/4074587",
     "uuid_ia64": [
       "4301df02-71e1-42bc-8c03-4cc5bdb33240"
@@ -67907,8 +67908,8 @@
   },
   "4056895": {
     "date": "2018-01-08",
-    "uuid": "ab32a195-6e1c-4ae0-867f-ed2aa90dd8f4",
-    "slug": null,
+    "uuid": "ad1e663f-a58c-07f9-6df2-976e8cd3b886",
+    "slug": "january-8-2018-kb4056895-monthly-rollup-ad1e663f-a58c-07f9-6df2-976e8cd3b886",
     "url": "https://support.microsoft.com/help/4056895",
     "uuid_x64": [
       "ab32a195-6e1c-4ae0-867f-ed2aa90dd8f4",
@@ -67920,8 +67921,8 @@
   },
   "4056894": {
     "date": "2018-01-04",
-    "uuid": "5e4aabe7-3a8e-41ef-9286-0fbd1e2105ca",
-    "slug": null,
+    "uuid": "7166e66c-4d9f-181e-ab06-1ae40da277c8",
+    "slug": "january-4-2018-kb4056894-monthly-rollup-7166e66c-4d9f-181e-ab06-1ae40da277c8",
     "url": "https://support.microsoft.com/help/4056894",
     "uuid_ia64": [
       "a7b68781-b556-4396-9696-5e4ea01ee8b1"
@@ -67938,17 +67939,17 @@
   },
   "4056896": {
     "date": "2018-01-04",
-    "uuid": "e982084e-ddb4-40d9-99d8-dc57310e4d6d",
-    "slug": null,
+    "uuid": "7dee638e-4e7c-a8f0-c781-7e3196eda52d",
+    "slug": "january-4-2018-kb4056896-monthly-rollup-7dee638e-4e7c-a8f0-c781-7e3196eda52d",
     "url": "https://support.microsoft.com/help/4056896",
     "uuid_x64": [
       "e982084e-ddb4-40d9-99d8-dc57310e4d6d"
     ]
   },
   "4056898": {
-    "date": "2018-01-05",
-    "uuid": "29159163-0da5-456d-92a5-9bd853a401ae",
-    "slug": null,
+    "date": "2018-01-03",
+    "uuid": "0a2fbded-82da-7624-0d96-6ec10e133aba",
+    "slug": "january-3-2018-kb4056898-security-only-update-0a2fbded-82da-7624-0d96-6ec10e133aba",
     "url": "https://support.microsoft.com/help/4056898",
     "uuid_x64": [
       "29159163-0da5-456d-92a5-9bd853a401ae",
@@ -67960,8 +67961,8 @@
   },
   "4056899": {
     "date": "2018-01-03",
-    "uuid": "022a0fde-5645-4e2f-bcd8-76afad8c885f",
-    "slug": null,
+    "uuid": "d0f39871-f6d6-f0cd-ea88-4e0fef0eaa79",
+    "slug": "january-3-2018-kb4056899-security-only-update-d0f39871-f6d6-f0cd-ea88-4e0fef0eaa79",
     "url": "https://support.microsoft.com/help/4056899",
     "uuid_x64": [
       "022a0fde-5645-4e2f-bcd8-76afad8c885f",
@@ -67973,8 +67974,8 @@
   },
   "4056897": {
     "date": "2018-01-03",
-    "uuid": "7fa63c17-1ec4-44d9-816a-db4df3fc87bb",
-    "slug": null,
+    "uuid": "8ec87ed8-1542-21dc-1da8-712a25df13f9",
+    "slug": "january-3-2018-kb4056897-security-only-update-8ec87ed8-1542-21dc-1da8-712a25df13f9",
     "url": "https://support.microsoft.com/help/4056897",
     "uuid_ia64": [
       "8440894a-9832-495d-935e-a3b1f29a0e41"
@@ -68000,8 +68001,8 @@
   },
   "4054518": {
     "date": "2017-12-12",
-    "uuid": "09064e30-6f3e-4c99-8d09-fbc2ba06b436",
-    "slug": null,
+    "uuid": "4d773685-bce7-1129-3c95-165f1d1cdba2",
+    "slug": "december-12-2017-kb4054518-monthly-rollup-4d773685-bce7-1129-3c95-165f1d1cdba2",
     "url": "https://support.microsoft.com/help/4054518",
     "uuid_ia64": [
       "49e264c5-dc97-43b7-a0be-27dd225fd73d"
@@ -68018,8 +68019,8 @@
   },
   "4054519": {
     "date": "2017-12-12",
-    "uuid": "10576cc7-324e-4c94-bc60-b1867d356e84",
-    "slug": null,
+    "uuid": "21ca0c64-eb14-5aca-2b24-ab478d348c80",
+    "slug": "december-12-2017-kb4054519-monthly-rollup-21ca0c64-eb14-5aca-2b24-ab478d348c80",
     "url": "https://support.microsoft.com/help/4054519",
     "uuid_x64": [
       "10576cc7-324e-4c94-bc60-b1867d356e84",
@@ -68031,8 +68032,8 @@
   },
   "4054520": {
     "date": "2017-12-12",
-    "uuid": "e835c889-2c59-4dd3-bba4-eb09082f48f9",
-    "slug": null,
+    "uuid": "46544fad-c64e-b616-5d8b-f68f92505c14",
+    "slug": "december-12-2017-kb4054520-monthly-rollup-46544fad-c64e-b616-5d8b-f68f92505c14",
     "url": "https://support.microsoft.com/help/4054520",
     "uuid_x64": [
       "e835c889-2c59-4dd3-bba4-eb09082f48f9"
@@ -68053,8 +68054,8 @@
   },
   "4054521": {
     "date": "2017-12-12",
-    "uuid": "bf1d654e-2850-4fb0-8e94-1e6fd7583b9b",
-    "slug": null,
+    "uuid": "fc6d25f8-960d-b669-4dd4-c8adf3063fc5",
+    "slug": "december-12-2017-kb4054521-security-only-update-fc6d25f8-960d-b669-4dd4-c8adf3063fc5",
     "url": "https://support.microsoft.com/help/4054521",
     "uuid_ia64": [
       "3d4b0922-2d82-4c12-a149-984811a5091e"
@@ -68071,8 +68072,8 @@
   },
   "4054522": {
     "date": "2017-12-12",
-    "uuid": "89bb3c1a-4825-4ae3-a42f-ad0ae8c86c1a",
-    "slug": null,
+    "uuid": "d318847d-f3bb-13cc-1cf3-dc0772965746",
+    "slug": "december-12-2017-kb4054522-security-only-update-d318847d-f3bb-13cc-1cf3-dc0772965746",
     "url": "https://support.microsoft.com/help/4054522",
     "uuid_x64": [
       "89bb3c1a-4825-4ae3-a42f-ad0ae8c86c1a",
@@ -68093,8 +68094,8 @@
   },
   "4048957": {
     "date": "2017-11-14",
-    "uuid": "3debdb8c-dd1d-425a-a4dd-c7a7930a058c",
-    "slug": null,
+    "uuid": "b4733000-2fec-1f83-9329-2a6e6698836d",
+    "slug": "november-14-2017-kb4048957-monthly-rollup-b4733000-2fec-1f83-9329-2a6e6698836d",
     "url": "https://support.microsoft.com/help/4048957",
     "uuid_ia64": [
       "43554941-6856-4f1a-8dbb-24bc9fc69c99"
@@ -68110,8 +68111,8 @@
   },
   "4048959": {
     "date": "2017-11-14",
-    "uuid": "43ce8a4a-e7a3-4275-b39e-78bc9a713cdb",
-    "slug": null,
+    "uuid": "05fd8636-db14-7742-cad2-5406fc2b9215",
+    "slug": "november-14-2017-kb4048959-monthly-rollup-05fd8636-db14-7742-cad2-5406fc2b9215",
     "url": "https://support.microsoft.com/help/4048959",
     "uuid_x64": [
       "43ce8a4a-e7a3-4275-b39e-78bc9a713cdb"
@@ -68119,8 +68120,8 @@
   },
   "4048958": {
     "date": "2017-11-14",
-    "uuid": "1b88c6f3-9c2f-47df-acae-b9787b02e0bf",
-    "slug": null,
+    "uuid": "a5586a09-5ef4-61cf-dd40-0353d0c17b9f",
+    "slug": "november-14-2017-kb4048958-monthly-rollup-a5586a09-5ef4-61cf-dd40-0353d0c17b9f",
     "url": "https://support.microsoft.com/help/4048958",
     "uuid_x64": [
       "1b88c6f3-9c2f-47df-acae-b9787b02e0bf",
@@ -68132,8 +68133,8 @@
   },
   "4048960": {
     "date": "2017-11-14",
-    "uuid": "0e39ae66-e833-4115-84bb-3e1abfdbdaa0",
-    "slug": null,
+    "uuid": "0dfe75b9-3ae2-83ff-975d-b1730baa8287",
+    "slug": "november-14-2017-kb4048960-security-only-update-0dfe75b9-3ae2-83ff-975d-b1730baa8287",
     "url": "https://support.microsoft.com/help/4048960",
     "uuid_ia64": [
       "ed668542-7b31-4088-84ae-13a65e210771"
@@ -68150,8 +68151,8 @@
   },
   "4048962": {
     "date": "2017-11-14",
-    "uuid": "3d6d8f7f-b82b-46d1-b2e5-af447c8abe31",
-    "slug": null,
+    "uuid": "fc983d74-e227-0859-ff76-09113dd7c1fb",
+    "slug": "november-14-2017-kb4048962-security-only-update-fc983d74-e227-0859-ff76-09113dd7c1fb",
     "url": "https://support.microsoft.com/help/4048962",
     "uuid_x64": [
       "3d6d8f7f-b82b-46d1-b2e5-af447c8abe31",
@@ -68163,8 +68164,8 @@
   },
   "4048961": {
     "date": "2017-11-14",
-    "uuid": "385862b6-9fab-4263-bd3c-ec04702df06d",
-    "slug": null,
+    "uuid": "22d7f267-353c-71ec-7c5e-ba84f7991579",
+    "slug": "november-14-2017-kb4048961-security-only-update-22d7f267-353c-71ec-7c5e-ba84f7991579",
     "url": "https://support.microsoft.com/help/4048961",
     "uuid_x64": [
       "385862b6-9fab-4263-bd3c-ec04702df06d",
@@ -68198,8 +68199,8 @@
   },
   "4041693": {
     "date": "2017-10-10",
-    "uuid": "24f6d5d9-fb6c-4c6e-99ab-c19d364f0658",
-    "slug": null,
+    "uuid": "6717a9b6-c79e-2dd6-ad3e-1bf6e8f6dd9c",
+    "slug": "october-10-2017-kb4041693-monthly-rollup-6717a9b6-c79e-2dd6-ad3e-1bf6e8f6dd9c",
     "url": "https://support.microsoft.com/help/4041693",
     "uuid_x64": [
       "24f6d5d9-fb6c-4c6e-99ab-c19d364f0658",
@@ -68211,8 +68212,8 @@
   },
   "4041681": {
     "date": "2017-10-10",
-    "uuid": "0677dabd-e4c9-4b96-8f3f-45ffea76fc89",
-    "slug": null,
+    "uuid": "da21109d-0556-614c-b608-e2985d5e4533",
+    "slug": "october-10-2017-kb4041681-monthly-rollup-da21109d-0556-614c-b608-e2985d5e4533",
     "url": "https://support.microsoft.com/help/4041681",
     "uuid_ia64": [
       "8a5d785f-c5d4-4080-8680-644c4204b67b"
@@ -68229,8 +68230,8 @@
   },
   "4041690": {
     "date": "2017-10-10",
-    "uuid": "65dc9330-a1b4-4340-9360-c74ac5e365b3",
-    "slug": null,
+    "uuid": "73b53593-7bb0-8391-267f-9f8c9d4e93da",
+    "slug": "october-10-2017-kb4041690-monthly-rollup-73b53593-7bb0-8391-267f-9f8c9d4e93da",
     "url": "https://support.microsoft.com/help/4041690",
     "uuid_x64": [
       "65dc9330-a1b4-4340-9360-c74ac5e365b3"
@@ -68238,8 +68239,8 @@
   },
   "4041687": {
     "date": "2017-10-10",
-    "uuid": "92b0c4d3-a90b-4879-ba50-5542e1183baf",
-    "slug": null,
+    "uuid": "4077a8fa-0bbd-9d3e-7842-e2919ccdf87b",
+    "slug": "october-10-2017-kb4041687-security-only-update-4077a8fa-0bbd-9d3e-7842-e2919ccdf87b",
     "url": "https://support.microsoft.com/help/4041687",
     "uuid_x64": [
       "92b0c4d3-a90b-4879-ba50-5542e1183baf",
@@ -68251,8 +68252,8 @@
   },
   "4041678": {
     "date": "2017-10-10",
-    "uuid": "abc11d4b-adbb-47e6-af90-b9864891d46c",
-    "slug": null,
+    "uuid": "b524fbbe-b986-81bb-7680-897ebecffa65",
+    "slug": "october-10-2017-kb4041678-security-only-update-b524fbbe-b986-81bb-7680-897ebecffa65",
     "url": "https://support.microsoft.com/help/4041678",
     "uuid_ia64": [
       "45ea4c02-1f47-4865-a9a8-e3e12a123abd"
@@ -68269,8 +68270,8 @@
   },
   "4041679": {
     "date": "2017-10-10",
-    "uuid": "4340967a-c8b8-4200-92b4-aea2b1235e6d",
-    "slug": null,
+    "uuid": "21f93c8a-d75d-e8e9-6863-799620c70c1d",
+    "slug": "october-10-2017-kb4041679-security-only-update-21f93c8a-d75d-e8e9-6863-799620c70c1d",
     "url": "https://support.microsoft.com/help/4041679",
     "uuid_x64": [
       "4340967a-c8b8-4200-92b4-aea2b1235e6d",
@@ -68282,8 +68283,8 @@
   },
   "4038777": {
     "date": "2017-09-12",
-    "uuid": "48889f52-d0fa-48db-b44a-2b65dea657cb",
-    "slug": null,
+    "uuid": "e28eff30-bbf5-0d7b-12f0-4bda3ce851dd",
+    "slug": "september-12-2017-kb4038777-monthly-rollup-e28eff30-bbf5-0d7b-12f0-4bda3ce851dd",
     "url": "https://support.microsoft.com/help/4038777",
     "uuid_ia64": [
       "8da43910-b87b-462e-9749-fa0d632fecfa"
@@ -68300,8 +68301,8 @@
   },
   "4038792": {
     "date": "2017-09-12",
-    "uuid": "786a3f74-0243-4482-9206-6f8c72c3c4c7",
-    "slug": null,
+    "uuid": "252e321c-4a69-aa73-f1d8-7fc7f181a012",
+    "slug": "september-12-2017-kb4038792-os-build-monthly-rollup-252e321c-4a69-aa73-f1d8-7fc7f181a012",
     "url": "https://support.microsoft.com/help/4038792",
     "uuid_x64": [
       "786a3f74-0243-4482-9206-6f8c72c3c4c7",
@@ -68313,8 +68314,8 @@
   },
   "4038799": {
     "date": "2017-09-12",
-    "uuid": "06b6a245-da33-48e9-b093-542b88e5339e",
-    "slug": null,
+    "uuid": "ad5c9ea5-cc8a-5965-5740-24cd9f454e7d",
+    "slug": "september-12-2017-kb4038799-monthly-rollup-ad5c9ea5-cc8a-5965-5740-24cd9f454e7d",
     "url": "https://support.microsoft.com/help/4038799",
     "uuid_x64": [
       "06b6a245-da33-48e9-b093-542b88e5339e"
@@ -68322,8 +68323,8 @@
   },
   "4038786": {
     "date": "2017-09-12",
-    "uuid": "6c356cec-ee0d-458a-9561-daba4b9d324a",
-    "slug": null,
+    "uuid": "f0e43d2e-6c66-f154-5c85-374c96c99245",
+    "slug": "september-12-2017-kb4038786-security-only-update-f0e43d2e-6c66-f154-5c85-374c96c99245",
     "url": "https://support.microsoft.com/help/4038786",
     "uuid_x64": [
       "6c356cec-ee0d-458a-9561-daba4b9d324a",
@@ -68335,8 +68336,8 @@
   },
   "4038793": {
     "date": "2017-09-12",
-    "uuid": "8c3d7238-564c-4ed3-ae6f-e3d9881f6f5f",
-    "slug": null,
+    "uuid": "8cc7cba6-b55f-7e5b-dc24-9c2d3ad7fdf9",
+    "slug": "september-12-2017-kb4038793-security-only-update-8cc7cba6-b55f-7e5b-dc24-9c2d3ad7fdf9",
     "url": "https://support.microsoft.com/help/4038793",
     "uuid_x64": [
       "8c3d7238-564c-4ed3-ae6f-e3d9881f6f5f",
@@ -68348,8 +68349,8 @@
   },
   "4038779": {
     "date": "2017-09-12",
-    "uuid": "1070c9d0-e91b-4bc4-b7b9-a64dd8e76951",
-    "slug": null,
+    "uuid": "32908a75-37ae-a55b-f09d-407d96509c1a",
+    "slug": "september-12-2017-kb4038779-security-only-update-32908a75-37ae-a55b-f09d-407d96509c1a",
     "url": "https://support.microsoft.com/help/4038779",
     "uuid_ia64": [
       "bb0be51a-f352-4d5f-b522-7d85d6e18585"
@@ -68366,8 +68367,8 @@
   },
   "4034665": {
     "date": "2017-08-08",
-    "uuid": "6edb95df-5872-4c2f-b5aa-e25dab4623f6",
-    "slug": null,
+    "uuid": "13bac813-a1d8-46de-3614-e68c96e1c398",
+    "slug": "august-8-2017-kb4034665-monthly-rollup-13bac813-a1d8-46de-3614-e68c96e1c398",
     "url": "https://support.microsoft.com/help/4034665",
     "uuid_x64": [
       "6edb95df-5872-4c2f-b5aa-e25dab4623f6"
@@ -68375,8 +68376,8 @@
   },
   "4034664": {
     "date": "2017-08-08",
-    "uuid": "0a4c227c-d20d-4595-9edc-170c42fcd3e0",
-    "slug": null,
+    "uuid": "c13c67ca-6ab3-b517-66f5-e4af15859039",
+    "slug": "august-8-2017-kb4034664-monthly-rollup-c13c67ca-6ab3-b517-66f5-e4af15859039",
     "url": "https://support.microsoft.com/help/4034664",
     "uuid_ia64": [
       "ecf6ef87-0a31-477f-8305-678365a17921"
@@ -68393,8 +68394,8 @@
   },
   "4034681": {
     "date": "2017-08-08",
-    "uuid": "ac39e120-4b96-48dd-864a-7aee00cdf451",
-    "slug": null,
+    "uuid": "5b72becf-fe85-aad8-495c-a3d67264f6a7",
+    "slug": "august-8-2017-kb4034681-monthly-rollup-5b72becf-fe85-aad8-495c-a3d67264f6a7",
     "url": "https://support.microsoft.com/help/4034681",
     "uuid_x64": [
       "ac39e120-4b96-48dd-864a-7aee00cdf451",
@@ -68406,8 +68407,8 @@
   },
   "4034666": {
     "date": "2017-08-08",
-    "uuid": "f6e67985-a3e0-4720-9bbc-f034fba9ffee",
-    "slug": null,
+    "uuid": "f5dce16c-4d70-5fad-81ff-3905c249c5c7",
+    "slug": "august-8-2017-kb4034666-security-only-update-f5dce16c-4d70-5fad-81ff-3905c249c5c7",
     "url": "https://support.microsoft.com/help/4034666",
     "uuid_x64": [
       "f6e67985-a3e0-4720-9bbc-f034fba9ffee"
@@ -68418,8 +68419,8 @@
   },
   "4034679": {
     "date": "2017-08-08",
-    "uuid": "07571deb-76fc-463b-9282-db65963e6fe4",
-    "slug": null,
+    "uuid": "73fecc38-4fee-f2a9-bf3b-bdc9881f5ae1",
+    "slug": "august-8-2017-kb4034679-security-only-update-73fecc38-4fee-f2a9-bf3b-bdc9881f5ae1",
     "url": "https://support.microsoft.com/help/4034679",
     "uuid_ia64": [
       "f9a211eb-8cfb-4132-b9c5-5f9e0cbb92e4"
@@ -68436,8 +68437,8 @@
   },
   "4034672": {
     "date": "2017-08-08",
-    "uuid": "1d84c38c-d2dd-4ad8-acd7-19d9391de17f",
-    "slug": null,
+    "uuid": "4b45e236-aaa4-d596-f02d-de67c76559e3",
+    "slug": "august-8-2017-kb4034672-security-only-update-4b45e236-aaa4-d596-f02d-de67c76559e3",
     "url": "https://support.microsoft.com/help/4034672",
     "uuid_x64": [
       "1d84c38c-d2dd-4ad8-acd7-19d9391de17f",
@@ -68533,8 +68534,8 @@
   },
   "4022726": {
     "date": "2017-06-13",
-    "uuid": "488ad51b-afca-46b9-b0de-bdbb4f56672f",
-    "slug": null,
+    "uuid": "e8126634-90c3-ecf1-cbb3-1e5d161a0c6e",
+    "slug": "june-13-2017-kb4022726-monthly-rollup-e8126634-90c3-ecf1-cbb3-1e5d161a0c6e",
     "url": "https://support.microsoft.com/help/4022726",
     "uuid_x64": [
       "488ad51b-afca-46b9-b0de-bdbb4f56672f",
@@ -68546,8 +68547,8 @@
   },
   "4022719": {
     "date": "2017-06-13",
-    "uuid": "4228ca7b-bf66-41f4-89bf-ac4c07c24cf7",
-    "slug": null,
+    "uuid": "d394c261-ab5f-7de7-cf86-5e41d75641fd",
+    "slug": "june-13-2017-kb4022719-monthly-rollup-d394c261-ab5f-7de7-cf86-5e41d75641fd",
     "url": "https://support.microsoft.com/help/4022719",
     "uuid_ia64": [
       "9f4a47b1-840e-434a-a0cb-60382ed18d48"
@@ -68564,8 +68565,8 @@
   },
   "4022724": {
     "date": "2017-06-13",
-    "uuid": "bec2eb70-559f-46fb-bfcc-2511cc2ae8cb",
-    "slug": null,
+    "uuid": "b4c131ce-fe18-3b32-5214-1cddc3474b53",
+    "slug": "june-13-2017-kb4022724-monthly-rollup-b4c131ce-fe18-3b32-5214-1cddc3474b53",
     "url": "https://support.microsoft.com/help/4022724",
     "uuid_x64": [
       "bec2eb70-559f-46fb-bfcc-2511cc2ae8cb"
@@ -68573,8 +68574,8 @@
   },
   "4022717": {
     "date": "2017-06-13",
-    "uuid": "1d805e7c-215a-4c96-8b39-3829bd2e02d0",
-    "slug": null,
+    "uuid": "4588827a-7f5c-901f-c853-7c78aeb1f551",
+    "slug": "june-13-2017-kb4022717-security-only-update-4588827a-7f5c-901f-c853-7c78aeb1f551",
     "url": "https://support.microsoft.com/help/4022717",
     "uuid_x64": [
       "1d805e7c-215a-4c96-8b39-3829bd2e02d0",
@@ -68586,8 +68587,8 @@
   },
   "4022718": {
     "date": "2017-06-13",
-    "uuid": "5cc34e54-998c-4120-ba8a-d528309738f8",
-    "slug": null,
+    "uuid": "d500cd96-5e41-e53d-ae7b-f1ba3e924181",
+    "slug": "june-13-2017-kb4022718-security-only-update-d500cd96-5e41-e53d-ae7b-f1ba3e924181",
     "url": "https://support.microsoft.com/help/4022718",
     "uuid_x64": [
       "5cc34e54-998c-4120-ba8a-d528309738f8",
@@ -68599,8 +68600,8 @@
   },
   "4022722": {
     "date": "2017-06-13",
-    "uuid": "4182f860-3205-4b8d-bf9d-4b0b93f34adc",
-    "slug": null,
+    "uuid": "7b41cb5e-ad39-1459-0f64-045d5796fea8",
+    "slug": "june-13-2017-kb4022722-security-only-update-7b41cb5e-ad39-1459-0f64-045d5796fea8",
     "url": "https://support.microsoft.com/help/4022722",
     "uuid_ia64": [
       "657cd92e-a4a3-4319-a954-52bedeef4cfc"
@@ -68616,9 +68617,9 @@
     ]
   },
   "4019264": {
-    "date": "2017-05-30",
-    "uuid": "ba28d490-3bda-41f7-8a27-a27b80b59829",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "c265ae97-6ca3-64b3-6a15-2b7c9a2d0970",
+    "slug": "may-9-2017-kb4019264-monthly-rollup-c265ae97-6ca3-64b3-6a15-2b7c9a2d0970",
     "url": "https://support.microsoft.com/help/4019264",
     "uuid_ia64": [
       "003cb6d3-b7ec-4adb-aeef-0ac27e35b6e7"
@@ -68634,9 +68635,9 @@
     ]
   },
   "4019215": {
-    "date": "2017-05-30",
-    "uuid": "a9a2e17f-62bb-4c35-aae9-e3ff8da149a2",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "7f135f3d-f010-e11c-829d-2df3d81f4e7d",
+    "slug": "may-9-2017-kb4019215-monthly-rollup-7f135f3d-f010-e11c-829d-2df3d81f4e7d",
     "url": "https://support.microsoft.com/help/4019215",
     "uuid_x64": [
       "a9a2e17f-62bb-4c35-aae9-e3ff8da149a2",
@@ -68647,18 +68648,18 @@
     ]
   },
   "4019216": {
-    "date": "2017-05-30",
-    "uuid": "67fecaee-02dd-4337-96d1-3beab4973e9a",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "e6aec69b-bcd1-5df5-1ef1-f6aec9e8d678",
+    "slug": "may-9-2017-kb4019216-monthly-rollup-e6aec69b-bcd1-5df5-1ef1-f6aec9e8d678",
     "url": "https://support.microsoft.com/help/4019216",
     "uuid_x64": [
       "67fecaee-02dd-4337-96d1-3beab4973e9a"
     ]
   },
   "4019263": {
-    "date": "2017-05-30",
-    "uuid": "46c89aaa-6d7f-48c4-abda-2e0709b58b71",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "48cba2b0-aa76-b7be-f98f-a2d62593a8c1",
+    "slug": "may-9-2017-kb4019263-security-only-update-48cba2b0-aa76-b7be-f98f-a2d62593a8c1",
     "url": "https://support.microsoft.com/help/4019263",
     "uuid_ia64": [
       "c4749633-16b1-4395-b0bd-1930ee20d5c6"
@@ -68674,9 +68675,9 @@
     ]
   },
   "4019214": {
-    "date": "2017-05-30",
-    "uuid": "79e81c68-ba95-4c77-a747-5f2effd6388e",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "1965ff7e-42e0-1cef-61e4-f7dda11f1b48",
+    "slug": "may-9-2017-kb4019214-security-only-update-1965ff7e-42e0-1cef-61e4-f7dda11f1b48",
     "url": "https://support.microsoft.com/help/4019214",
     "uuid_x64": [
       "79e81c68-ba95-4c77-a747-5f2effd6388e",
@@ -68687,9 +68688,9 @@
     ]
   },
   "4019213": {
-    "date": "2017-05-30",
-    "uuid": "2913676b-33a1-4557-9160-f36bfed5f294",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "cf30b5f7-96be-56f0-5f93-b0fefdd4a34e",
+    "slug": "may-9-2017-kb4019213-security-only-update-cf30b5f7-96be-56f0-5f93-b0fefdd4a34e",
     "url": "https://support.microsoft.com/help/4019213",
     "uuid_x64": [
       "2913676b-33a1-4557-9160-f36bfed5f294",
@@ -68718,9 +68719,9 @@
     ]
   },
   "3205394": {
-    "date": "2016-12-13",
-    "uuid": "02d26780-1d67-435d-b629-461cc57a0a7d",
-    "slug": null,
+    "date": "2016-12-01",
+    "uuid": "a216643f-06a8-be61-e3a1-d63172ed29b1",
+    "slug": "december-2016-security-only-quality-update-for-windows-7-sp1-and-windows-server-2008-r2-sp1-a216643f-06a8-be61-e3a1-d63172ed29b1",
     "url": "https://support.microsoft.com/help/3205394",
     "uuid_any": [
       "85c2e54c-9120-4095-819e-27693fd85db6",
@@ -69213,8 +69214,8 @@
   },
   "4484290": {
     "date": "2020-04-14",
-    "uuid": "68a4be43-96bc-4019-8222-f49b0911f5cc",
-    "slug": null,
+    "uuid": "f5620f54-f736-1616-8c7a-a9c7ac2338f7",
+    "slug": "description-of-the-security-update-for-office-online-server-april-14-2020-f5620f54-f736-1616-8c7a-a9c7ac2338f7",
     "url": "https://support.microsoft.com/help/4484290",
     "uuid_any": [
       "68a4be43-96bc-4019-8222-f49b0911f5cc"
@@ -69222,8 +69223,8 @@
   },
   "4484270": {
     "date": "2020-03-10",
-    "uuid": "6a873f34-71c7-44ec-92c4-a3d7040e71c1",
-    "slug": null,
+    "uuid": "e9373df2-1547-0f1d-2f50-7e89be6831b9",
+    "slug": "description-of-the-security-update-for-office-online-server-march-10-2020-e9373df2-1547-0f1d-2f50-7e89be6831b9",
     "url": "https://support.microsoft.com/help/4484270",
     "uuid_any": [
       "6a873f34-71c7-44ec-92c4-a3d7040e71c1"
@@ -69240,8 +69241,8 @@
   },
   "4484254": {
     "date": "2020-02-11",
-    "uuid": "c3682e89-fa0d-48ea-97c6-ae550905e9cf",
-    "slug": null,
+    "uuid": "f9db7de1-ec4b-ddb3-9e68-11cafee780d7",
+    "slug": "description-of-the-security-update-for-office-online-server-february-11-2020-f9db7de1-ec4b-ddb3-9e68-11cafee780d7",
     "url": "https://support.microsoft.com/help/4484254",
     "uuid_any": [
       "c3682e89-fa0d-48ea-97c6-ae550905e9cf"
@@ -69249,8 +69250,8 @@
   },
   "4484223": {
     "date": "2020-01-14",
-    "uuid": "422c7f39-675b-420f-b1ae-82ec1d848d81",
-    "slug": null,
+    "uuid": "13408eeb-cf5c-b8a3-2311-cfe2d643d682",
+    "slug": "description-of-the-security-update-for-office-online-server-january-14-2020-13408eeb-cf5c-b8a3-2311-cfe2d643d682",
     "url": "https://support.microsoft.com/help/4484223",
     "uuid_any": [
       "422c7f39-675b-420f-b1ae-82ec1d848d81"
@@ -69258,8 +69259,8 @@
   },
   "4484141": {
     "date": "2019-11-12",
-    "uuid": "321c5179-a19a-4255-9cf0-5e978c24e629",
-    "slug": null,
+    "uuid": "4d4923d4-47d1-4e50-6d91-37dc8fb17f9a",
+    "slug": "description-of-the-security-update-for-office-online-server-november-12-2019-4d4923d4-47d1-4e50-6d91-37dc8fb17f9a",
     "url": "https://support.microsoft.com/help/4484141",
     "uuid_any": [
       "321c5179-a19a-4255-9cf0-5e978c24e629"
@@ -69267,8 +69268,8 @@
   },
   "4475595": {
     "date": "2019-10-08",
-    "uuid": "534069b9-0dd8-4e1f-9648-a6bbb8644fbf",
-    "slug": null,
+    "uuid": "29a7827b-4768-7bde-f9f8-ab0528c7b312",
+    "slug": "description-of-the-security-update-for-office-online-server-october-8-2019-29a7827b-4768-7bde-f9f8-ab0528c7b312",
     "url": "https://support.microsoft.com/help/4475595",
     "uuid_any": [
       "534069b9-0dd8-4e1f-9648-a6bbb8644fbf"
@@ -69276,8 +69277,8 @@
   },
   "4475528": {
     "date": "2019-08-13",
-    "uuid": "ae690ada-e018-4cdd-8191-9b77b28cf87e",
-    "slug": null,
+    "uuid": "50fc9425-8ed0-47bd-330c-9b0202d3ce91",
+    "slug": "description-of-the-security-update-for-office-online-server-august-13-2019-50fc9425-8ed0-47bd-330c-9b0202d3ce91",
     "url": "https://support.microsoft.com/help/4475528",
     "uuid_any": [
       "ae690ada-e018-4cdd-8191-9b77b28cf87e"
@@ -69285,8 +69286,8 @@
   },
   "4475511": {
     "date": "2019-06-11",
-    "uuid": "772445c9-ffbf-4670-936a-443cc45942c8",
-    "slug": null,
+    "uuid": "41254283-aa30-9506-0339-a8a1eef9ef5b",
+    "slug": "description-of-the-security-update-for-office-online-server-june-11-2019-41254283-aa30-9506-0339-a8a1eef9ef5b",
     "url": "https://support.microsoft.com/help/4475511",
     "uuid_any": [
       "772445c9-ffbf-4670-936a-443cc45942c8"
@@ -69294,8 +69295,8 @@
   },
   "4462169": {
     "date": "2019-05-14",
-    "uuid": "b900c1ce-72ca-44a3-89f9-c304407b63dd",
-    "slug": null,
+    "uuid": "20682b60-fc21-5163-c9bc-78cc65caae00",
+    "slug": "description-of-the-security-update-for-office-online-server-may-14-2019-20682b60-fc21-5163-c9bc-78cc65caae00",
     "url": "https://support.microsoft.com/help/4462169",
     "uuid_any": [
       "b900c1ce-72ca-44a3-89f9-c304407b63dd"
@@ -69303,8 +69304,8 @@
   },
   "4461633": {
     "date": "2019-01-08",
-    "uuid": "d35a7fb6-d6c7-4c0b-8a5b-0f90e763e472",
-    "slug": null,
+    "uuid": "882de1ba-8f8d-52b9-0c3a-45ee0e775962",
+    "slug": "description-of-the-security-update-for-office-online-server-january-8-2019-882de1ba-8f8d-52b9-0c3a-45ee0e775962",
     "url": "https://support.microsoft.com/help/4461633",
     "uuid_any": [
       "d35a7fb6-d6c7-4c0b-8a5b-0f90e763e472"
@@ -69329,9 +69330,9 @@
     ]
   },
   "4011721": {
-    "date": "2018-03-13",
-    "uuid": "5271ccfd-02a9-4aff-8fda-760afe14775d",
-    "slug": null,
+    "date": "2007-03-13",
+    "uuid": "25588e8e-02ed-9a49-6695-1a28a2d541ea",
+    "slug": "description-of-the-security-update-for-word-2007-march-13-2018-25588e8e-02ed-9a49-6695-1a28a2d541ea",
     "url": "https://support.microsoft.com/help/4011721",
     "uuid_any": [
       "5271ccfd-02a9-4aff-8fda-760afe14775d"
@@ -69347,18 +69348,18 @@
     ]
   },
   "4011608": {
-    "date": "2017-12-12",
-    "uuid": "1e5d7289-59aa-43f3-b8ec-d2a9554efbdb",
-    "slug": null,
+    "date": "2007-12-12",
+    "uuid": "8b3e5de9-503b-2389-21b8-c7d40add1564",
+    "slug": "description-of-the-security-update-for-word-2007-december-12-2017-8b3e5de9-503b-2389-21b8-c7d40add1564",
     "url": "https://support.microsoft.com/help/4011608",
     "uuid_any": [
       "1e5d7289-59aa-43f3-b8ec-d2a9554efbdb"
     ]
   },
   "4011266": {
-    "date": "2017-11-14",
-    "uuid": "79c3170c-72a7-4e41-b67e-a4a8bb9d77a4",
-    "slug": null,
+    "date": "2007-11-14",
+    "uuid": "33060ef8-a5d3-1805-edd3-a25ba728707c",
+    "slug": "description-of-the-security-update-for-word-2007-november-14-2017-33060ef8-a5d3-1805-edd3-a25ba728707c",
     "url": "https://support.microsoft.com/help/4011266",
     "uuid_any": [
       "79c3170c-72a7-4e41-b67e-a4a8bb9d77a4"
@@ -69551,9 +69552,9 @@
     ]
   },
   "4484295": {
-    "date": "2020-04-14",
-    "uuid": "98e118bb-6945-4139-8687-62a16061a7a8",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "3f5cad29-fca7-d376-b360-9eb1bfa31b75",
+    "slug": "description-of-the-security-update-for-word-2010-april-14-2020-3f5cad29-fca7-d376-b360-9eb1bfa31b75",
     "url": "https://support.microsoft.com/help/4484295",
     "uuid_x64": [
       "98e118bb-6945-4139-8687-62a16061a7a8"
@@ -69563,9 +69564,9 @@
     ]
   },
   "4484240": {
-    "date": "2020-03-10",
-    "uuid": "0a68fd49-5090-459e-a0b2-0bb3df203d2f",
-    "slug": null,
+    "date": "2010-03-10",
+    "uuid": "21193c3a-314d-867d-4187-d724250cc708",
+    "slug": "description-of-the-security-update-for-word-2010-march-10-2020-21193c3a-314d-867d-4187-d724250cc708",
     "url": "https://support.microsoft.com/help/4484240",
     "uuid_x64": [
       "0a68fd49-5090-459e-a0b2-0bb3df203d2f"
@@ -69575,9 +69576,9 @@
     ]
   },
   "4475601": {
-    "date": "2019-12-10",
-    "uuid": "4bd31500-ecca-4790-a3a6-349d963214bc",
-    "slug": null,
+    "date": "2010-12-10",
+    "uuid": "fd8b86ca-8f67-dcba-fc0e-74571d191cd6",
+    "slug": "description-of-the-security-update-for-word-2010-december-10-2019-fd8b86ca-8f67-dcba-fc0e-74571d191cd6",
     "url": "https://support.microsoft.com/help/4475601",
     "uuid_x64": [
       "4bd31500-ecca-4790-a3a6-349d963214bc"
@@ -69587,9 +69588,9 @@
     ]
   },
   "4475533": {
-    "date": "2019-08-13",
-    "uuid": "7ac23d13-c1ed-4c64-abbc-16ad1dc31299",
-    "slug": null,
+    "date": "2010-08-13",
+    "uuid": "bbd5623e-57b3-f76a-6133-67d72f07c564",
+    "slug": "description-of-the-security-update-for-word-2010-august-13-2019-bbd5623e-57b3-f76a-6133-67d72f07c564",
     "url": "https://support.microsoft.com/help/4475533",
     "uuid_x64": [
       "7ac23d13-c1ed-4c64-abbc-16ad1dc31299"
@@ -69599,9 +69600,9 @@
     ]
   },
   "4461619": {
-    "date": "2019-06-11",
-    "uuid": "c6c251c7-38d2-4eed-b49d-0f972a965486",
-    "slug": null,
+    "date": "2010-06-11",
+    "uuid": "598251be-bdb9-0f32-a77e-6e8ed06e09c7",
+    "slug": "description-of-the-security-update-for-word-2010-june-11-2019-598251be-bdb9-0f32-a77e-6e8ed06e09c7",
     "url": "https://support.microsoft.com/help/4461619",
     "uuid_x64": [
       "c6c251c7-38d2-4eed-b49d-0f972a965486"
@@ -69611,9 +69612,9 @@
     ]
   },
   "4461625": {
-    "date": "2019-01-08",
-    "uuid": "98ea3562-1eba-4613-b5ee-7ecf8a24d48c",
-    "slug": null,
+    "date": "2010-01-08",
+    "uuid": "d2bb36f5-384e-b142-2b74-49483dd17920",
+    "slug": "description-of-the-security-update-for-word-2010-january-8-2019-d2bb36f5-384e-b142-2b74-49483dd17920",
     "url": "https://support.microsoft.com/help/4461625",
     "uuid_x64": [
       "98ea3562-1eba-4613-b5ee-7ecf8a24d48c"
@@ -69623,9 +69624,9 @@
     ]
   },
   "4461526": {
-    "date": "2018-11-13",
-    "uuid": "b03fc4bd-940c-4e40-bb6b-874690bd427b",
-    "slug": null,
+    "date": "2010-11-13",
+    "uuid": "e89f323d-c4d4-1c43-95b5-e470f2a41e39",
+    "slug": "description-of-the-security-update-for-word-2010-november-13-2018-e89f323d-c4d4-1c43-95b5-e470f2a41e39",
     "url": "https://support.microsoft.com/help/4461526",
     "uuid_x64": [
       "b03fc4bd-940c-4e40-bb6b-874690bd427b"
@@ -69635,9 +69636,9 @@
     ]
   },
   "4092439": {
-    "date": "2018-10-09",
-    "uuid": "f4abbfac-a520-4cc1-8e97-1abf65073023",
-    "slug": null,
+    "date": "2010-10-09",
+    "uuid": "e0a467f8-f187-c65c-4f12-6afa2a2c139c",
+    "slug": "description-of-the-security-update-for-word-2010-october-9-2018-e0a467f8-f187-c65c-4f12-6afa2a2c139c",
     "url": "https://support.microsoft.com/help/4092439",
     "uuid_x64": [
       "f4abbfac-a520-4cc1-8e97-1abf65073023"
@@ -69647,9 +69648,9 @@
     ]
   },
   "4022202": {
-    "date": "2018-07-10",
-    "uuid": "4750b50e-d34a-4137-a403-4a184745a23d",
-    "slug": null,
+    "date": "2010-07-10",
+    "uuid": "b01830d8-9310-ca35-45e8-cf84fa424536",
+    "slug": "description-of-the-security-update-for-word-2010-july-10-2018-b01830d8-9310-ca35-45e8-cf84fa424536",
     "url": "https://support.microsoft.com/help/4022202",
     "uuid_x64": [
       "4750b50e-d34a-4137-a403-4a184745a23d"
@@ -69659,9 +69660,9 @@
     ]
   },
   "4022141": {
-    "date": "2018-05-08",
-    "uuid": "9fb9c0fe-002a-4531-bdea-f3ab0bca11eb",
-    "slug": null,
+    "date": "2010-05-08",
+    "uuid": "082a36ed-98cc-3df9-8c35-5b8d10bd140d",
+    "slug": "description-of-the-security-update-for-word-2010-may-8-2018-082a36ed-98cc-3df9-8c35-5b8d10bd140d",
     "url": "https://support.microsoft.com/help/4022141",
     "uuid_x64": [
       "9fb9c0fe-002a-4531-bdea-f3ab0bca11eb"
@@ -69671,9 +69672,9 @@
     ]
   },
   "4018359": {
-    "date": "2018-04-10",
-    "uuid": "6dafe5bd-f78e-4cde-bb3d-a610c31185f7",
-    "slug": null,
+    "date": "2010-04-10",
+    "uuid": "c9a0be9a-5e9c-61cb-eaff-9879f71d4646",
+    "slug": "description-of-the-security-update-for-word-2010-april-10-2018-c9a0be9a-5e9c-61cb-eaff-9879f71d4646",
     "url": "https://support.microsoft.com/help/4018359",
     "uuid_x64": [
       "6dafe5bd-f78e-4cde-bb3d-a610c31185f7"
@@ -69683,9 +69684,9 @@
     ]
   },
   "4011674": {
-    "date": "2018-03-13",
-    "uuid": "20487996-83c9-4733-892c-a957e98654f5",
-    "slug": null,
+    "date": "2010-03-13",
+    "uuid": "7f1100dd-f3cc-790f-4b22-acfc5b14f668",
+    "slug": "description-of-the-security-update-for-word-2010-march-13-2018-7f1100dd-f3cc-790f-4b22-acfc5b14f668",
     "url": "https://support.microsoft.com/help/4011674",
     "uuid_x64": [
       "20487996-83c9-4733-892c-a957e98654f5"
@@ -69695,9 +69696,9 @@
     ]
   },
   "4011659": {
-    "date": "2018-01-09",
-    "uuid": "65f70873-c527-4100-a777-e996d058bdbf",
-    "slug": null,
+    "date": "2010-01-09",
+    "uuid": "44522b89-744d-42bc-e311-13dc05dabd50",
+    "slug": "description-of-the-security-update-for-word-2010-january-9-2018-44522b89-744d-42bc-e311-13dc05dabd50",
     "url": "https://support.microsoft.com/help/4011659",
     "uuid_x64": [
       "65f70873-c527-4100-a777-e996d058bdbf"
@@ -69707,9 +69708,9 @@
     ]
   },
   "4011614": {
-    "date": "2017-12-12",
-    "uuid": "18160630-5829-472c-b1b0-718097b6fcc4",
-    "slug": null,
+    "date": "2010-12-12",
+    "uuid": "47148db1-c60a-9bbe-788c-2b87356787be",
+    "slug": "description-of-the-security-update-for-word-2010-december-12-2017-47148db1-c60a-9bbe-788c-2b87356787be",
     "url": "https://support.microsoft.com/help/4011614",
     "uuid_x64": [
       "18160630-5829-472c-b1b0-718097b6fcc4"
@@ -69719,9 +69720,9 @@
     ]
   },
   "4011270": {
-    "date": "2017-11-14",
-    "uuid": "82a61953-7443-48d4-9491-65edcd3e2362",
-    "slug": null,
+    "date": "2010-11-14",
+    "uuid": "56f56e55-3430-2cf3-eb32-4e6e4ef78607",
+    "slug": "description-of-the-security-update-for-word-2010-november-14-2017-56f56e55-3430-2cf3-eb32-4e6e4ef78607",
     "url": "https://support.microsoft.com/help/4011270",
     "uuid_x64": [
       "82a61953-7443-48d4-9491-65edcd3e2362"
@@ -70049,9 +70050,9 @@
     ]
   },
   "4461608": {
-    "date": "2019-02-12",
-    "uuid": "159297e5-7cea-463d-aeb7-345288404929",
-    "slug": null,
+    "date": "2007-02-12",
+    "uuid": "4ff1f4c4-717c-cff5-64ec-f66a6a925876",
+    "slug": "description-of-the-security-update-for-excel-viewer-2007-february-12-2019-4ff1f4c4-717c-cff5-64ec-f66a6a925876",
     "url": "https://support.microsoft.com/help/4461608",
     "uuid_any": [
       "159297e5-7cea-463d-aeb7-345288404929"
@@ -70067,9 +70068,9 @@
     ]
   },
   "4461566": {
-    "date": "2018-12-11",
-    "uuid": "fb8fc29e-0d77-422b-8a3e-56d87432571d",
-    "slug": null,
+    "date": "2007-12-11",
+    "uuid": "e80ebed1-5589-b0b2-36e4-948d2b9fecbc",
+    "slug": "description-of-the-security-update-for-excel-viewer-2007-december-11-2018-e80ebed1-5589-b0b2-36e4-948d2b9fecbc",
     "url": "https://support.microsoft.com/help/4461566",
     "uuid_any": [
       "fb8fc29e-0d77-422b-8a3e-56d87432571d"
@@ -70112,9 +70113,9 @@
     ]
   },
   "4011719": {
-    "date": "2018-04-10",
-    "uuid": "2aca8ea0-8c04-4ddd-b310-a5fd1c8e323a",
-    "slug": null,
+    "date": "2007-04-10",
+    "uuid": "8b4679d6-c1fd-e155-effe-087e8760c3f9",
+    "slug": "description-of-the-security-update-for-excel-viewer-2007-april-10-2018-8b4679d6-c1fd-e155-effe-087e8760c3f9",
     "url": "https://support.microsoft.com/help/4011719",
     "uuid_any": [
       "2aca8ea0-8c04-4ddd-b310-a5fd1c8e323a"
@@ -70130,9 +70131,9 @@
     ]
   },
   "4011714": {
-    "date": "2018-03-13",
-    "uuid": "66dae0b3-9066-405b-b617-f6d12755f041",
-    "slug": null,
+    "date": "2007-03-13",
+    "uuid": "27eb54df-70c0-9ae6-7ba6-6c6442c7e1ba",
+    "slug": "description-of-the-security-update-for-excel-2007-march-13-2018-27eb54df-70c0-9ae6-7ba6-6c6442c7e1ba",
     "url": "https://support.microsoft.com/help/4011714",
     "uuid_any": [
       "66dae0b3-9066-405b-b617-f6d12755f041"
@@ -70148,18 +70149,18 @@
     ]
   },
   "4011602": {
-    "date": "2018-01-09",
-    "uuid": "2b233136-5e49-457a-81f9-f81774776aec",
-    "slug": null,
+    "date": "2007-01-09",
+    "uuid": "02c12801-d114-abfe-9430-ca7d89366618",
+    "slug": "description-of-the-security-update-for-excel-2007-january-9-2018-02c12801-d114-abfe-9430-ca7d89366618",
     "url": "https://support.microsoft.com/help/4011602",
     "uuid_any": [
       "2b233136-5e49-457a-81f9-f81774776aec"
     ]
   },
   "4011199": {
-    "date": "2017-11-14",
-    "uuid": "b3c42162-3855-4f0f-a70b-b183454d9a84",
-    "slug": null,
+    "date": "2007-11-14",
+    "uuid": "e7366daa-a306-0d70-9bbe-48a1673165a0",
+    "slug": "description-of-the-security-update-for-excel-2007-november-14-2017-e7366daa-a306-0d70-9bbe-48a1673165a0",
     "url": "https://support.microsoft.com/help/4011199",
     "uuid_any": [
       "b3c42162-3855-4f0f-a70b-b183454d9a84"
@@ -70175,9 +70176,9 @@
     ]
   },
   "4011062": {
-    "date": "2017-09-12",
-    "uuid": "487bf8a5-7a0e-4920-84a6-0088cda141f8",
-    "slug": null,
+    "date": "2007-09-12",
+    "uuid": "1f4db8c0-e020-47a3-28fd-f6f709d49b7c",
+    "slug": "description-of-the-security-update-for-excel-2007-september-12-2017-1f4db8c0-e020-47a3-28fd-f6f709d49b7c",
     "url": "https://support.microsoft.com/help/4011062",
     "uuid_any": [
       "487bf8a5-7a0e-4920-84a6-0088cda141f8"
@@ -70298,9 +70299,9 @@
     ]
   },
   "4504707": {
-    "date": "2021-03-09",
-    "uuid": "eda8a83f-4f79-4c8b-bda5-49dce07f9ae9",
-    "slug": null,
+    "date": "2010-03-09",
+    "uuid": "c43aa662-a2e8-c5c7-ba81-9e5a57edc578",
+    "slug": "description-of-the-security-update-for-excel-2010-march-9-2021-kb4504707-c43aa662-a2e8-c5c7-ba81-9e5a57edc578",
     "url": "https://support.microsoft.com/help/4504707",
     "uuid_x64": [
       "eda8a83f-4f79-4c8b-bda5-49dce07f9ae9"
@@ -70371,8 +70372,8 @@
   },
   "4462175": {
     "date": "2020-10-13",
-    "uuid": "6b404458-c3b5-447f-9a9b-2025ac5099aa",
-    "slug": null,
+    "uuid": "7ee8cb80-cf0e-b9db-2c5e-1070984566b6",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-excel-web-app-october-13-2020-7ee8cb80-cf0e-b9db-2c5e-1070984566b6",
     "url": "https://support.microsoft.com/help/4462175",
     "uuid_any": [
       "6b404458-c3b5-447f-9a9b-2025ac5099aa",
@@ -70428,9 +70429,9 @@
     ]
   },
   "4484285": {
-    "date": "2020-04-14",
-    "uuid": "f8832df9-e0bf-4a22-a792-42792a4c7233",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "ad0032ae-14e3-c5ec-5507-3834733a1647",
+    "slug": "description-of-the-security-update-for-excel-2010-april-14-2020-ad0032ae-14e3-c5ec-5507-3834733a1647",
     "url": "https://support.microsoft.com/help/4484285",
     "uuid_x64": [
       "f8832df9-e0bf-4a22-a792-42792a4c7233"
@@ -70440,9 +70441,9 @@
     ]
   },
   "4484267": {
-    "date": "2020-02-11",
-    "uuid": "b85c623b-94f8-4837-90de-6b33bf1af186",
-    "slug": null,
+    "date": "2010-02-11",
+    "uuid": "bcad4a0e-ca33-76e1-fbe0-0e5f7f5b3843",
+    "slug": "description-of-the-security-update-for-excel-2010-february-11-2020-bcad4a0e-ca33-76e1-fbe0-0e5f7f5b3843",
     "url": "https://support.microsoft.com/help/4484267",
     "uuid_x64": [
       "b85c623b-94f8-4837-90de-6b33bf1af186"
@@ -70452,9 +70453,9 @@
     ]
   },
   "4484243": {
-    "date": "2020-01-14",
-    "uuid": "8efa5573-99a8-4ddf-ba96-28792e3bdc1a",
-    "slug": null,
+    "date": "2010-01-14",
+    "uuid": "6202be97-6ca0-b8ef-eb35-2beea06a1ed5",
+    "slug": "description-of-the-security-update-for-excel-2010-january-14-2020-6202be97-6ca0-b8ef-eb35-2beea06a1ed5",
     "url": "https://support.microsoft.com/help/4484243",
     "uuid_x64": [
       "8efa5573-99a8-4ddf-ba96-28792e3bdc1a"
@@ -70464,9 +70465,9 @@
     ]
   },
   "4484196": {
-    "date": "2019-12-10",
-    "uuid": "1b9079fc-030c-4c97-912a-7c753f8a4a7b",
-    "slug": null,
+    "date": "2010-12-10",
+    "uuid": "6a10d4f9-f18b-8f37-cb9f-416ba210cc46",
+    "slug": "description-of-the-security-update-for-excel-2010-december-10-2019-6a10d4f9-f18b-8f37-cb9f-416ba210cc46",
     "url": "https://support.microsoft.com/help/4484196",
     "uuid_x64": [
       "1b9079fc-030c-4c97-912a-7c753f8a4a7b"
@@ -70476,9 +70477,9 @@
     ]
   },
   "4484164": {
-    "date": "2019-11-12",
-    "uuid": "13bfd62d-32b7-4a06-998a-e156f1d96587",
-    "slug": null,
+    "date": "2010-11-12",
+    "uuid": "c7d9e768-6e22-2791-f542-dd562c043454",
+    "slug": "description-of-the-security-update-for-excel-2010-november-12-2019-c7d9e768-6e22-2791-f542-dd562c043454",
     "url": "https://support.microsoft.com/help/4484164",
     "uuid_x64": [
       "13bfd62d-32b7-4a06-998a-e156f1d96587"
@@ -70488,9 +70489,9 @@
     ]
   },
   "4484130": {
-    "date": "2019-10-08",
-    "uuid": "49f89a85-6200-4c5d-8c3c-4de469627b6b",
-    "slug": null,
+    "date": "2010-10-08",
+    "uuid": "0ad2e3a0-4530-1c16-a175-925a3756f51f",
+    "slug": "description-of-the-security-update-for-excel-2010-october-8-2019-0ad2e3a0-4530-1c16-a175-925a3756f51f",
     "url": "https://support.microsoft.com/help/4484130",
     "uuid_x64": [
       "49f89a85-6200-4c5d-8c3c-4de469627b6b"
@@ -70500,9 +70501,9 @@
     ]
   },
   "4475574": {
-    "date": "2019-09-10",
-    "uuid": "1e489891-3372-43d8-b262-8c84cee9baf5",
-    "slug": null,
+    "date": "2010-09-10",
+    "uuid": "cf71cab3-82e3-736e-00c1-d1225ef2fad6",
+    "slug": "description-of-the-security-update-for-excel-2010-september-10-2019-cf71cab3-82e3-736e-00c1-d1225ef2fad6",
     "url": "https://support.microsoft.com/help/4475574",
     "uuid_x64": [
       "1e489891-3372-43d8-b262-8c84cee9baf5"
@@ -70512,9 +70513,9 @@
     ]
   },
   "4464572": {
-    "date": "2019-07-09",
-    "uuid": "258e4a21-1f9b-40d3-81e5-371b2247ebc5",
-    "slug": null,
+    "date": "2010-07-09",
+    "uuid": "0e3c301c-0adf-6cac-a502-bca66aa6e12f",
+    "slug": "description-of-the-security-update-for-excel-2010-july-9-2019-0e3c301c-0adf-6cac-a502-bca66aa6e12f",
     "url": "https://support.microsoft.com/help/4464572",
     "uuid_x64": [
       "258e4a21-1f9b-40d3-81e5-371b2247ebc5"
@@ -70524,9 +70525,9 @@
     ]
   },
   "4462230": {
-    "date": "2019-04-09",
-    "uuid": "c158f9ca-2444-434a-b603-18b36de3beef",
-    "slug": null,
+    "date": "2010-04-09",
+    "uuid": "8688e5ae-9f76-ab70-1362-f73b1cd556ea",
+    "slug": "description-of-the-security-update-for-excel-2010-april-9-2019-8688e5ae-9f76-ab70-1362-f73b1cd556ea",
     "url": "https://support.microsoft.com/help/4462230",
     "uuid_x64": [
       "c158f9ca-2444-434a-b603-18b36de3beef"
@@ -70536,9 +70537,9 @@
     ]
   },
   "4462186": {
-    "date": "2019-02-12",
-    "uuid": "2a830a3f-8c0b-443f-9152-796f187c91c4",
-    "slug": null,
+    "date": "2010-02-12",
+    "uuid": "e1bdc0fe-b8a5-5b5e-2f70-6ccbcaa275a6",
+    "slug": "description-of-the-security-update-for-excel-2010-february-12-2019-e1bdc0fe-b8a5-5b5e-2f70-6ccbcaa275a6",
     "url": "https://support.microsoft.com/help/4462186",
     "uuid_x64": [
       "2a830a3f-8c0b-443f-9152-796f187c91c4"
@@ -70548,9 +70549,9 @@
     ]
   },
   "4461577": {
-    "date": "2018-12-11",
-    "uuid": "b5441e2e-327c-410b-9c29-4c3e816c1b5f",
-    "slug": null,
+    "date": "2010-12-11",
+    "uuid": "a961c2f6-5980-2a3d-f9cb-4cb695bf5cff",
+    "slug": "description-of-the-security-update-for-excel-2010-december-11-2018-a961c2f6-5980-2a3d-f9cb-4cb695bf5cff",
     "url": "https://support.microsoft.com/help/4461577",
     "uuid_x64": [
       "b5441e2e-327c-410b-9c29-4c3e816c1b5f"
@@ -70560,9 +70561,9 @@
     ]
   },
   "4461530": {
-    "date": "2018-11-13",
-    "uuid": "e3a13638-7c65-4b6a-a6f5-c9a03d20ca13",
-    "slug": null,
+    "date": "2010-11-13",
+    "uuid": "53759631-5b43-6203-0b2a-33391b27dac4",
+    "slug": "description-of-the-security-update-for-excel-2010-november-13-2018-53759631-5b43-6203-0b2a-33391b27dac4",
     "url": "https://support.microsoft.com/help/4461530",
     "uuid_x64": [
       "e3a13638-7c65-4b6a-a6f5-c9a03d20ca13"
@@ -70572,9 +70573,9 @@
     ]
   },
   "4461466": {
-    "date": "2018-10-09",
-    "uuid": "57d168a7-2636-41bf-ad26-519d6b65c6ca",
-    "slug": null,
+    "date": "2010-10-09",
+    "uuid": "8e55ea20-e903-6c1e-4e86-01252f97812c",
+    "slug": "description-of-the-security-update-for-excel-2010-october-9-2018-8e55ea20-e903-6c1e-4e86-01252f97812c",
     "url": "https://support.microsoft.com/help/4461466",
     "uuid_x64": [
       "57d168a7-2636-41bf-ad26-519d6b65c6ca"
@@ -70584,9 +70585,9 @@
     ]
   },
   "4227175": {
-    "date": "2018-09-11",
-    "uuid": "4eb640f6-705d-4f78-a973-6b06fc92fe7a",
-    "slug": null,
+    "date": "2010-09-11",
+    "uuid": "93a1f916-2271-b62c-bb3c-7eea0adee7fe",
+    "slug": "description-of-the-security-update-for-excel-2010-september-11-2018-93a1f916-2271-b62c-bb3c-7eea0adee7fe",
     "url": "https://support.microsoft.com/help/4227175",
     "uuid_x64": [
       "4eb640f6-705d-4f78-a973-6b06fc92fe7a"
@@ -70596,9 +70597,9 @@
     ]
   },
   "4032223": {
-    "date": "2018-08-14",
-    "uuid": "2ac7c5f5-f6cd-4d5f-8d3a-6c407e0a5c49",
-    "slug": null,
+    "date": "2010-08-14",
+    "uuid": "45938e99-04a3-65a0-b0b4-6f94bc95f9c7",
+    "slug": "description-of-the-security-update-for-excel-2010-august-14-2018-45938e99-04a3-65a0-b0b4-6f94bc95f9c7",
     "url": "https://support.microsoft.com/help/4032223",
     "uuid_x64": [
       "2ac7c5f5-f6cd-4d5f-8d3a-6c407e0a5c49"
@@ -70608,9 +70609,9 @@
     ]
   },
   "4022209": {
-    "date": "2018-06-12",
-    "uuid": "86af4fc4-5477-490f-bec7-253dd8827c89",
-    "slug": null,
+    "date": "2010-06-12",
+    "uuid": "dd88d1b5-5bc3-c377-42a4-a8c5144ef6aa",
+    "slug": "description-of-the-security-update-for-excel-2010-june-12-2018-dd88d1b5-5bc3-c377-42a4-a8c5144ef6aa",
     "url": "https://support.microsoft.com/help/4022209",
     "uuid_x64": [
       "86af4fc4-5477-490f-bec7-253dd8827c89"
@@ -70620,9 +70621,9 @@
     ]
   },
   "4022146": {
-    "date": "2018-05-08",
-    "uuid": "e13c2183-29b6-4c86-a225-bea83889f25d",
-    "slug": null,
+    "date": "2010-05-08",
+    "uuid": "431eccbd-4998-0df5-3bb4-d2669f3d1b28",
+    "slug": "description-of-the-security-update-for-excel-2010-may-8-2018-431eccbd-4998-0df5-3bb4-d2669f3d1b28",
     "url": "https://support.microsoft.com/help/4022146",
     "uuid_x64": [
       "e13c2183-29b6-4c86-a225-bea83889f25d"
@@ -70632,9 +70633,9 @@
     ]
   },
   "4018362": {
-    "date": "2018-04-10",
-    "uuid": "2dba6438-f90a-46cf-8396-53156bf43e91",
-    "slug": null,
+    "date": "2010-04-10",
+    "uuid": "c98f8f0f-7ea4-68c7-405b-31adc932d136",
+    "slug": "description-of-the-security-update-for-excel-2010-april-10-2018-c98f8f0f-7ea4-68c7-405b-31adc932d136",
     "url": "https://support.microsoft.com/help/4018362",
     "uuid_x64": [
       "2dba6438-f90a-46cf-8396-53156bf43e91"
@@ -70644,9 +70645,9 @@
     ]
   },
   "4011675": {
-    "date": "2018-03-13",
-    "uuid": "92f815e8-fc27-4a77-b777-3ba8858cd2af",
-    "slug": null,
+    "date": "2010-03-13",
+    "uuid": "d733f70b-2130-85a0-c456-b947e142b394",
+    "slug": "description-of-the-security-update-for-excel-2010-march-13-2018-d733f70b-2130-85a0-c456-b947e142b394",
     "url": "https://support.microsoft.com/help/4011675",
     "uuid_x64": [
       "92f815e8-fc27-4a77-b777-3ba8858cd2af"
@@ -70656,9 +70657,9 @@
     ]
   },
   "4011660": {
-    "date": "2018-01-09",
-    "uuid": "ca0be912-b51d-4878-9028-8f4a5e716a2c",
-    "slug": null,
+    "date": "2010-01-09",
+    "uuid": "09c96499-3996-b311-3c94-c0c23ecab4e1",
+    "slug": "description-of-the-security-update-for-excel-2010-january-9-2018-09c96499-3996-b311-3c94-c0c23ecab4e1",
     "url": "https://support.microsoft.com/help/4011660",
     "uuid_x64": [
       "ca0be912-b51d-4878-9028-8f4a5e716a2c"
@@ -70668,9 +70669,9 @@
     ]
   },
   "4011197": {
-    "date": "2017-11-14",
-    "uuid": "edfbb424-549b-4d77-86e2-6bb163a14c67",
-    "slug": null,
+    "date": "2010-11-14",
+    "uuid": "2d2c298c-ca44-b8ef-fddc-5cfbe36f2554",
+    "slug": "description-of-the-security-update-for-excel-2010-november-14-2017-2d2c298c-ca44-b8ef-fddc-5cfbe36f2554",
     "url": "https://support.microsoft.com/help/4011197",
     "uuid_x64": [
       "edfbb424-549b-4d77-86e2-6bb163a14c67"
@@ -70680,9 +70681,9 @@
     ]
   },
   "4011061": {
-    "date": "2017-09-12",
-    "uuid": "b2c75e51-b458-4415-9840-566fb6d03e52",
-    "slug": null,
+    "date": "2010-09-12",
+    "uuid": "bb3674aa-d6cd-64db-e535-7d99831b62cb",
+    "slug": "description-of-the-security-update-for-excel-2010-september-12-2017-bb3674aa-d6cd-64db-e535-7d99831b62cb",
     "url": "https://support.microsoft.com/help/4011061",
     "uuid_x64": [
       "b2c75e51-b458-4415-9840-566fb6d03e52"
@@ -71283,27 +71284,27 @@
     ]
   },
   "4011200": {
-    "date": "2018-02-13",
-    "uuid": "8e96a91a-9667-44eb-8a0c-a36cac07123e",
-    "slug": null,
+    "date": "2007-02-13",
+    "uuid": "69c1a2ca-a9fd-a8ed-df68-d4ec0dd4bd61",
+    "slug": "description-of-the-security-update-for-outlook-2007-february-13-2018-69c1a2ca-a9fd-a8ed-df68-d4ec0dd4bd61",
     "url": "https://support.microsoft.com/help/4011200",
     "uuid_any": [
       "8e96a91a-9667-44eb-8a0c-a36cac07123e"
     ]
   },
   "4011213": {
-    "date": "2018-01-09",
-    "uuid": "6a22871f-c7e3-4582-affe-185f784416b9",
-    "slug": null,
+    "date": "2007-01-09",
+    "uuid": "1ba135b6-78ae-417e-59e9-31776938b71d",
+    "slug": "description-of-the-security-update-for-outlook-2007-january-9-2018-1ba135b6-78ae-417e-59e9-31776938b71d",
     "url": "https://support.microsoft.com/help/4011213",
     "uuid_any": [
       "6a22871f-c7e3-4582-affe-185f784416b9"
     ]
   },
   "4011110": {
-    "date": "2017-09-19",
-    "uuid": "ad08922b-2791-4f0b-b617-e9f2251ed10a",
-    "slug": null,
+    "date": "2007-09-19",
+    "uuid": "bcd22219-66f4-28e3-ebc8-30763d0e77cd",
+    "slug": "description-of-the-security-update-for-outlook-2007-september-19-2017-bcd22219-66f4-28e3-ebc8-30763d0e77cd",
     "url": "https://support.microsoft.com/help/4011110",
     "uuid_any": [
       "ad08922b-2791-4f0b-b617-e9f2251ed10a"
@@ -71403,9 +71404,9 @@
     ]
   },
   "4484284": {
-    "date": "2020-04-14",
-    "uuid": "71e163e0-0dad-4381-a8ec-45fcc8d37cc1",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "feb07d2f-fd4f-6685-4375-71be9653ae0f",
+    "slug": "description-of-the-security-update-for-outlook-2010-april-14-2020-feb07d2f-fd4f-6685-4375-71be9653ae0f",
     "url": "https://support.microsoft.com/help/4484284",
     "uuid_x64": [
       "71e163e0-0dad-4381-a8ec-45fcc8d37cc1"
@@ -71415,9 +71416,9 @@
     ]
   },
   "4484163": {
-    "date": "2020-02-11",
-    "uuid": "b7af78ba-e720-4225-b200-b65354811e27",
-    "slug": null,
+    "date": "2010-02-11",
+    "uuid": "5eec9412-56b3-af90-b292-b09d299ac322",
+    "slug": "description-of-the-security-update-for-outlook-2010-february-11-2020-5eec9412-56b3-af90-b292-b09d299ac322",
     "url": "https://support.microsoft.com/help/4484163",
     "uuid_x64": [
       "b7af78ba-e720-4225-b200-b65354811e27"
@@ -71427,9 +71428,9 @@
     ]
   },
   "4475573": {
-    "date": "2019-08-13",
-    "uuid": "1c7061ad-854b-469c-a900-e308151a2f54",
-    "slug": null,
+    "date": "2010-08-13",
+    "uuid": "20a3859a-11aa-3d43-02b7-6415c5a3b08c",
+    "slug": "description-of-the-security-update-for-outlook-2010-august-13-2019-20a3859a-11aa-3d43-02b7-6415c5a3b08c",
     "url": "https://support.microsoft.com/help/4475573",
     "uuid_x64": [
       "1c7061ad-854b-469c-a900-e308151a2f54"
@@ -71439,9 +71440,9 @@
     ]
   },
   "4475509": {
-    "date": "2019-07-09",
-    "uuid": "bf1ab9f0-4648-4955-8ae6-6785ab1769de",
-    "slug": null,
+    "date": "2010-07-09",
+    "uuid": "d00d6b6f-0ecd-c0d8-2048-08d8cda46757",
+    "slug": "description-of-the-security-update-for-outlook-2010-july-9-2019-d00d6b6f-0ecd-c0d8-2048-08d8cda46757",
     "url": "https://support.microsoft.com/help/4475509",
     "uuid_x64": [
       "bf1ab9f0-4648-4955-8ae6-6785ab1769de"
@@ -71451,9 +71452,9 @@
     ]
   },
   "4461623": {
-    "date": "2019-01-08",
-    "uuid": "720bb0e6-cd28-4877-adb3-600c75c258b0",
-    "slug": null,
+    "date": "2010-01-08",
+    "uuid": "aa9eac61-7875-0416-9ff3-1e0070994596",
+    "slug": "description-of-the-security-update-for-outlook-2010-january-8-2019-aa9eac61-7875-0416-9ff3-1e0070994596",
     "url": "https://support.microsoft.com/help/4461623",
     "uuid_x64": [
       "720bb0e6-cd28-4877-adb3-600c75c258b0"
@@ -71463,9 +71464,9 @@
     ]
   },
   "4461576": {
-    "date": "2018-12-11",
-    "uuid": "12fbe71f-c21f-44a7-b703-0e51d1247fae",
-    "slug": null,
+    "date": "2010-12-11",
+    "uuid": "a7de9dcd-746f-e777-0c5c-c28964cfefa5",
+    "slug": "description-of-the-security-update-for-outlook-2010-december-11-2018-a7de9dcd-746f-e777-0c5c-c28964cfefa5",
     "url": "https://support.microsoft.com/help/4461576",
     "uuid_x64": [
       "12fbe71f-c21f-44a7-b703-0e51d1247fae"
@@ -71475,9 +71476,9 @@
     ]
   },
   "4461529": {
-    "date": "2018-11-13",
-    "uuid": "8a6711f7-3bba-4581-99f1-47b775c01e90",
-    "slug": null,
+    "date": "2010-11-13",
+    "uuid": "7cee3a2b-b78a-ed62-b90e-32a28e8356aa",
+    "slug": "description-of-the-security-update-for-outlook-2010-november-13-2018-7cee3a2b-b78a-ed62-b90e-32a28e8356aa",
     "url": "https://support.microsoft.com/help/4461529",
     "uuid_x64": [
       "8a6711f7-3bba-4581-99f1-47b775c01e90"
@@ -71487,9 +71488,9 @@
     ]
   },
   "4227170": {
-    "date": "2018-10-09",
-    "uuid": "f551befc-ef87-4598-baee-e19ed2806493",
-    "slug": null,
+    "date": "2010-10-09",
+    "uuid": "1b2e7b9d-0638-e575-26a8-8e0c9ff518cd",
+    "slug": "description-of-the-security-update-for-outlook-2010-october-9-2018-1b2e7b9d-0638-e575-26a8-8e0c9ff518cd",
     "url": "https://support.microsoft.com/help/4227170",
     "uuid_x64": [
       "f551befc-ef87-4598-baee-e19ed2806493"
@@ -71499,9 +71500,9 @@
     ]
   },
   "4032222": {
-    "date": "2018-08-14",
-    "uuid": "53bff647-73c2-4dcd-ab98-ad43bc7dfcca",
-    "slug": null,
+    "date": "2010-08-14",
+    "uuid": "620eee25-ea35-2f65-6bcd-d106dce5752e",
+    "slug": "description-of-the-security-update-for-outlook-2010-august-14-2018-620eee25-ea35-2f65-6bcd-d106dce5752e",
     "url": "https://support.microsoft.com/help/4032222",
     "uuid_x64": [
       "53bff647-73c2-4dcd-ab98-ad43bc7dfcca"
@@ -71511,9 +71512,9 @@
     ]
   },
   "4022205": {
-    "date": "2018-06-12",
-    "uuid": "467cc319-b180-4b7d-b6f8-b3880402545a",
-    "slug": null,
+    "date": "2010-06-12",
+    "uuid": "38f9fa5d-5226-3663-6496-e2869f140ec6",
+    "slug": "description-of-the-security-update-for-outlook-2010-june-12-2018-38f9fa5d-5226-3663-6496-e2869f140ec6",
     "url": "https://support.microsoft.com/help/4022205",
     "uuid_x64": [
       "467cc319-b180-4b7d-b6f8-b3880402545a"
@@ -71532,9 +71533,9 @@
     ]
   },
   "4011711": {
-    "date": "2018-02-13",
-    "uuid": "500bc0fa-a4d3-41a2-a2da-b4e2d8ba52f7",
-    "slug": null,
+    "date": "2010-02-13",
+    "uuid": "38fb7cc5-005b-ff49-d827-9384c30440c0",
+    "slug": "description-of-the-security-update-for-outlook-2010-february-13-2018-38fb7cc5-005b-ff49-d827-9384c30440c0",
     "url": "https://support.microsoft.com/help/4011711",
     "uuid_x64": [
       "500bc0fa-a4d3-41a2-a2da-b4e2d8ba52f7"
@@ -71544,9 +71545,9 @@
     ]
   },
   "4011273": {
-    "date": "2018-01-09",
-    "uuid": "f105ae79-c79d-4159-b058-4c08f8473f48",
-    "slug": null,
+    "date": "2010-01-09",
+    "uuid": "1c1c8c3c-94e3-cef0-68e4-6e51842f7ea2",
+    "slug": "description-of-the-security-update-for-outlook-2010-january-9-2018-1c1c8c3c-94e3-cef0-68e4-6e51842f7ea2",
     "url": "https://support.microsoft.com/help/4011273",
     "uuid_x64": [
       "f105ae79-c79d-4159-b058-4c08f8473f48"
@@ -71556,9 +71557,9 @@
     ]
   },
   "4011196": {
-    "date": "2017-10-10",
-    "uuid": "a9a80c38-6a98-45b6-9d87-bc737c0f9c0f",
-    "slug": null,
+    "date": "2010-10-10",
+    "uuid": "7e783dd0-313a-14be-89f1-bee8562f1d51",
+    "slug": "description-of-the-security-update-for-outlook-2010-october-10-2017-7e783dd0-313a-14be-89f1-bee8562f1d51",
     "url": "https://support.microsoft.com/help/4011196",
     "uuid_x64": [
       "a9a80c38-6a98-45b6-9d87-bc737c0f9c0f"
@@ -71568,9 +71569,9 @@
     ]
   },
   "4011089": {
-    "date": "2017-09-12",
-    "uuid": "8993c716-b2c7-4b2c-a4f8-6f0a95934e71",
-    "slug": null,
+    "date": "2010-09-12",
+    "uuid": "5726e63e-1cf5-11e0-47aa-d1d5aab25304",
+    "slug": "description-of-the-security-update-for-outlook-2010-september-12-2017-5726e63e-1cf5-11e0-47aa-d1d5aab25304",
     "url": "https://support.microsoft.com/help/4011089",
     "uuid_x64": [
       "8993c716-b2c7-4b2c-a4f8-6f0a95934e71"
@@ -71616,9 +71617,9 @@
     ]
   },
   "4012178": {
-    "date": "2017-03-14",
-    "uuid": "0b4cc0ad-41a8-49ed-bf07-c4b86114b286",
-    "slug": null,
+    "date": "2013-03-14",
+    "uuid": "ccdf69e0-bb52-2e78-1e62-f38f4c8f9b7c",
+    "slug": "ms17-015-description-of-the-security-update-for-exchange-server-2016-and-exchange-server-2013-march-14-2017-ccdf69e0-bb52-2e78-1e62-f38f4c8f9b7c",
     "url": "https://support.microsoft.com/help/4012178",
     "uuid_any": [
       "0b4cc0ad-41a8-49ed-bf07-c4b86114b286",
@@ -71664,8 +71665,8 @@
   },
   "4045655": {
     "date": "2017-12-12",
-    "uuid": "40b42c1b-086f-4e4a-b020-000abcdc89c7",
-    "slug": null,
+    "uuid": "f00a8ac8-182e-e9db-eb30-041e718745d6",
+    "slug": "description-of-the-security-update-for-microsoft-exchange-december-12-2017-f00a8ac8-182e-e9db-eb30-041e718745d6",
     "url": "https://support.microsoft.com/help/4045655",
     "uuid_any": [
       "40b42c1b-086f-4e4a-b020-000abcdc89c7",
@@ -71768,9 +71769,9 @@
     ]
   },
   "4022138": {
-    "date": "2018-10-09",
-    "uuid": "04683359-3e83-4d29-b5ce-751ce29495e9",
-    "slug": null,
+    "date": "2010-10-09",
+    "uuid": "d1963444-f03b-90d7-eda3-461f87bace77",
+    "slug": "description-of-the-security-update-for-powerpoint-viewer-2010-october-9-2018-d1963444-f03b-90d7-eda3-461f87bace77",
     "url": "https://support.microsoft.com/help/4022138",
     "uuid_x86": [
       "04683359-3e83-4d29-b5ce-751ce29495e9"
@@ -71883,8 +71884,8 @@
   },
   "4018588": {
     "date": "2017-07-11",
-    "uuid": "7b371517-20cc-4f74-b28e-e5ee70662828",
-    "slug": null,
+    "uuid": "4ab08096-04dc-a703-46b4-86c3872b72bf",
+    "slug": "description-of-the-security-update-for-microsoft-exchange-july-11-2017-4ab08096-04dc-a703-46b4-86c3872b72bf",
     "url": "https://support.microsoft.com/help/4018588",
     "uuid_any": [
       "7b371517-20cc-4f74-b28e-e5ee70662828",
@@ -71916,8 +71917,8 @@
   },
   "4036108": {
     "date": "2017-09-12",
-    "uuid": "3be382ad-525b-4782-a3fd-c4e74051ee44",
-    "slug": null,
+    "uuid": "783f06c7-08d6-52e3-f4e6-0d7967768347",
+    "slug": "description-of-the-security-update-for-microsoft-exchange-september-12-2017-783f06c7-08d6-52e3-f4e6-0d7967768347",
     "url": "https://support.microsoft.com/help/4036108",
     "uuid_any": [
       "3be382ad-525b-4782-a3fd-c4e74051ee44",
@@ -72336,9 +72337,9 @@
     ]
   },
   "4484191": {
-    "date": "2020-08-11",
-    "uuid": "0f21f417-dec8-4d6c-ba5e-263588bcf1d2",
-    "slug": null,
+    "date": "2010-08-11",
+    "uuid": "3dce8a7d-cda6-a093-40cf-0dad5279950f",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-august-11-2020-3dce8a7d-cda6-a093-40cf-0dad5279950f",
     "url": "https://support.microsoft.com/help/4484191",
     "uuid_any": [
       "0f21f417-dec8-4d6c-ba5e-263588bcf1d2",
@@ -72366,9 +72367,9 @@
     ]
   },
   "4484293": {
-    "date": "2020-04-14",
-    "uuid": "52f40537-a693-4ef6-8731-d906567cab79",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "6887bd10-667a-af26-b9fa-fea9874022b4",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-april-14-2020-6887bd10-667a-af26-b9fa-fea9874022b4",
     "url": "https://support.microsoft.com/help/4484293",
     "uuid_any": [
       "52f40537-a693-4ef6-8731-d906567cab79",
@@ -72376,9 +72377,9 @@
     ]
   },
   "4475597": {
-    "date": "2020-03-10",
-    "uuid": "40ebd361-f995-492e-bdb4-7b04e3a46d7a",
-    "slug": null,
+    "date": "2010-03-10",
+    "uuid": "c595b209-256c-b9d3-2d57-07b9bfec6f65",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-march-10-2020-c595b209-256c-b9d3-2d57-07b9bfec6f65",
     "url": "https://support.microsoft.com/help/4475597",
     "uuid_any": [
       "40ebd361-f995-492e-bdb4-7b04e3a46d7a",
@@ -72386,9 +72387,9 @@
     ]
   },
   "4484159": {
-    "date": "2019-11-12",
-    "uuid": "0421f05d-d3cc-4be1-9664-c5e62c60a6c0",
-    "slug": null,
+    "date": "2010-11-12",
+    "uuid": "4e8e6ce1-78c7-c49c-9d31-987e32bbaf86",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-november-12-2019-4e8e6ce1-78c7-c49c-9d31-987e32bbaf86",
     "url": "https://support.microsoft.com/help/4484159",
     "uuid_any": [
       "0421f05d-d3cc-4be1-9664-c5e62c60a6c0",
@@ -72396,9 +72397,9 @@
     ]
   },
   "4462176": {
-    "date": "2019-10-08",
-    "uuid": "272fe1c7-e816-44cf-895d-dabc605cdd1f",
-    "slug": null,
+    "date": "2010-10-08",
+    "uuid": "cb00ecaa-85d7-721c-ab51-210ed13d6063",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-october-8-2019-cb00ecaa-85d7-721c-ab51-210ed13d6063",
     "url": "https://support.microsoft.com/help/4462176",
     "uuid_any": [
       "272fe1c7-e816-44cf-895d-dabc605cdd1f",
@@ -72406,9 +72407,9 @@
     ]
   },
   "4475530": {
-    "date": "2019-08-13",
-    "uuid": "3fbdb30f-a333-4d48-9fd3-7d6faa619c81",
-    "slug": null,
+    "date": "2010-08-13",
+    "uuid": "97a72fb1-b3b2-3bfe-909a-90ec9a90be52",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-august-13-2019-97a72fb1-b3b2-3bfe-909a-90ec9a90be52",
     "url": "https://support.microsoft.com/help/4475530",
     "uuid_any": [
       "3fbdb30f-a333-4d48-9fd3-7d6faa619c81",
@@ -72416,9 +72417,9 @@
     ]
   },
   "4461611": {
-    "date": "2019-06-11",
-    "uuid": "32d33502-b9aa-4120-888a-dbb174a4caf4",
-    "slug": null,
+    "date": "2010-06-11",
+    "uuid": "1bad5181-3628-b966-6044-0a0772eca8ff",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-june-11-2019-1bad5181-3628-b966-6044-0a0772eca8ff",
     "url": "https://support.microsoft.com/help/4461611",
     "uuid_any": [
       "32d33502-b9aa-4120-888a-dbb174a4caf4",
@@ -72426,9 +72427,9 @@
     ]
   },
   "4461612": {
-    "date": "2019-01-08",
-    "uuid": "7175083e-e708-4bf8-82d1-9dd1f353001c",
-    "slug": null,
+    "date": "2010-01-08",
+    "uuid": "8d94ebd6-179a-3f7d-6b6c-739962de234c",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-january-8-2019-8d94ebd6-179a-3f7d-6b6c-739962de234c",
     "url": "https://support.microsoft.com/help/4461612",
     "uuid_any": [
       "7175083e-e708-4bf8-82d1-9dd1f353001c",
@@ -72436,9 +72437,9 @@
     ]
   },
   "4461569": {
-    "date": "2018-12-11",
-    "uuid": "2be2eec2-d5eb-4fd6-949c-76b0be2bb5b3",
-    "slug": null,
+    "date": "2010-12-11",
+    "uuid": "23fb8399-766e-563c-b0f0-0e6b38d63c6f",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-december-11-2018-23fb8399-766e-563c-b0f0-0e6b38d63c6f",
     "url": "https://support.microsoft.com/help/4461569",
     "uuid_any": [
       "2be2eec2-d5eb-4fd6-949c-76b0be2bb5b3",
@@ -72446,9 +72447,9 @@
     ]
   },
   "4011190": {
-    "date": "2018-11-13",
-    "uuid": "8a644c17-6cf8-42f7-a2d8-df0d1c21afd0",
-    "slug": null,
+    "date": "2010-11-13",
+    "uuid": "d2750b2e-e220-ec30-e89b-7c56dc47dcf5",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-november-13-2018-d2750b2e-e220-ec30-e89b-7c56dc47dcf5",
     "url": "https://support.microsoft.com/help/4011190",
     "uuid_any": [
       "8a644c17-6cf8-42f7-a2d8-df0d1c21afd0",
@@ -72456,9 +72457,9 @@
     ]
   },
   "4461520": {
-    "date": "2018-11-13",
-    "uuid": "5b103ac7-1d09-4841-af82-751464d3b749",
-    "slug": null,
+    "date": "2010-11-13",
+    "uuid": "d42e1dc9-1a72-0264-893f-a700bc3af06f",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-november-13-2018-d42e1dc9-1a72-0264-893f-a700bc3af06f",
     "url": "https://support.microsoft.com/help/4461520",
     "uuid_any": [
       "5b103ac7-1d09-4841-af82-751464d3b749",
@@ -72466,9 +72467,9 @@
     ]
   },
   "4092481": {
-    "date": "2018-10-09",
-    "uuid": "1a7dd594-50e7-4fcf-95e6-54022e75ebc7",
-    "slug": null,
+    "date": "2010-10-09",
+    "uuid": "aa8e9f87-df94-cc2d-2dcf-0077791b6aea",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-october-9-2018-aa8e9f87-df94-cc2d-2dcf-0077791b6aea",
     "url": "https://support.microsoft.com/help/4092481",
     "uuid_any": [
       "1a7dd594-50e7-4fcf-95e6-54022e75ebc7",
@@ -72486,9 +72487,9 @@
     ]
   },
   "4022197": {
-    "date": "2018-06-12",
-    "uuid": "0ff71103-c9d8-4666-bf55-af2180e2608b",
-    "slug": null,
+    "date": "2010-06-12",
+    "uuid": "ff84cd77-eb74-653c-2036-91c625f6e2b7",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-june-12-2018-ff84cd77-eb74-653c-2036-91c625f6e2b7",
     "url": "https://support.microsoft.com/help/4022197",
     "uuid_any": [
       "0ff71103-c9d8-4666-bf55-af2180e2608b",
@@ -72496,9 +72497,9 @@
     ]
   },
   "4022135": {
-    "date": "2018-05-08",
-    "uuid": "86bea0b6-4d84-48ab-9955-9cf6596a5ba6",
-    "slug": null,
+    "date": "2010-05-08",
+    "uuid": "a374d8b1-af26-6dbb-9ea9-1412901dc650",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-may-8-2018-a374d8b1-af26-6dbb-9ea9-1412901dc650",
     "url": "https://support.microsoft.com/help/4022135",
     "uuid_any": [
       "86bea0b6-4d84-48ab-9955-9cf6596a5ba6",
@@ -72516,9 +72517,9 @@
     ]
   },
   "4011705": {
-    "date": "2018-03-13",
-    "uuid": "052ec876-447a-41dc-bbd6-b7bd13576c64",
-    "slug": null,
+    "date": "2010-03-13",
+    "uuid": "1c1e82ba-4d24-ff16-1bcf-ff14ba459e4b",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-march-13-2018-1c1e82ba-4d24-ff16-1bcf-ff14ba459e4b",
     "url": "https://support.microsoft.com/help/4011705",
     "uuid_any": [
       "052ec876-447a-41dc-bbd6-b7bd13576c64",
@@ -72526,9 +72527,9 @@
     ]
   },
   "4011609": {
-    "date": "2018-01-09",
-    "uuid": "43d92014-8611-456b-9329-4f48319b400f",
-    "slug": null,
+    "date": "2010-01-09",
+    "uuid": "50788aea-ad5b-9eb3-48cf-85f33b62bcca",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-january-9-2018-50788aea-ad5b-9eb3-48cf-85f33b62bcca",
     "url": "https://support.microsoft.com/help/4011609",
     "uuid_any": [
       "43d92014-8611-456b-9329-4f48319b400f",
@@ -72536,9 +72537,9 @@
     ]
   },
   "4011267": {
-    "date": "2017-11-14",
-    "uuid": "8c8e2494-903c-41d9-8a69-f42582ff212c",
-    "slug": null,
+    "date": "2010-11-14",
+    "uuid": "0533d3a9-5236-429f-2578-c47e1a2b20ed",
+    "slug": "description-of-the-security-update-for-word-automation-services-on-sharepoint-server-2010-november-14-2017-0533d3a9-5236-429f-2578-c47e1a2b20ed",
     "url": "https://support.microsoft.com/help/4011267",
     "uuid_any": [
       "8c8e2494-903c-41d9-8a69-f42582ff212c",
@@ -72556,9 +72557,9 @@
     ]
   },
   "4011056": {
-    "date": "2017-09-12",
-    "uuid": "ec47164c-70e9-469c-bdc7-c3a668ad880f",
-    "slug": null,
+    "date": "2010-09-12",
+    "uuid": "e1717cab-3222-2f44-6c28-aaa52837bcdf",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-september-12-2017-e1717cab-3222-2f44-6c28-aaa52837bcdf",
     "url": "https://support.microsoft.com/help/4011056",
     "uuid_any": [
       "ec47164c-70e9-469c-bdc7-c3a668ad880f",
@@ -73265,9 +73266,9 @@
     ]
   },
   "4011600": {
-    "date": "2021-08-10",
-    "uuid": "962c36ab-2d23-4df1-9ba6-c6bac282a0d6",
-    "slug": null,
+    "date": "2013-08-10",
+    "uuid": "55fc4247-8a89-0ad5-dc12-f935037ea6e1",
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-august-10-2021-kb4011600-55fc4247-8a89-0ad5-dc12-f935037ea6e1",
     "url": "https://support.microsoft.com/help/4011600",
     "uuid_any": [
       "962c36ab-2d23-4df1-9ba6-c6bac282a0d6",
@@ -73305,9 +73306,9 @@
     ]
   },
   "4011698": {
-    "date": "2021-06-08",
-    "uuid": "d81d3837-9c88-472a-9c20-458435f4e270",
-    "slug": null,
+    "date": "2013-06-08",
+    "uuid": "93187954-fe43-eadf-6788-defd8c8b039c",
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-june-8-2021-kb4011698-93187954-fe43-eadf-6788-defd8c8b039c",
     "url": "https://support.microsoft.com/help/4011698",
     "uuid_any": [
       "d81d3837-9c88-472a-9c20-458435f4e270",
@@ -73455,9 +73456,9 @@
     ]
   },
   "4011581": {
-    "date": "2020-04-14",
-    "uuid": "10e38007-2df9-4f69-bc48-fa9b0bf1dc63",
-    "slug": null,
+    "date": "2013-04-14",
+    "uuid": "2cd9b5ea-e85b-b798-74de-b573c4072c5b",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-april-14-2020-2cd9b5ea-e85b-b798-74de-b573c4072c5b",
     "url": "https://support.microsoft.com/help/4011581",
     "uuid_any": [
       "10e38007-2df9-4f69-bc48-fa9b0bf1dc63",
@@ -73465,9 +73466,9 @@
     ]
   },
   "4011584": {
-    "date": "2020-04-14",
-    "uuid": "00f18a27-c828-43df-9062-ab7dfcf5a73f",
-    "slug": null,
+    "date": "2013-04-14",
+    "uuid": "8cd072bc-b197-d396-5401-e6dc883b9263",
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-april-14-2020-8cd072bc-b197-d396-5401-e6dc883b9263",
     "url": "https://support.microsoft.com/help/4011584",
     "uuid_any": [
       "00f18a27-c828-43df-9062-ab7dfcf5a73f",
@@ -73485,9 +73486,9 @@
     ]
   },
   "4018392": {
-    "date": "2018-08-14",
-    "uuid": "d5228a06-3cba-4606-b5b3-930f8824ac8d",
-    "slug": null,
+    "date": "2013-08-14",
+    "uuid": "bc305352-c342-a16f-fad7-a28a028b8190",
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-august-14-2018-bc305352-c342-a16f-fad7-a28a028b8190",
     "url": "https://support.microsoft.com/help/4018392",
     "uuid_any": [
       "d5228a06-3cba-4606-b5b3-930f8824ac8d",
@@ -73495,9 +73496,9 @@
     ]
   },
   "4011586": {
-    "date": "2018-04-10",
-    "uuid": "c8f615c4-9b08-4ceb-9514-269f0256210c",
-    "slug": null,
+    "date": "2013-04-10",
+    "uuid": "9ff62490-2ee7-a183-624f-e9944e38d5fa",
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-april-10-2018-9ff62490-2ee7-a183-624f-e9944e38d5fa",
     "url": "https://support.microsoft.com/help/4011586",
     "uuid_any": [
       "c8f615c4-9b08-4ceb-9514-269f0256210c",
@@ -73505,9 +73506,9 @@
     ]
   },
   "4011599": {
-    "date": "2018-01-09",
-    "uuid": "31dc8dcd-e0af-4229-b5e2-b5a9d6bf1b92",
-    "slug": null,
+    "date": "2013-01-09",
+    "uuid": "157a15c8-3e9f-3f65-99ce-2e37cd182dac",
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-january-9-2018-157a15c8-3e9f-3f65-99ce-2e37cd182dac",
     "url": "https://support.microsoft.com/help/4011599",
     "uuid_any": [
       "31dc8dcd-e0af-4229-b5e2-b5a9d6bf1b92",
@@ -74070,9 +74071,9 @@
     ]
   },
   "4471389": {
-    "date": "2019-01-08",
-    "uuid": "85cff4d4-d5f4-4501-a8c1-6d96eb15b193",
-    "slug": null,
+    "date": "2013-01-08",
+    "uuid": "5ab3c2c9-ac43-f03a-2a0f-9fd78e6ec3d3",
+    "slug": "description-of-the-security-update-for-microsoft-exchange-server-2019-2016-and-2013-january-8-2019-5ab3c2c9-ac43-f03a-2a0f-9fd78e6ec3d3",
     "url": "https://support.microsoft.com/help/4471389",
     "uuid_any": [
       "85cff4d4-d5f4-4501-a8c1-6d96eb15b193",
@@ -74082,9 +74083,9 @@
     ]
   },
   "4459266": {
-    "date": "2018-10-09",
-    "uuid": "035aaba7-ef54-4921-bab1-18ae7d9b0768",
-    "slug": null,
+    "date": "2016-10-09",
+    "uuid": "72833afd-5e15-ea9f-d07d-64833cc98b9e",
+    "slug": "description-of-the-security-update-for-microsoft-exchange-server-2013-and-2016-october-9-2018-72833afd-5e15-ea9f-d07d-64833cc98b9e",
     "url": "https://support.microsoft.com/help/4459266",
     "uuid_any": [
       "035aaba7-ef54-4921-bab1-18ae7d9b0768",
@@ -74093,9 +74094,9 @@
     ]
   },
   "4340731": {
-    "date": "2018-08-14",
-    "uuid": "236458e2-4e58-43d6-8ad4-d503e8b19347",
-    "slug": null,
+    "date": "2016-08-14",
+    "uuid": "6217a124-84ac-63d1-38c7-7f36d74a7d3f",
+    "slug": "description-of-the-security-update-for-microsoft-exchange-server-2013-and-2016-august-14-2018-6217a124-84ac-63d1-38c7-7f36d74a7d3f",
     "url": "https://support.microsoft.com/help/4340731",
     "uuid_any": [
       "236458e2-4e58-43d6-8ad4-d503e8b19347",
@@ -74210,9 +74211,9 @@
     ]
   },
   "4468741": {
-    "date": "2018-12-11",
-    "uuid": "1be74b8c-060e-4860-a895-5c1ec3d33060",
-    "slug": null,
+    "date": "2016-12-11",
+    "uuid": "544aad8a-df03-4e1d-49fc-dfd19c1ca617",
+    "slug": "description-of-the-security-update-for-the-tampering-vulnerability-in-microsoft-exchange-server-2016-december-11-2018-544aad8a-df03-4e1d-49fc-dfd19c1ca617",
     "url": "https://support.microsoft.com/help/4468741",
     "uuid_any": [
       "1be74b8c-060e-4860-a895-5c1ec3d33060",
@@ -74231,8 +74232,8 @@
   },
   "4019088": {
     "date": "2017-08-08",
-    "uuid": "89d0b97e-c24f-45e7-9339-4bb561eaee8e",
-    "slug": null,
+    "uuid": "63106436-6d35-3007-0a66-b02f7fdddffb",
+    "slug": "kb4019088-description-of-the-security-update-for-sql-server-2016-rtm-gdr-august-8-2017-63106436-6d35-3007-0a66-b02f7fdddffb",
     "url": "https://support.microsoft.com/help/4019088",
     "uuid_any": [
       "89d0b97e-c24f-45e7-9339-4bb561eaee8e"
@@ -74800,9 +74801,9 @@
     ]
   },
   "4504703": {
-    "date": "2021-03-09",
-    "uuid": "9fb55d76-86da-4394-9f05-3aa1b5922eff",
-    "slug": null,
+    "date": "2010-03-09",
+    "uuid": "85cc872c-c9bc-25d8-9278-c04b9550fb9b",
+    "slug": "description-of-the-security-update-for-office-2010-march-9-2021-kb4504703-85cc872c-c9bc-25d8-9278-c04b9550fb9b",
     "url": "https://support.microsoft.com/help/4504703",
     "uuid_x64": [
       "9fb55d76-86da-4394-9f05-3aa1b5922eff"
@@ -75076,9 +75077,9 @@
     ]
   },
   "4484126": {
-    "date": "2020-04-14",
-    "uuid": "013ef2c3-cecd-4adc-9fb4-3d00bfb6f461",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "97e388c2-8cab-8206-5c0e-ba4d3a5923a0",
+    "slug": "description-of-the-security-update-for-office-2010-april-14-2020-97e388c2-8cab-8206-5c0e-ba4d3a5923a0",
     "url": "https://support.microsoft.com/help/4484126",
     "uuid_x64": [
       "013ef2c3-cecd-4adc-9fb4-3d00bfb6f461"
@@ -75088,9 +75089,9 @@
     ]
   },
   "4484266": {
-    "date": "2020-04-14",
-    "uuid": "0c05ab27-1796-4f27-a234-89b15a8261b1",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "b5082cae-19d1-13c8-aa2a-2edbabbd4dbe",
+    "slug": "description-of-the-security-update-for-office-2010-april-14-2020-b5082cae-19d1-13c8-aa2a-2edbabbd4dbe",
     "url": "https://support.microsoft.com/help/4484266",
     "uuid_x64": [
       "0c05ab27-1796-4f27-a234-89b15a8261b1"
@@ -75100,9 +75101,9 @@
     ]
   },
   "4484294": {
-    "date": "2020-04-14",
-    "uuid": "121afa3b-443e-4136-9cbd-503fd0dd4134",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "90093ee3-9ccc-8c3e-237e-5ed1adf0195b",
+    "slug": "description-of-the-security-update-for-office-2010-april-14-2020-90093ee3-9ccc-8c3e-237e-5ed1adf0195b",
     "url": "https://support.microsoft.com/help/4484294",
     "uuid_x64": [
       "121afa3b-443e-4136-9cbd-503fd0dd4134"
@@ -75112,9 +75113,9 @@
     ]
   },
   "4484238": {
-    "date": "2020-04-14",
-    "uuid": "c9805b1b-e4e4-4179-91c5-fb3a57aa3368",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "0801ad87-1891-aed5-8e3d-9369f393d13e",
+    "slug": "description-of-the-security-update-for-office-2010-april-14-2020-0801ad87-1891-aed5-8e3d-9369f393d13e",
     "url": "https://support.microsoft.com/help/4484238",
     "uuid_x64": [
       "c9805b1b-e4e4-4179-91c5-fb3a57aa3368"
@@ -75136,9 +75137,9 @@
     ]
   },
   "4032216": {
-    "date": "2020-04-14",
-    "uuid": "a86a09ca-aea1-4fb9-94a5-a481850c9fca",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "3129285d-bfe9-e403-7c9b-1ba157208a9a",
+    "slug": "description-of-the-security-update-for-publisher-2010-april-14-2020-3129285d-bfe9-e403-7c9b-1ba157208a9a",
     "url": "https://support.microsoft.com/help/4032216",
     "uuid_x64": [
       "a86a09ca-aea1-4fb9-94a5-a481850c9fca"
@@ -75148,9 +75149,9 @@
     ]
   },
   "4484132": {
-    "date": "2020-04-14",
-    "uuid": "558c0ec4-9767-4231-bce2-01c7ec39eb3e",
-    "slug": null,
+    "date": "2010-04-14",
+    "uuid": "42fb4939-900e-379e-0f69-fd006e8c3d42",
+    "slug": "description-of-the-security-update-for-project-2010-april-14-2020-42fb4939-900e-379e-0f69-fd006e8c3d42",
     "url": "https://support.microsoft.com/help/4484132",
     "uuid_x64": [
       "558c0ec4-9767-4231-bce2-01c7ec39eb3e"
@@ -75160,9 +75161,9 @@
     ]
   },
   "4484237": {
-    "date": "2020-03-10",
-    "uuid": "a7ca7980-cb0e-41d3-8d73-ea3a9b87b941",
-    "slug": null,
+    "date": "2010-03-10",
+    "uuid": "b89f835e-6c8c-a226-6f60-82f3301be1ce",
+    "slug": "description-of-the-security-update-for-office-2010-march-10-2020-b89f835e-6c8c-a226-6f60-82f3301be1ce",
     "url": "https://support.microsoft.com/help/4484237",
     "uuid_x64": [
       "a7ca7980-cb0e-41d3-8d73-ea3a9b87b941"
@@ -75172,9 +75173,9 @@
     ]
   },
   "4484236": {
-    "date": "2020-01-14",
-    "uuid": "8d4d0487-ff25-4699-9059-b2cc966f5dd4",
-    "slug": null,
+    "date": "2010-01-14",
+    "uuid": "db75c89f-8af4-7676-de16-d949f4f19fa3",
+    "slug": "description-of-the-security-update-for-office-2010-january-14-2020-db75c89f-8af4-7676-de16-d949f4f19fa3",
     "url": "https://support.microsoft.com/help/4484236",
     "uuid_x64": [
       "8d4d0487-ff25-4699-9059-b2cc966f5dd4"
@@ -75184,9 +75185,9 @@
     ]
   },
   "4475598": {
-    "date": "2019-12-10",
-    "uuid": "40572262-d83f-4d09-9f43-c142c953257d",
-    "slug": null,
+    "date": "2010-12-10",
+    "uuid": "d6bf47fa-8a29-1cbc-7183-5c44ce61496c",
+    "slug": "description-of-the-security-update-for-office-2010-december-10-2019-d6bf47fa-8a29-1cbc-7183-5c44ce61496c",
     "url": "https://support.microsoft.com/help/4475598",
     "uuid_x64": [
       "40572262-d83f-4d09-9f43-c142c953257d"
@@ -75196,9 +75197,9 @@
     ]
   },
   "4484192": {
-    "date": "2019-12-10",
-    "uuid": "b9c4e76d-db94-4fd4-af37-fd989c3e67d0",
-    "slug": null,
+    "date": "2010-12-10",
+    "uuid": "82ce1f63-3c22-6fa4-9eae-04c59404b274",
+    "slug": "description-of-the-security-update-for-office-2010-december-10-2019-82ce1f63-3c22-6fa4-9eae-04c59404b274",
     "url": "https://support.microsoft.com/help/4484192",
     "uuid_x64": [
       "b9c4e76d-db94-4fd4-af37-fd989c3e67d0"
@@ -75208,9 +75209,9 @@
     ]
   },
   "4484193": {
-    "date": "2019-12-10",
-    "uuid": "a8da664b-0ed4-49b3-9a5c-d1347b605575",
-    "slug": null,
+    "date": "2010-12-10",
+    "uuid": "64fba82f-f38b-bba3-1877-0909617c8cb4",
+    "slug": "description-of-the-security-update-for-office-2010-december-10-2019-64fba82f-f38b-bba3-1877-0909617c8cb4",
     "url": "https://support.microsoft.com/help/4484193",
     "uuid_x64": [
       "a8da664b-0ed4-49b3-9a5c-d1347b605575"
@@ -75220,9 +75221,9 @@
     ]
   },
   "4484160": {
-    "date": "2019-11-12",
-    "uuid": "a3cca6c9-4815-4af8-948a-4408804d4965",
-    "slug": null,
+    "date": "2010-11-12",
+    "uuid": "57825c7c-564d-2189-5138-5b12c480db7f",
+    "slug": "description-of-the-security-update-for-office-2010-november-12-2019-57825c7c-564d-2189-5138-5b12c480db7f",
     "url": "https://support.microsoft.com/help/4484160",
     "uuid_x64": [
       "a3cca6c9-4815-4af8-948a-4408804d4965"
@@ -75232,9 +75233,9 @@
     ]
   },
   "4484127": {
-    "date": "2019-11-12",
-    "uuid": "4ea3ff73-a6dd-4955-93e2-e5430bc9620a",
-    "slug": null,
+    "date": "2010-11-12",
+    "uuid": "90f321b8-8226-7212-dd20-557c4252ce1d",
+    "slug": "description-of-the-security-update-for-office-2010-november-12-2019-90f321b8-8226-7212-dd20-557c4252ce1d",
     "url": "https://support.microsoft.com/help/4484127",
     "uuid_x64": [
       "4ea3ff73-a6dd-4955-93e2-e5430bc9620a"
@@ -75244,9 +75245,9 @@
     ]
   },
   "4475569": {
-    "date": "2019-10-08",
-    "uuid": "9dc55e8b-9a16-4301-b341-1bf782e15d77",
-    "slug": null,
+    "date": "2010-10-08",
+    "uuid": "5a820585-f47b-1ad5-ce26-8991b416d534",
+    "slug": "description-of-the-security-update-for-office-2010-october-8-2019-5a820585-f47b-1ad5-ce26-8991b416d534",
     "url": "https://support.microsoft.com/help/4475569",
     "uuid_x64": [
       "9dc55e8b-9a16-4301-b341-1bf782e15d77"
@@ -75256,9 +75257,9 @@
     ]
   },
   "4464566": {
-    "date": "2019-09-10",
-    "uuid": "09d65ea4-24e3-498e-ae7e-321628ffe098",
-    "slug": null,
+    "date": "2010-09-10",
+    "uuid": "19fa2985-51f3-fee5-64e6-d55447e9c75c",
+    "slug": "description-of-the-security-update-for-office-2010-september-10-2019-19fa2985-51f3-fee5-64e6-d55447e9c75c",
     "url": "https://support.microsoft.com/help/4464566",
     "uuid_x64": [
       "09d65ea4-24e3-498e-ae7e-321628ffe098"
@@ -75268,9 +75269,9 @@
     ]
   },
   "4475599": {
-    "date": "2019-09-10",
-    "uuid": "76187d58-e8a6-441f-9275-7027ef4fd0bb",
-    "slug": null,
+    "date": "2010-09-10",
+    "uuid": "4acf14ac-7def-10c2-e725-08d4f4246294",
+    "slug": "description-of-the-security-update-for-office-2010-september-10-2019-4acf14ac-7def-10c2-e725-08d4f4246294",
     "url": "https://support.microsoft.com/help/4475599",
     "uuid_x64": [
       "76187d58-e8a6-441f-9275-7027ef4fd0bb"
@@ -75280,9 +75281,9 @@
     ]
   },
   "4461631": {
-    "date": "2019-09-10",
-    "uuid": "ffa69ae0-31bf-4eda-916d-172ae0899659",
-    "slug": null,
+    "date": "2010-09-10",
+    "uuid": "23a52d65-b172-d893-f649-51e8103a52bb",
+    "slug": "description-of-the-security-update-for-project-2010-september-10-2019-23a52d65-b172-d893-f649-51e8103a52bb",
     "url": "https://support.microsoft.com/help/4461631",
     "uuid_x64": [
       "ffa69ae0-31bf-4eda-916d-172ae0899659"
@@ -75292,9 +75293,9 @@
     ]
   },
   "4475506": {
-    "date": "2019-08-13",
-    "uuid": "0a9b8257-f293-45d8-89b4-95d312443d0a",
-    "slug": null,
+    "date": "2010-08-13",
+    "uuid": "114ebac5-55de-f9da-3ee3-62e5dd1cd667",
+    "slug": "description-of-the-security-update-for-office-2010-august-13-2019-114ebac5-55de-f9da-3ee3-62e5dd1cd667",
     "url": "https://support.microsoft.com/help/4475506",
     "uuid_x64": [
       "0a9b8257-f293-45d8-89b4-95d312443d0a"
@@ -75304,9 +75305,9 @@
     ]
   },
   "4475531": {
-    "date": "2019-08-13",
-    "uuid": "dbd6b00d-a4ba-4d76-8b5d-3da62d96e8b5",
-    "slug": null,
+    "date": "2010-08-13",
+    "uuid": "a4cbfbc7-526b-2de0-c360-b5074412a062",
+    "slug": "description-of-the-security-update-for-office-2010-august-13-2019-a4cbfbc7-526b-2de0-c360-b5074412a062",
     "url": "https://support.microsoft.com/help/4475531",
     "uuid_x64": [
       "dbd6b00d-a4ba-4d76-8b5d-3da62d96e8b5"
@@ -75316,9 +75317,9 @@
     ]
   },
   "4462224": {
-    "date": "2019-07-09",
-    "uuid": "13338da3-b701-4812-852c-0657b89ba921",
-    "slug": null,
+    "date": "2010-07-09",
+    "uuid": "a50a151b-0a56-fb0f-787a-1f1908e75f9a",
+    "slug": "description-of-the-security-update-for-office-2010-july-9-2019-a50a151b-0a56-fb0f-787a-1f1908e75f9a",
     "url": "https://support.microsoft.com/help/4462224",
     "uuid_x64": [
       "13338da3-b701-4812-852c-0657b89ba921"
@@ -75328,9 +75329,9 @@
     ]
   },
   "4462178": {
-    "date": "2019-06-11",
-    "uuid": "e26c6ddf-437f-4ba8-8d4a-b82fe47e59ea",
-    "slug": null,
+    "date": "2010-06-11",
+    "uuid": "f6c0f094-41b5-8342-1850-e086c68c46cc",
+    "slug": "description-of-the-security-update-for-office-2010-june-11-2019-f6c0f094-41b5-8342-1850-e086c68c46cc",
     "url": "https://support.microsoft.com/help/4462178",
     "uuid_x64": [
       "e26c6ddf-437f-4ba8-8d4a-b82fe47e59ea"
@@ -75340,9 +75341,9 @@
     ]
   },
   "4464567": {
-    "date": "2019-05-14",
-    "uuid": "d98cfda4-77af-48cc-89c5-7147fdc61518",
-    "slug": null,
+    "date": "2010-05-14",
+    "uuid": "970ca9cf-2226-9d66-1c89-2d53e38b0172",
+    "slug": "description-of-the-security-update-for-office-2010-may-14-2019-970ca9cf-2226-9d66-1c89-2d53e38b0172",
     "url": "https://support.microsoft.com/help/4464567",
     "uuid_x64": [
       "d98cfda4-77af-48cc-89c5-7147fdc61518"
@@ -75352,9 +75353,9 @@
     ]
   },
   "4464520": {
-    "date": "2019-04-09",
-    "uuid": "db76077e-c075-472c-9d33-8060b049ff96",
-    "slug": null,
+    "date": "2010-04-09",
+    "uuid": "0388ae40-f82d-e88f-8960-fb151fcf1ffe",
+    "slug": "description-of-the-security-update-for-office-2010-april-9-2019-0388ae40-f82d-e88f-8960-fb151fcf1ffe",
     "url": "https://support.microsoft.com/help/4464520",
     "uuid_x64": [
       "db76077e-c075-472c-9d33-8060b049ff96"
@@ -75364,9 +75365,9 @@
     ]
   },
   "4462223": {
-    "date": "2019-04-09",
-    "uuid": "3abacd14-35b1-4683-bc82-2c8c60042dd5",
-    "slug": null,
+    "date": "2010-04-09",
+    "uuid": "6a9a18eb-c03d-7d5a-6daa-9f289e155317",
+    "slug": "description-of-the-security-update-for-office-2010-april-9-2019-6a9a18eb-c03d-7d5a-6daa-9f289e155317",
     "url": "https://support.microsoft.com/help/4462223",
     "uuid_x64": [
       "3abacd14-35b1-4683-bc82-2c8c60042dd5"
@@ -75376,9 +75377,9 @@
     ]
   },
   "4462226": {
-    "date": "2019-03-12",
-    "uuid": "3211acf5-1a44-4107-aa5b-5afca22942c0",
-    "slug": null,
+    "date": "2010-03-12",
+    "uuid": "cae9f497-4742-c2b4-5905-08c56fcf7d32",
+    "slug": "description-of-the-security-update-for-office-2010-march-12-2019-cae9f497-4742-c2b4-5905-08c56fcf7d32",
     "url": "https://support.microsoft.com/help/4462226",
     "uuid_x64": [
       "3211acf5-1a44-4107-aa5b-5afca22942c0"
@@ -75400,9 +75401,9 @@
     ]
   },
   "4462177": {
-    "date": "2019-02-12",
-    "uuid": "0fb2d09a-371a-4287-8679-181967680c4b",
-    "slug": null,
+    "date": "2010-02-12",
+    "uuid": "c10b94db-c49e-6a35-060d-b3cc08dd9995",
+    "slug": "description-of-the-security-update-for-office-2010-february-12-2019-c10b94db-c49e-6a35-060d-b3cc08dd9995",
     "url": "https://support.microsoft.com/help/4462177",
     "uuid_x64": [
       "0fb2d09a-371a-4287-8679-181967680c4b"
@@ -75412,9 +75413,9 @@
     ]
   },
   "4462174": {
-    "date": "2019-02-12",
-    "uuid": "c79bd351-53c2-4a00-aafc-63d65722a1d7",
-    "slug": null,
+    "date": "2010-02-12",
+    "uuid": "0b345d5a-482c-c723-441b-87f6bbab4e2b",
+    "slug": "description-of-the-security-update-for-office-2010-february-12-2019-0b345d5a-482c-c723-441b-87f6bbab4e2b",
     "url": "https://support.microsoft.com/help/4462174",
     "uuid_x64": [
       "c79bd351-53c2-4a00-aafc-63d65722a1d7"
@@ -75436,9 +75437,9 @@
     ]
   },
   "4461617": {
-    "date": "2019-01-08",
-    "uuid": "c9dc78ba-6daa-4de8-9672-c6183c57707c",
-    "slug": null,
+    "date": "2010-01-08",
+    "uuid": "c253cee6-30e0-29d1-7674-e20fc2d41f35",
+    "slug": "description-of-the-security-update-for-office-2010-january-8-2019-c253cee6-30e0-29d1-7674-e20fc2d41f35",
     "url": "https://support.microsoft.com/help/4461617",
     "uuid_x64": [
       "c9dc78ba-6daa-4de8-9672-c6183c57707c"
@@ -75448,9 +75449,9 @@
     ]
   },
   "4461614": {
-    "date": "2019-01-08",
-    "uuid": "8c30052a-6e54-4e80-b88c-566905614c40",
-    "slug": null,
+    "date": "2010-01-08",
+    "uuid": "2383c8d2-39cd-7535-e270-35605bc8ad7b",
+    "slug": "description-of-the-security-update-for-office-2010-january-8-2019-2383c8d2-39cd-7535-e270-35605bc8ad7b",
     "url": "https://support.microsoft.com/help/4461614",
     "uuid_x64": [
       "8c30052a-6e54-4e80-b88c-566905614c40"
@@ -75460,9 +75461,9 @@
     ]
   },
   "4461570": {
-    "date": "2018-12-11",
-    "uuid": "f0fd71c7-223c-4def-ab0f-9c14aa744194",
-    "slug": null,
+    "date": "2010-12-11",
+    "uuid": "20ae6e8b-07ad-1656-de37-57714a38978f",
+    "slug": "description-of-the-security-update-for-office-2010-december-11-2018-20ae6e8b-07ad-1656-de37-57714a38978f",
     "url": "https://support.microsoft.com/help/4461570",
     "uuid_x64": [
       "f0fd71c7-223c-4def-ab0f-9c14aa744194"
@@ -75472,9 +75473,9 @@
     ]
   },
   "4032218": {
-    "date": "2018-11-13",
-    "uuid": "86698a86-30d1-42ba-b8a6-5ed654d1018f",
-    "slug": null,
+    "date": "2010-11-13",
+    "uuid": "f4cfcf77-acc5-88f7-fb3a-7784d38596ce",
+    "slug": "description-of-the-security-update-for-office-2010-november-13-2018-f4cfcf77-acc5-88f7-fb3a-7784d38596ce",
     "url": "https://support.microsoft.com/help/4032218",
     "uuid_x64": [
       "86698a86-30d1-42ba-b8a6-5ed654d1018f"
@@ -75496,9 +75497,9 @@
     ]
   },
   "4461524": {
-    "date": "2018-11-13",
-    "uuid": "0e0bc9ce-c0e6-4c04-af03-e8468c4fcd74",
-    "slug": null,
+    "date": "2010-11-13",
+    "uuid": "fb87ac8a-954d-5a85-0850-61eace919b9c",
+    "slug": "description-of-the-security-update-for-office-2010-november-13-2018-fb87ac8a-954d-5a85-0850-61eace919b9c",
     "url": "https://support.microsoft.com/help/4461524",
     "uuid_x64": [
       "0e0bc9ce-c0e6-4c04-af03-e8468c4fcd74"
@@ -75508,9 +75509,9 @@
     ]
   },
   "4022147": {
-    "date": "2018-11-13",
-    "uuid": "52373829-9db9-4c6e-ac0e-b17b03892d14",
-    "slug": null,
+    "date": "2010-11-13",
+    "uuid": "e3ff3ea9-c579-b2d4-6646-43060ce2cf6f",
+    "slug": "description-of-the-security-update-for-project-2010-november-13-2018-e3ff3ea9-c579-b2d4-6646-43060ce2cf6f",
     "url": "https://support.microsoft.com/help/4022147",
     "uuid_x64": [
       "52373829-9db9-4c6e-ac0e-b17b03892d14"
@@ -75520,9 +75521,9 @@
     ]
   },
   "4092437": {
-    "date": "2018-10-09",
-    "uuid": "450af966-b2fe-450b-83dd-9e2c74953193",
-    "slug": null,
+    "date": "2010-10-09",
+    "uuid": "ccfb1ce1-0c31-23d5-c80b-da9713cc084e",
+    "slug": "description-of-the-security-update-for-office-2010-october-9-2018-ccfb1ce1-0c31-23d5-c80b-da9713cc084e",
     "url": "https://support.microsoft.com/help/4092437",
     "uuid_x64": [
       "450af966-b2fe-450b-83dd-9e2c74953193"
@@ -75532,9 +75533,9 @@
     ]
   },
   "4092483": {
-    "date": "2018-10-09",
-    "uuid": "b95b4b9d-916a-431f-9e60-1bda7d9b97dc",
-    "slug": null,
+    "date": "2010-10-09",
+    "uuid": "17aeddff-a834-a502-53fd-5ff01673f04e",
+    "slug": "description-of-the-security-update-for-office-2010-october-9-2018-17aeddff-a834-a502-53fd-5ff01673f04e",
     "url": "https://support.microsoft.com/help/4092483",
     "uuid_x64": [
       "b95b4b9d-916a-431f-9e60-1bda7d9b97dc"
@@ -75556,9 +75557,9 @@
     ]
   },
   "4022198": {
-    "date": "2018-08-14",
-    "uuid": "031d6e18-84ad-4839-9a7f-4a470b9c8ebc",
-    "slug": null,
+    "date": "2010-08-14",
+    "uuid": "8c66aa48-cb49-8de9-7d74-2cac3eaf41b9",
+    "slug": "description-of-the-security-update-for-office-2010-august-14-2018-8c66aa48-cb49-8de9-7d74-2cac3eaf41b9",
     "url": "https://support.microsoft.com/help/4022198",
     "uuid_x64": [
       "031d6e18-84ad-4839-9a7f-4a470b9c8ebc"
@@ -75568,9 +75569,9 @@
     ]
   },
   "4022208": {
-    "date": "2018-07-10",
-    "uuid": "511079bf-e558-4be2-a5fe-dc828c19c8ff",
-    "slug": null,
+    "date": "2010-07-10",
+    "uuid": "08054da1-af84-8df3-f207-0b1fa2cb68f5",
+    "slug": "description-of-the-security-update-for-office-2010-july-10-2018-08054da1-af84-8df3-f207-0b1fa2cb68f5",
     "url": "https://support.microsoft.com/help/4022208",
     "uuid_x64": [
       "511079bf-e558-4be2-a5fe-dc828c19c8ff"
@@ -75580,9 +75581,9 @@
     ]
   },
   "4022206": {
-    "date": "2018-07-10",
-    "uuid": "7a7f49fc-15e8-4760-b750-e7c57d1bdb02",
-    "slug": null,
+    "date": "2010-07-10",
+    "uuid": "c2ae8fc3-112b-099d-e970-e46c6d24f05b",
+    "slug": "description-of-the-security-update-for-office-2010-july-10-2018-c2ae8fc3-112b-099d-e970-e46c6d24f05b",
     "url": "https://support.microsoft.com/help/4022206",
     "uuid_x64": [
       "7a7f49fc-15e8-4760-b750-e7c57d1bdb02"
@@ -75592,9 +75593,9 @@
     ]
   },
   "4022200": {
-    "date": "2018-07-10",
-    "uuid": "5e56bb37-37bc-455c-bf4c-cb13d8f9df01",
-    "slug": null,
+    "date": "2010-07-10",
+    "uuid": "acc9cccb-111e-f3af-cd60-480d33285a23",
+    "slug": "description-of-the-security-update-for-office-2010-july-10-2018-acc9cccb-111e-f3af-cd60-480d33285a23",
     "url": "https://support.microsoft.com/help/4022200",
     "uuid_x64": [
       "5e56bb37-37bc-455c-bf4c-cb13d8f9df01"
@@ -75616,9 +75617,9 @@
     ]
   },
   "4022199": {
-    "date": "2018-06-12",
-    "uuid": "127e5074-c194-426e-8e2f-f03c9738884d",
-    "slug": null,
+    "date": "2010-06-12",
+    "uuid": "fe97ce5b-afff-069b-b426-3ded2bef8f56",
+    "slug": "description-of-the-security-update-for-office-2010-june-12-2018-fe97ce5b-afff-069b-b426-3ded2bef8f56",
     "url": "https://support.microsoft.com/help/4022199",
     "uuid_x64": [
       "127e5074-c194-426e-8e2f-f03c9738884d"
@@ -75640,9 +75641,9 @@
     ]
   },
   "4011186": {
-    "date": "2018-06-12",
-    "uuid": "ea59b9dc-1c78-42c5-8b66-4284680400ae",
-    "slug": null,
+    "date": "2010-06-12",
+    "uuid": "271ee63b-c718-b880-8d0b-869dec9e4e7f",
+    "slug": "description-of-the-security-update-for-publisher-2010-june-12-2018-271ee63b-c718-b880-8d0b-869dec9e4e7f",
     "url": "https://support.microsoft.com/help/4011186",
     "uuid_x64": [
       "ea59b9dc-1c78-42c5-8b66-4284680400ae"
@@ -75652,9 +75653,9 @@
     ]
   },
   "4022139": {
-    "date": "2018-05-08",
-    "uuid": "0786cfc8-7f1b-4a84-b23c-4dd3ed7c81dc",
-    "slug": null,
+    "date": "2010-05-08",
+    "uuid": "765f5e77-069f-1614-8524-4da3c3a496a3",
+    "slug": "description-of-the-security-update-for-office-2010-may-8-2018-765f5e77-069f-1614-8524-4da3c3a496a3",
     "url": "https://support.microsoft.com/help/4022139",
     "uuid_x64": [
       "0786cfc8-7f1b-4a84-b23c-4dd3ed7c81dc"
@@ -75664,9 +75665,9 @@
     ]
   },
   "4022137": {
-    "date": "2018-05-08",
-    "uuid": "ea7f13cd-f59c-44f3-a35c-261ec9627f11",
-    "slug": null,
+    "date": "2010-05-08",
+    "uuid": "7764cf40-9bfd-3e89-5a25-52bd6c6e989d",
+    "slug": "description-of-the-security-update-for-office-2010-may-8-2018-7764cf40-9bfd-3e89-5a25-52bd6c6e989d",
     "url": "https://support.microsoft.com/help/4022137",
     "uuid_x64": [
       "ea7f13cd-f59c-44f3-a35c-261ec9627f11"
@@ -75676,9 +75677,9 @@
     ]
   },
   "4011275": {
-    "date": "2018-05-08",
-    "uuid": "95080ff8-34d2-4d91-9427-4a498ad29a6e",
-    "slug": null,
+    "date": "2010-05-08",
+    "uuid": "b691d0ea-d777-2018-c768-8250a929954c",
+    "slug": "description-of-the-security-update-for-office-2010-may-8-2018-b691d0ea-d777-2018-c768-8250a929954c",
     "url": "https://support.microsoft.com/help/4011275",
     "uuid_x64": [
       "95080ff8-34d2-4d91-9427-4a498ad29a6e"
@@ -75688,9 +75689,9 @@
     ]
   },
   "4011274": {
-    "date": "2018-05-08",
-    "uuid": "3d8af338-3015-4a19-b3ec-431a9a1c867e",
-    "slug": null,
+    "date": "2010-05-08",
+    "uuid": "82f0beb9-4d64-b7d5-a177-43575d759fd6",
+    "slug": "description-of-the-security-update-for-office-2010-may-8-2018-82f0beb9-4d64-b7d5-a177-43575d759fd6",
     "url": "https://support.microsoft.com/help/4011274",
     "uuid_x64": [
       "3d8af338-3015-4a19-b3ec-431a9a1c867e"
@@ -75736,9 +75737,9 @@
     ]
   },
   "4011673": {
-    "date": "2018-03-13",
-    "uuid": "704b4474-c9c5-450c-a90d-bf362dd70fcc",
-    "slug": null,
+    "date": "2010-03-13",
+    "uuid": "dece64dd-dbdb-a739-7d6a-c7ac2550449b",
+    "slug": "description-of-the-security-update-for-office-2010-march-13-2018-dece64dd-dbdb-a739-7d6a-c7ac2550449b",
     "url": "https://support.microsoft.com/help/4011673",
     "uuid_x64": [
       "704b4474-c9c5-450c-a90d-bf362dd70fcc"
@@ -75760,9 +75761,9 @@
     ]
   },
   "4011707": {
-    "date": "2018-02-13",
-    "uuid": "e1bf6b99-b27d-4871-b265-dfc8341508d6",
-    "slug": null,
+    "date": "2010-02-13",
+    "uuid": "4f59602f-8ce7-e332-0504-a5b73fa5ccb5",
+    "slug": "description-of-the-security-update-for-office-2010-february-13-2018-4f59602f-8ce7-e332-0504-a5b73fa5ccb5",
     "url": "https://support.microsoft.com/help/4011707",
     "uuid_x64": [
       "e1bf6b99-b27d-4871-b265-dfc8341508d6"
@@ -75772,9 +75773,9 @@
     ]
   },
   "4011610": {
-    "date": "2018-01-09",
-    "uuid": "0cacac60-0e56-4108-a789-dd8a80f5b64f",
-    "slug": null,
+    "date": "2010-01-09",
+    "uuid": "a2265330-3a99-0962-a214-7be79a5f0bb4",
+    "slug": "description-of-the-security-update-for-office-2010-january-9-2018-a2265330-3a99-0962-a214-7be79a5f0bb4",
     "url": "https://support.microsoft.com/help/4011610",
     "uuid_x64": [
       "0cacac60-0e56-4108-a789-dd8a80f5b64f",
@@ -75856,9 +75857,9 @@
     ]
   },
   "4011658": {
-    "date": "2018-01-09",
-    "uuid": "d9881fdc-c105-48fd-9db6-4dfbbc38cb30",
-    "slug": null,
+    "date": "2010-01-09",
+    "uuid": "314ed416-3034-3cc1-46b0-0bd17f41d6ea",
+    "slug": "description-of-the-security-update-for-office-2010-january-9-2018-314ed416-3034-3cc1-46b0-0bd17f41d6ea",
     "url": "https://support.microsoft.com/help/4011658",
     "uuid_x64": [
       "d9881fdc-c105-48fd-9db6-4dfbbc38cb30"
@@ -75868,9 +75869,9 @@
     ]
   },
   "4011611": {
-    "date": "2018-01-09",
-    "uuid": "01b2ce6b-200e-4e54-8874-ee45d5f12ef7",
-    "slug": null,
+    "date": "2010-01-09",
+    "uuid": "7b2cb224-08ae-5e5d-5a10-4c988b4a0cc4",
+    "slug": "description-of-the-security-update-for-office-2010-january-9-2018-7b2cb224-08ae-5e5d-5a10-4c988b4a0cc4",
     "url": "https://support.microsoft.com/help/4011611",
     "uuid_x64": [
       "01b2ce6b-200e-4e54-8874-ee45d5f12ef7"
@@ -75880,9 +75881,9 @@
     ]
   },
   "4011612": {
-    "date": "2017-12-12",
-    "uuid": "8c0e84f3-1d9c-4794-b5e5-639c12f3f87b",
-    "slug": null,
+    "date": "2010-12-12",
+    "uuid": "6e87198e-9d1b-507d-72eb-92761bf97190",
+    "slug": "description-of-the-security-update-for-office-2010-december-12-2017-6e87198e-9d1b-507d-72eb-92761bf97190",
     "url": "https://support.microsoft.com/help/4011612",
     "uuid_x64": [
       "8c0e84f3-1d9c-4794-b5e5-639c12f3f87b"
@@ -75892,9 +75893,9 @@
     ]
   },
   "4011618": {
-    "date": "2017-11-28",
-    "uuid": "0f435635-25e3-47a3-bed3-020f15f39604",
-    "slug": null,
+    "date": "2010-11-28",
+    "uuid": "0768a9f0-e22f-08a6-45bc-1c08a6ab8149",
+    "slug": "description-of-the-security-update-for-office-2010-november-28-2017-0768a9f0-e22f-08a6-45bc-1c08a6ab8149",
     "url": "https://support.microsoft.com/help/4011618",
     "uuid_x64": [
       "0f435635-25e3-47a3-bed3-020f15f39604",
@@ -75972,9 +75973,9 @@
     ]
   },
   "4011268": {
-    "date": "2017-11-14",
-    "uuid": "f212421c-2c9d-4828-b6b3-ed36d654eed4",
-    "slug": null,
+    "date": "2010-11-14",
+    "uuid": "e09a24a9-d3f1-e72d-7ee4-85d365f454e9",
+    "slug": "description-of-the-security-update-for-office-2010-november-14-2017-e09a24a9-d3f1-e72d-7ee4-85d365f454e9",
     "url": "https://support.microsoft.com/help/4011268",
     "uuid_x64": [
       "f212421c-2c9d-4828-b6b3-ed36d654eed4"
@@ -76046,9 +76047,9 @@
     ]
   },
   "4011055": {
-    "date": "2017-09-12",
-    "uuid": "2da0f371-b90c-496d-8f41-31bedc76750e",
-    "slug": null,
+    "date": "2010-09-12",
+    "uuid": "903f332a-45c7-3f8b-07b3-545ef2e1f02f",
+    "slug": "description-of-the-security-update-for-office-2010-september-12-2017-903f332a-45c7-3f8b-07b3-545ef2e1f02f",
     "url": "https://support.microsoft.com/help/4011055",
     "uuid_x64": [
       "2da0f371-b90c-496d-8f41-31bedc76750e"
@@ -76106,9 +76107,9 @@
     ]
   },
   "3203468": {
-    "date": "2017-07-11",
-    "uuid": "e78d4a67-e6a2-447f-be1d-93568afb4f14",
-    "slug": null,
+    "date": "2010-07-11",
+    "uuid": "e2131be6-0534-2afd-af62-c2d8ced2e6b1",
+    "slug": "description-of-the-security-update-for-office-2010-july-11-2017-e2131be6-0534-2afd-af62-c2d8ced2e6b1",
     "url": "https://support.microsoft.com/help/3203468",
     "uuid_x64": [
       "e78d4a67-e6a2-447f-be1d-93568afb4f14"
@@ -76907,9 +76908,9 @@
     ]
   },
   "4011104": {
-    "date": "2020-04-14",
-    "uuid": "6587128b-80d0-4b8a-bdc3-b019474b9310",
-    "slug": null,
+    "date": "2013-04-14",
+    "uuid": "ef7fc9be-b787-8f11-4934-485743380bc1",
+    "slug": "description-of-the-security-update-for-office-2013-april-14-2020-ef7fc9be-b787-8f11-4934-485743380bc1",
     "url": "https://support.microsoft.com/help/4011104",
     "uuid_x64": [
       "6587128b-80d0-4b8a-bdc3-b019474b9310"
@@ -76931,9 +76932,9 @@
     ]
   },
   "4484125": {
-    "date": "2020-04-14",
-    "uuid": "ff414baa-7de8-4fd3-a9ad-41405181069d",
-    "slug": null,
+    "date": "2013-04-14",
+    "uuid": "b1794753-4390-e432-8137-0600e58533cf",
+    "slug": "description-of-the-security-update-for-project-2013-april-14-2020-b1794753-4390-e432-8137-0600e58533cf",
     "url": "https://support.microsoft.com/help/4484125",
     "uuid_x64": [
       "ff414baa-7de8-4fd3-a9ad-41405181069d"
@@ -76943,9 +76944,9 @@
     ]
   },
   "4018387": {
-    "date": "2018-06-12",
-    "uuid": "98557913-ee82-44df-93e8-225090e847c5",
-    "slug": null,
+    "date": "2013-06-12",
+    "uuid": "dea89948-ac91-13cf-8154-fea396fba4e4",
+    "slug": "description-of-the-security-update-for-office-2013-june-12-2018-dea89948-ac91-13cf-8154-fea396fba4e4",
     "url": "https://support.microsoft.com/help/4018387",
     "uuid_x64": [
       "98557913-ee82-44df-93e8-225090e847c5"
@@ -77387,9 +77388,9 @@
     ]
   },
   "4504724": {
-    "date": "2021-04-13",
-    "uuid": "1f6ec656-260b-4cfa-bfa8-dc308de1cd86",
-    "slug": null,
+    "date": "2016-04-13",
+    "uuid": "429bd764-6e2d-121f-2836-79faf3c82e24",
+    "slug": "description-of-the-security-update-for-office-2016-april-13-2021-kb4504724-429bd764-6e2d-121f-2836-79faf3c82e24",
     "url": "https://support.microsoft.com/help/4504724",
     "uuid_x64": [
       "1f6ec656-260b-4cfa-bfa8-dc308de1cd86"
@@ -77471,9 +77472,9 @@
     ]
   },
   "4011097": {
-    "date": "2020-04-14",
-    "uuid": "80f0d3b4-2357-4127-8840-d9bdfddd1dce",
-    "slug": null,
+    "date": "2016-04-14",
+    "uuid": "73b45db0-5b69-aeaa-46dd-99631d8a0327",
+    "slug": "description-of-the-security-update-for-publisher-2016-april-14-2020-73b45db0-5b69-aeaa-46dd-99631d8a0327",
     "url": "https://support.microsoft.com/help/4011097",
     "uuid_x64": [
       "80f0d3b4-2357-4127-8840-d9bdfddd1dce"
@@ -77483,9 +77484,9 @@
     ]
   },
   "4484269": {
-    "date": "2020-04-14",
-    "uuid": "52caf4ae-02ea-48ec-9233-0b041c45f12b",
-    "slug": null,
+    "date": "2016-04-14",
+    "uuid": "3770f2da-5cc8-e66d-cd78-69dd6d1b28df",
+    "slug": "description-of-the-security-update-for-project-2016-april-14-2020-3770f2da-5cc8-e66d-cd78-69dd6d1b28df",
     "url": "https://support.microsoft.com/help/4484269",
     "uuid_x64": [
       "52caf4ae-02ea-48ec-9233-0b041c45f12b"
@@ -77495,9 +77496,9 @@
     ]
   },
   "4475514": {
-    "date": "2019-07-09",
-    "uuid": "f47497b2-5ade-497c-9123-bb5a30f8487e",
-    "slug": null,
+    "date": "2016-07-09",
+    "uuid": "da7a8656-75e6-5abb-20cd-10ac594f7870",
+    "slug": "description-of-the-security-update-for-office-2016-july-9-2019-da7a8656-75e6-5abb-20cd-10ac594f7870",
     "url": "https://support.microsoft.com/help/4475514",
     "uuid_x64": [
       "f47497b2-5ade-497c-9123-bb5a30f8487e"
@@ -77507,9 +77508,9 @@
     ]
   },
   "4011622": {
-    "date": "2018-01-09",
-    "uuid": "468d272b-efc3-494a-964a-9dd3debea02c",
-    "slug": null,
+    "date": "2016-01-09",
+    "uuid": "870bc613-f57e-cfef-a4d7-32ce56c95600",
+    "slug": "description-of-the-security-update-for-office-2016-january-9-2018-870bc613-f57e-cfef-a4d7-32ce56c95600",
     "url": "https://support.microsoft.com/help/4011622",
     "uuid_x64": [
       "468d272b-efc3-494a-964a-9dd3debea02c"
@@ -77531,9 +77532,9 @@
     ]
   },
   "4011185": {
-    "date": "2017-10-10",
-    "uuid": "287a5a52-d513-439b-b23c-706db9147dd0",
-    "slug": null,
+    "date": "2016-10-10",
+    "uuid": "974be050-d942-cc2a-38d8-c8d7acc26072",
+    "slug": "description-of-the-security-update-for-office-2016-october-10-2017-974be050-d942-cc2a-38d8-c8d7acc26072",
     "url": "https://support.microsoft.com/help/4011185",
     "uuid_x64": [
       "287a5a52-d513-439b-b23c-706db9147dd0"
@@ -77543,9 +77544,9 @@
     ]
   },
   "4011126": {
-    "date": "2017-09-12",
-    "uuid": "630763c5-383b-46bc-8fd5-a920f97881ec",
-    "slug": null,
+    "date": "2016-09-12",
+    "uuid": "ffd495c9-4b5d-8c63-15b7-e94b6c3491f9",
+    "slug": "description-of-the-security-update-for-office-2016-september-12-2017-ffd495c9-4b5d-8c63-15b7-e94b6c3491f9",
     "url": "https://support.microsoft.com/help/4011126",
     "uuid_x64": [
       "630763c5-383b-46bc-8fd5-a920f97881ec"
@@ -77555,9 +77556,9 @@
     ]
   },
   "3203474": {
-    "date": "2017-09-12",
-    "uuid": "3ba1eaac-bd5a-4114-a566-f65f126947a6",
-    "slug": null,
+    "date": "2016-09-12",
+    "uuid": "d8259642-f178-1544-89e7-8e820fe4de8c",
+    "slug": "description-of-the-security-update-for-office-2016-september-12-2017-d8259642-f178-1544-89e7-8e820fe4de8c",
     "url": "https://support.microsoft.com/help/3203474",
     "uuid_x64": [
       "3ba1eaac-bd5a-4114-a566-f65f126947a6"
@@ -77567,9 +77568,9 @@
     ]
   },
   "4011038": {
-    "date": "2017-09-12",
-    "uuid": "dfd0b090-99f1-4c08-8ee9-ecd4e5e7efba",
-    "slug": null,
+    "date": "2016-09-12",
+    "uuid": "f7e1971f-5447-bd19-723f-0d54f7e8cc0a",
+    "slug": "description-of-the-security-update-for-office-2016-september-12-2017-f7e1971f-5447-bd19-723f-0d54f7e8cc0a",
     "url": "https://support.microsoft.com/help/4011038",
     "uuid_x64": [
       "dfd0b090-99f1-4c08-8ee9-ecd4e5e7efba"
@@ -78186,8 +78187,8 @@
   },
   "4346408": {
     "date": "2018-07-30",
-    "uuid": "5fca2db2-9c23-473a-8811-51d80d02f39b",
-    "slug": null,
+    "uuid": "37fd9e5d-2a2f-31eb-46de-1e9ccb67e4dc",
+    "slug": "update-for-net-framework-4-5-2-on-windows-8-1-and-server-2012-r2-kb-4346408-july-30-2018-37fd9e5d-2a2f-31eb-46de-1e9ccb67e4dc",
     "url": "https://support.microsoft.com/help/4346408",
     "uuid_any": [
       "c3f01670-b5ed-4529-8383-e005f06c5d1f"
@@ -78198,8 +78199,8 @@
   },
   "4346745": {
     "date": "2018-07-30",
-    "uuid": "f667d516-0978-46d9-87d4-9238113d26ff",
-    "slug": null,
+    "uuid": "e961185e-5d99-874c-eb91-eba185f33418",
+    "slug": "update-for-net-framework-3-5-sp1-on-windows-8-1-rt-8-1-and-server-2012-r2-kb-4346745-july-30-2018-e961185e-5d99-874c-eb91-eba185f33418",
     "url": "https://support.microsoft.com/help/4346745",
     "uuid_any": [
       "969cf060-f7eb-4b7b-af3a-b8abc5ff0709"
@@ -78210,8 +78211,8 @@
   },
   "4346744": {
     "date": "2018-07-30",
-    "uuid": "92874b1f-d1e6-4cb9-add8-972332bcd8bb",
-    "slug": null,
+    "uuid": "d681af86-5ce5-b858-b45f-228dea88bd8d",
+    "slug": "update-for-net-framework-3-5-1-on-windows-7-sp1-and-windows-server-2008-r2-sp1-kb-4346744-july-30-2018-d681af86-5ce5-b858-b45f-228dea88bd8d",
     "url": "https://support.microsoft.com/help/4346744",
     "uuid_any": [
       "2c8fe2a3-fee5-44b7-9cbe-b3b4a78519c4"
@@ -78225,8 +78226,8 @@
   },
   "4346405": {
     "date": "2018-07-30",
-    "uuid": "4257f8eb-a7c1-4e20-b5fb-0eb0af31288c",
-    "slug": null,
+    "uuid": "9dd89742-7913-3e8b-f0c1-8fd4f23cad15",
+    "slug": "update-for-net-framework-4-6-4-6-1-4-6-2-4-7-4-7-1-and-4-7-2-on-windows-server-2012-kb-4346405-july-30-2018-9dd89742-7913-3e8b-f0c1-8fd4f23cad15",
     "url": "https://support.microsoft.com/help/4346405",
     "uuid_any": [
       "2d06aa6f-058b-4638-a158-25bf63f62d22"
@@ -78238,8 +78239,8 @@
   },
   "4346407": {
     "date": "2018-07-30",
-    "uuid": "2b518255-184c-444b-b4a1-5dfeb423542c",
-    "slug": null,
+    "uuid": "ae3cbad5-c6b4-a233-4e33-f6b5444f3cc2",
+    "slug": "update-for-net-framework-4-6-4-6-1-4-6-2-4-7-4-7-1-and-4-7-2-on-windows-7-sp1-and-server-2008-r2-sp1-and-net-framework-4-6-on-server-2008-sp2-kb-4346407-july-30-2018-ae3cbad5-c6b4-a233-4e33-f6b5444f3cc2",
     "url": "https://support.microsoft.com/help/4346407",
     "uuid_any": [
       "23c61541-d946-479b-8873-eeea09066a53",
@@ -78252,8 +78253,8 @@
   },
   "4346742": {
     "date": "2018-07-30",
-    "uuid": "4d94a9f8-d1c2-4d7d-893f-bf7dcd69b4f0",
-    "slug": null,
+    "uuid": "78b27256-5475-8315-8840-bbe783b6444f",
+    "slug": "update-for-net-framework-3-5-sp1-on-windows-server-2012-kb-4346742-july-30-2018-78b27256-5475-8315-8840-bbe783b6444f",
     "url": "https://support.microsoft.com/help/4346742",
     "uuid_any": [
       "3a34f766-e24a-49ba-8291-98d5e90e6c7b"
@@ -78265,8 +78266,8 @@
   },
   "4346739": {
     "date": "2018-07-30",
-    "uuid": "00ea538d-28ba-4c2e-b417-c53b21c8a647",
-    "slug": null,
+    "uuid": "93d61147-123a-4c69-af00-e336c3fa58e8",
+    "slug": "update-for-net-framework-4-5-2-on-windows-server-2012-kb-4346739-july-30-2018-93d61147-123a-4c69-af00-e336c3fa58e8",
     "url": "https://support.microsoft.com/help/4346739",
     "uuid_any": [
       "7f32e658-80c6-4e62-aa92-b03438fb1d5f"
@@ -78278,8 +78279,8 @@
   },
   "4346743": {
     "date": "2018-07-30",
-    "uuid": "9f077622-31b6-47a3-b047-ce1719d7279b",
-    "slug": null,
+    "uuid": "6626ef28-7911-ca2f-b5bb-87d2348ec132",
+    "slug": "update-for-net-framework-2-0-sp2-on-windows-server-2008-sp2-kb-4346743-july-30-2018-6626ef28-7911-ca2f-b5bb-87d2348ec132",
     "url": "https://support.microsoft.com/help/4346743",
     "uuid_any": [
       "e660b088-49c1-4aa5-b891-e7d12b13340c"
@@ -78293,8 +78294,8 @@
   },
   "4346406": {
     "date": "2018-07-30",
-    "uuid": "e2495635-eb35-4377-8050-b0c779b18b4d",
-    "slug": null,
+    "uuid": "2152c258-8824-facc-cc76-2f3edc4762cb",
+    "slug": "update-for-net-framework-4-6-4-6-1-4-6-2-4-7-4-7-1-and-4-7-2-on-windows-8-1-and-server-2012-r2-kb-4346406-july-30-2018-2152c258-8824-facc-cc76-2f3edc4762cb",
     "url": "https://support.microsoft.com/help/4346406",
     "uuid_any": [
       "84ac8a6b-7e00-433b-9dd3-015f4fa4b026"
@@ -78305,8 +78306,8 @@
   },
   "4346410": {
     "date": "2018-07-30",
-    "uuid": "19bd3e54-1c85-4f2f-9078-605678078048",
-    "slug": null,
+    "uuid": "096a99b9-c535-c9fe-c5f9-bb45a9f8d4c3",
+    "slug": "update-for-net-framework-4-5-2-on-windows-7-sp1-server-2008-r2-sp1-and-server-2008-sp2-kb-4346410-july-30-2018-096a99b9-c535-c9fe-c5f9-bb45a9f8d4c3",
     "url": "https://support.microsoft.com/help/4346410",
     "uuid_any": [
       "28f4ed40-203b-4de1-8867-07ab795e5939"
@@ -78541,9 +78542,9 @@
     ]
   },
   "4043769": {
-    "date": "2017-10-10",
-    "uuid": "20293f80-60dc-4447-b92a-a3ae5f0fa4de",
-    "slug": null,
+    "date": "2017-10-01",
+    "uuid": "b4d77685-84e3-c680-8787-8b99e0619cec",
+    "slug": "october-2017-security-and-quality-rollup-for-net-framework-3-5-4-5-2-4-6-4-6-1-4-6-2-and-4-7-updates-for-windows-server-2012-kb-4043769-b4d77685-84e3-c680-8787-8b99e0619cec",
     "url": "https://support.microsoft.com/help/4043769",
     "uuid_x64": [
       "20293f80-60dc-4447-b92a-a3ae5f0fa4de"
@@ -78559,9 +78560,9 @@
     ]
   },
   "4043766": {
-    "date": "2017-10-10",
-    "uuid": "b22702df-de15-4638-991f-660029b84522",
-    "slug": null,
+    "date": "2017-10-01",
+    "uuid": "38c298d5-9197-01ed-ac6e-cced0fcafab3",
+    "slug": "october-2017-security-and-quality-rollup-for-net-framework-3-5-1-4-5-2-4-6-4-6-1-4-6-2-and-4-7-for-windows-7-sp1-and-windows-server-2008-r2-sp1-kb-4043766-38c298d5-9197-01ed-ac6e-cced0fcafab3",
     "url": "https://support.microsoft.com/help/4043766",
     "uuid_any": [
       "1cb8b176-cc9b-4ee1-90ec-5b551857afe4"
@@ -78574,9 +78575,9 @@
     ]
   },
   "4043768": {
-    "date": "2017-10-10",
-    "uuid": "1d99d198-f98f-4620-a934-2bb5dbb4285b",
-    "slug": null,
+    "date": "2017-10-01",
+    "uuid": "fc272493-257c-3f67-addd-abbc09ded977",
+    "slug": "october-2017-security-and-quality-rollup-for-net-framework-2-0-sp2-4-5-2-and-4-6-updates-for-windows-server-2008-sp2-kb-4043768-fc272493-257c-3f67-addd-abbc09ded977",
     "url": "https://support.microsoft.com/help/4043768",
     "uuid_any": [
       "f7e2cc09-95a1-4e84-950f-99da989a8e95"
@@ -78589,9 +78590,9 @@
     ]
   },
   "4043767": {
-    "date": "2017-10-10",
-    "uuid": "1f736f6f-fae8-4367-be1f-71de8c2c2511",
-    "slug": null,
+    "date": "2017-10-01",
+    "uuid": "0cc03523-243a-769f-d797-2c70e29c2098",
+    "slug": "october-2017-security-and-quality-rollup-for-net-framework-3-5-4-5-2-4-6-4-6-1-4-6-2-and-4-7-updates-for-windows-8-1-windows-rt-8-1-and-windows-server-2012-r2-kb-4043767-0cc03523-243a-769f-d797-2c70e29c2098",
     "url": "https://support.microsoft.com/help/4043767",
     "uuid_any": [
       "7ba20f9e-7ffa-47df-b57e-21fee57dcdcb"
@@ -78601,9 +78602,9 @@
     ]
   },
   "4041091": {
-    "date": "2017-09-12",
-    "uuid": "b30b29b6-86a3-4895-9fed-58c70b2eaae3",
-    "slug": null,
+    "date": "2012-09-12",
+    "uuid": "417bbdac-2316-3b26-3d15-1984bd373d0d",
+    "slug": "security-only-update-for-the-net-framework-3-5-4-5-2-4-6-4-6-1-4-6-2-and-4-7-for-windows-server-2012-september-12-2017-417bbdac-2316-3b26-3d15-1984bd373d0d",
     "url": "https://support.microsoft.com/help/4041091",
     "uuid_any": [
       "a3357325-c16d-4b46-8bc3-33c9204d54b0"
@@ -78615,8 +78616,8 @@
   },
   "4041090": {
     "date": "2017-09-12",
-    "uuid": "9a2afe5c-0247-4f10-b396-e5b646d2bda7",
-    "slug": null,
+    "uuid": "0695f57b-39c3-bdac-a2c6-a51dd02624e9",
+    "slug": "security-only-update-for-the-net-framework-3-5-1-4-5-2-4-6-4-6-1-4-6-2-and-4-7-for-windows-7-sp1-and-windows-server-2008-r2-sp1-september-12-2017-0695f57b-39c3-bdac-a2c6-a51dd02624e9",
     "url": "https://support.microsoft.com/help/4041090",
     "uuid_any": [
       "20c95ea6-963f-4101-a364-ec320f5c2ae7"
@@ -78630,8 +78631,8 @@
   },
   "4041093": {
     "date": "2017-09-12",
-    "uuid": "741b2af9-d099-4362-87d1-7fd0f9229cf4",
-    "slug": null,
+    "uuid": "9780ea2c-f91d-d5bf-6c4f-455dca1c0a41",
+    "slug": "security-only-update-for-the-net-framework-2-0-sp2-4-5-2-and-4-6-for-windows-server-2008-sp2-september-12-2017-9780ea2c-f91d-d5bf-6c4f-455dca1c0a41",
     "url": "https://support.microsoft.com/help/4041093",
     "uuid_any": [
       "5b7b4760-8167-4a47-818c-bd3faa0d88aa"
@@ -78645,8 +78646,8 @@
   },
   "4041092": {
     "date": "2017-09-12",
-    "uuid": "56ea2dc9-15e6-4ab3-ac41-084b1b8158d1",
-    "slug": null,
+    "uuid": "4632c388-dd2d-74cb-f471-78e70c870d53",
+    "slug": "security-only-update-for-the-net-framework-3-5-4-5-2-4-6-4-6-1-4-6-2-and-4-7-updates-for-windows-8-1-windows-rt-8-1-and-windows-server-2012-r2-september-12-2017-4632c388-dd2d-74cb-f471-78e70c870d53",
     "url": "https://support.microsoft.com/help/4041092",
     "uuid_any": [
       "bb290a3a-163c-458a-8c13-415c05c9b358"
@@ -78716,9 +78717,9 @@
     ]
   },
   "4019112": {
-    "date": "2017-05-30",
-    "uuid": "dedea6da-e039-487b-8ec6-2729551f7165",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "8a405dbe-85f8-072c-3fd8-a2a1083913b2",
+    "slug": "security-and-quality-rollup-for-the-net-framework-3-5-1-4-5-2-4-6-4-6-1-and-4-6-2-updates-for-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-may-9-2017-8a405dbe-85f8-072c-3fd8-a2a1083913b2",
     "url": "https://support.microsoft.com/help/4019112",
     "uuid_any": [
       "1daeb6d1-b103-4baa-bbde-5326e17e89e4"
@@ -78731,9 +78732,9 @@
     ]
   },
   "4019113": {
-    "date": "2017-05-31",
-    "uuid": "cef97dd3-7974-44af-bf57-edc0b047803a",
-    "slug": null,
+    "date": "2012-05-09",
+    "uuid": "33020c6b-2a1d-96fa-d4a0-f40608d8044a",
+    "slug": "security-and-quality-rollup-for-the-net-framework-3-5-service-pack-1-4-5-2-4-6-4-6-1-and-4-6-2-updates-for-windows-server-2012-may-9-2017-33020c6b-2a1d-96fa-d4a0-f40608d8044a",
     "url": "https://support.microsoft.com/help/4019113",
     "uuid_x64": [
       "cef97dd3-7974-44af-bf57-edc0b047803a"
@@ -78806,9 +78807,9 @@
     ]
   },
   "4019108": {
-    "date": "2017-05-30",
-    "uuid": "3244af7a-f1c3-4b03-911b-100cd1adfb7c",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "8be27863-7899-ddb9-4698-ced82a8ac5a2",
+    "slug": "security-only-update-for-the-net-framework-3-5-1-4-5-2-4-6-4-6-1-and-4-6-2-updates-for-windows-7-service-pack-1-and-windows-server-2008-r2-service-pack-1-may-9-2017-8be27863-7899-ddb9-4698-ced82a8ac5a2",
     "url": "https://support.microsoft.com/help/4019108",
     "uuid_any": [
       "6dac4af2-9d3d-4569-83a7-81a52c7a4d6b"
@@ -78821,9 +78822,9 @@
     ]
   },
   "4019109": {
-    "date": "2017-05-30",
-    "uuid": "60f1c29b-1bf1-4584-8c48-7a2600279f01",
-    "slug": null,
+    "date": "2017-05-09",
+    "uuid": "545a0e4d-8b71-2c06-4567-66d3e0c67599",
+    "slug": "security-only-update-for-the-net-framework-2-0-service-pack-2-4-5-2-and-4-6-updates-for-windows-server-2008-service-pack-2-may-9-2017-545a0e4d-8b71-2c06-4567-66d3e0c67599",
     "url": "https://support.microsoft.com/help/4019109",
     "uuid_any": [
       "17ffd6c1-ae2c-49e5-8475-9e8bf7ed4828"
@@ -78872,9 +78873,9 @@
     ]
   },
   "4019110": {
-    "date": "2017-05-30",
-    "uuid": "3ff73dbc-ffdb-4a68-b468-f67f16ad7324",
-    "slug": null,
+    "date": "2012-05-09",
+    "uuid": "43f03130-23db-c748-387e-3a2716a20f6e",
+    "slug": "security-only-update-for-the-net-framework-3-5-service-pack-1-4-5-2-4-6-4-6-1-and-4-6-2-updates-for-windows-server-2012-may-9-2017-43f03130-23db-c748-387e-3a2716a20f6e",
     "url": "https://support.microsoft.com/help/4019110",
     "uuid_x64": [
       "3ff73dbc-ffdb-4a68-b468-f67f16ad7324"
@@ -78900,8 +78901,8 @@
   },
   "3205410": {
     "date": "2016-12-13",
-    "uuid": "7e0f67cf-728f-4305-be72-92d2f9ececf3",
-    "slug": null,
+    "uuid": "bbcd3095-44f1-a776-e086-b7d1726dcdba",
+    "slug": "ms16-155-description-of-the-security-only-net-framework-4-6-2-updates-for-windows-8-1-and-windows-server-2012-r2-december-13-2016-bbcd3095-44f1-a776-e086-b7d1726dcdba",
     "url": "https://support.microsoft.com/help/3205410",
     "uuid_any": [
       "7e0f67cf-728f-4305-be72-92d2f9ececf3"
@@ -82750,8 +82751,8 @@
   },
   "4470788": {
     "date": "2018-12-05",
-    "uuid": "fe6bd8c2-3752-4c8b-ab3e-1a7ed08767ba",
-    "slug": null,
+    "uuid": "04a5dad6-8378-d44f-da85-88009a6e679a",
+    "slug": "servicing-stack-update-for-windows-server-2019-and-windows-10-version-1809-december-5-2018-04a5dad6-8378-d44f-da85-88009a6e679a",
     "url": "https://support.microsoft.com/help/4470788",
     "uuid_x64": [
       "fe6bd8c2-3752-4c8b-ab3e-1a7ed08767ba"
@@ -82768,8 +82769,8 @@
   },
   "4465664": {
     "date": "2018-11-13",
-    "uuid": "25c837cd-f6b4-403d-97f1-f6c27137bbba",
-    "slug": null,
+    "uuid": "edec4ae1-1375-1321-f739-7e62f7a747ce",
+    "slug": "servicing-stack-update-for-windows-server-2019-and-windows-10-version-1809-november-13-2018-edec4ae1-1375-1321-f739-7e62f7a747ce",
     "url": "https://support.microsoft.com/help/4465664",
     "uuid_x64": [
       "25c837cd-f6b4-403d-97f1-f6c27137bbba"
@@ -82777,8 +82778,8 @@
   },
   "4465663": {
     "date": "2018-11-13",
-    "uuid": "2dd3f456-d276-4a4a-a2d7-20f17f70de68",
-    "slug": null,
+    "uuid": "9c78b9bf-358f-8efb-81f1-4d542eb14963",
+    "slug": "servicing-stack-update-for-windows-server-version-1803-and-windows-10-version-1803-november-13-2018-9c78b9bf-358f-8efb-81f1-4d542eb14963",
     "url": "https://support.microsoft.com/help/4465663",
     "uuid_x64": [
       "2dd3f456-d276-4a4a-a2d7-20f17f70de68"
@@ -82786,8 +82787,8 @@
   },
   "4465661": {
     "date": "2018-11-13",
-    "uuid": "f1139512-e991-4618-8b13-eb5a1d1bc38d",
-    "slug": null,
+    "uuid": "67bbedbb-71b6-0dcf-1c04-28e799d78bda",
+    "slug": "servicing-stack-update-for-windows-server-2016-version-1709-and-windows-10-version-1709-november-13-2018-67bbedbb-71b6-0dcf-1c04-28e799d78bda",
     "url": "https://support.microsoft.com/help/4465661",
     "uuid_x64": [
       "f1139512-e991-4618-8b13-eb5a1d1bc38d"
@@ -82795,8 +82796,8 @@
   },
   "4465659": {
     "date": "2018-11-13",
-    "uuid": "c70eb99d-990e-4fd7-a60c-d4a928f6dd42",
-    "slug": null,
+    "uuid": "298be42a-6be0-c6c7-08ac-92d20b1802b2",
+    "slug": "servicing-stack-update-for-windows-server-2016-and-windows-10-version-1607-november-13-2018-298be42a-6be0-c6c7-08ac-92d20b1802b2",
     "url": "https://support.microsoft.com/help/4465659",
     "uuid_x64": [
       "c70eb99d-990e-4fd7-a60c-d4a928f6dd42"
@@ -82804,8 +82805,8 @@
   },
   "4465477": {
     "date": "2018-10-09",
-    "uuid": "417cf97a-bb4d-4689-983c-38bb0889c49a",
-    "slug": null,
+    "uuid": "f5207cf1-a160-a88d-ccd0-8284fa99c41c",
+    "slug": "servicing-stack-update-for-windows-10-version-1809-october-9-2018-f5207cf1-a160-a88d-ccd0-8284fa99c41c",
     "url": "https://support.microsoft.com/help/4465477",
     "uuid_x64": [
       "417cf97a-bb4d-4689-983c-38bb0889c49a"
@@ -82824,9 +82825,9 @@
     ]
   },
   "4048970": {
-    "date": "2017-11-14",
-    "uuid": "ba9ced6b-d2a8-49e4-b2de-8e437d10f44e",
-    "slug": null,
+    "date": "2008-11-14",
+    "uuid": "62322c0c-6309-7e5a-5cd3-40aeff2a5b88",
+    "slug": "description-of-the-security-update-for-vulnerabilities-in-windows-server-2008-november-14-2017-62322c0c-6309-7e5a-5cd3-40aeff2a5b88",
     "url": "https://support.microsoft.com/help/4048970",
     "uuid_ia64": [
       "ba9ced6b-d2a8-49e4-b2de-8e437d10f44e"
@@ -82842,63 +82843,63 @@
     ]
   },
   "4046184": {
-    "date": "2017-11-14",
-    "uuid": "0771e25b-df8d-438a-b2f4-4a40b7f2969b",
-    "slug": null,
+    "date": "2008-11-14",
+    "uuid": "d2c3198f-311e-a76f-cfeb-bdb5b683040c",
+    "slug": "description-of-the-security-update-for-the-information-disclosure-vulnerability-in-windows-server-2008-november-14-2017-d2c3198f-311e-a76f-cfeb-bdb5b683040c",
     "url": "https://support.microsoft.com/help/4046184",
     "uuid_ia64": [
       "0771e25b-df8d-438a-b2f4-4a40b7f2969b"
     ]
   },
   "4041995": {
-    "date": "2017-10-10",
-    "uuid": "5a6c2c9a-4154-410d-bbb0-c7f083cf5056",
-    "slug": null,
+    "date": "2008-10-10",
+    "uuid": "2ca3dd64-ba07-70ec-3616-525d62a0848b",
+    "slug": "description-of-the-security-update-for-the-windows-smb-vulnerabilities-in-windows-server-2008-october-10-2017-2ca3dd64-ba07-70ec-3616-525d62a0848b",
     "url": "https://support.microsoft.com/help/4041995",
     "uuid_ia64": [
       "5a6c2c9a-4154-410d-bbb0-c7f083cf5056"
     ]
   },
   "4039266": {
-    "date": "2017-09-12",
-    "uuid": "8af22556-3128-44bb-8501-774c793a277a",
-    "slug": null,
+    "date": "2008-09-12",
+    "uuid": "5baf4d79-e408-6381-e0ef-e0064b936f14",
+    "slug": "security-update-for-the-windows-shell-remote-code-execution-vulnerability-in-windows-server-2008-september-12-2017-5baf4d79-e408-6381-e0ef-e0064b936f14",
     "url": "https://support.microsoft.com/help/4039266",
     "uuid_ia64": [
       "8af22556-3128-44bb-8501-774c793a277a"
     ]
   },
   "4039384": {
-    "date": "2017-09-12",
-    "uuid": "e2695aa7-d9ac-4fc4-b8c5-8dbb3c972a43",
-    "slug": null,
+    "date": "2008-09-12",
+    "uuid": "2f738df3-8878-9af9-5dcb-1e4bf8dd611b",
+    "slug": "security-update-for-the-windows-uniscribe-vulnerabilities-in-windows-server-2008-september-12-2017-2f738df3-8878-9af9-5dcb-1e4bf8dd611b",
     "url": "https://support.microsoft.com/help/4039384",
     "uuid_ia64": [
       "e2695aa7-d9ac-4fc4-b8c5-8dbb3c972a43"
     ]
   },
   "4039038": {
-    "date": "2017-09-12",
-    "uuid": "909a3c37-b1d7-4fa3-86df-64dbeb00613d",
-    "slug": null,
+    "date": "2008-09-12",
+    "uuid": "729decb5-7919-c875-ccd8-33facf4bfa83",
+    "slug": "security-update-for-the-information-disclosure-vulnerability-in-windows-server-2008-september-12-2017-729decb5-7919-c875-ccd8-33facf4bfa83",
     "url": "https://support.microsoft.com/help/4039038",
     "uuid_ia64": [
       "909a3c37-b1d7-4fa3-86df-64dbeb00613d"
     ]
   },
   "4038874": {
-    "date": "2017-09-12",
-    "uuid": "56b1356c-918a-46e1-81fe-bcd64abaa9d7",
-    "slug": null,
+    "date": "2008-09-12",
+    "uuid": "3da8fe2f-1a0a-0079-27eb-f47570063e96",
+    "slug": "security-update-for-the-windows-kernel-information-disclosure-vulnerability-in-windows-server-2008-september-12-2017-3da8fe2f-1a0a-0079-27eb-f47570063e96",
     "url": "https://support.microsoft.com/help/4038874",
     "uuid_ia64": [
       "56b1356c-918a-46e1-81fe-bcd64abaa9d7"
     ]
   },
   "4034786": {
-    "date": "2017-09-12",
-    "uuid": "ed569b2d-8ca0-4b2d-93bb-92da38ecb702",
-    "slug": null,
+    "date": "2008-09-12",
+    "uuid": "7ad9db7a-e5d5-de87-7af7-96be3ef7c47f",
+    "slug": "security-update-for-the-microsoft-bluetooth-driver-spoofing-vulnerability-in-windows-server-2008-september-12-2017-7ad9db7a-e5d5-de87-7af7-96be3ef7c47f",
     "url": "https://support.microsoft.com/help/4034786",
     "uuid_ia64": [
       "ed569b2d-8ca0-4b2d-93bb-92da38ecb702"
@@ -82914,18 +82915,18 @@
     ]
   },
   "4032201": {
-    "date": "2017-09-12",
-    "uuid": "e9329f70-9429-4d4e-89e1-ee8be6bcd1b1",
-    "slug": null,
+    "date": "2008-09-12",
+    "uuid": "bd9ba79e-6230-1701-dc39-31d9af1db2bb",
+    "slug": "security-update-for-the-windows-kernel-information-disclosure-vulnerability-in-windows-server-2008-september-12-2017-bd9ba79e-6230-1701-dc39-31d9af1db2bb",
     "url": "https://support.microsoft.com/help/4032201",
     "uuid_ia64": [
       "e9329f70-9429-4d4e-89e1-ee8be6bcd1b1"
     ]
   },
   "4019206": {
-    "date": "2017-08-31",
-    "uuid": "2fddd049-5e54-4b46-b912-daff40d0a8d0",
-    "slug": null,
+    "date": "2008-05-09",
+    "uuid": "c256ba67-5a12-3fa9-4ae2-c9c5a01ea3bb",
+    "slug": "security-update-for-the-windows-gdi-information-disclosure-vulnerability-in-windows-server-2008-may-9-2017-c256ba67-5a12-3fa9-4ae2-c9c5a01ea3bb",
     "url": "https://support.microsoft.com/help/4019206",
     "uuid_ia64": [
       "2fddd049-5e54-4b46-b912-daff40d0a8d0"
@@ -82933,26 +82934,26 @@
   },
   "4034034": {
     "date": "2017-08-08",
-    "uuid": "daf2c3fa-d10f-4be3-bb7a-98cfcde4148f",
-    "slug": null,
+    "uuid": "086c4c20-2a8d-dd86-a344-2bb2babf562b",
+    "slug": "security-update-for-the-windows-search-remote-code-execution-vulnerability-august-8-2017-086c4c20-2a8d-dd86-a344-2bb2babf562b",
     "url": "https://support.microsoft.com/help/4034034",
     "uuid_ia64": [
       "daf2c3fa-d10f-4be3-bb7a-98cfcde4148f"
     ]
   },
   "4035679": {
-    "date": "2017-08-08",
-    "uuid": "dca41c2f-7541-4ec3-a144-c7b7fb7905bb",
-    "slug": null,
+    "date": "2008-08-08",
+    "uuid": "f901473d-a738-e8bf-14dc-fb341908316b",
+    "slug": "security-update-for-the-windows-error-reporting-elevation-of-privilege-vulnerability-for-and-windows-server-2008-august-8-2017-f901473d-a738-e8bf-14dc-fb341908316b",
     "url": "https://support.microsoft.com/help/4035679",
     "uuid_ia64": [
       "dca41c2f-7541-4ec3-a144-c7b7fb7905bb"
     ]
   },
   "4035056": {
-    "date": "2017-08-08",
-    "uuid": "aaac6f72-e6c4-4c37-bda4-c5dfa72da132",
-    "slug": null,
+    "date": "2008-08-08",
+    "uuid": "6ce95084-440a-7268-788a-b310a2801d6f",
+    "slug": "security-update-for-the-express-compressed-fonts-remote-code-execution-vulnerability-in-windows-server-2008-august-8-2017-6ce95084-440a-7268-788a-b310a2801d6f",
     "url": "https://support.microsoft.com/help/4035056",
     "uuid_ia64": [
       "aaac6f72-e6c4-4c37-bda4-c5dfa72da132"
@@ -82968,45 +82969,45 @@
     ]
   },
   "4034744": {
-    "date": "2017-08-08",
-    "uuid": "23be154b-64ee-4743-b33d-9d2bb238f7d3",
-    "slug": null,
+    "date": "2012-08-08",
+    "uuid": "9adec7a3-44d4-079f-bd85-b84e5efb18ac",
+    "slug": "security-update-for-the-volume-manager-extension-driver-information-disclosure-vulnerability-in-windows-server-2012-august-8-2017-9adec7a3-44d4-079f-bd85-b84e5efb18ac",
     "url": "https://support.microsoft.com/help/4034744",
     "uuid_ia64": [
       "23be154b-64ee-4743-b33d-9d2bb238f7d3"
     ]
   },
   "4034741": {
-    "date": "2017-08-08",
-    "uuid": "ee99ab1e-f69a-4df4-a816-53864f2da09d",
-    "slug": null,
+    "date": "2008-08-08",
+    "uuid": "17b11537-6466-db88-a940-e2c32b08eef4",
+    "slug": "security-update-for-the-windows-kernel-information-disclosure-vulnerability-in-windows-server-2008-august-8-2017-17b11537-6466-db88-a940-e2c32b08eef4",
     "url": "https://support.microsoft.com/help/4034741",
     "uuid_ia64": [
       "ee99ab1e-f69a-4df4-a816-53864f2da09d"
     ]
   },
   "4034745": {
-    "date": "2017-08-08",
-    "uuid": "abd096c0-1631-43ca-bc3b-efb6777ee446",
-    "slug": null,
+    "date": "2008-08-08",
+    "uuid": "cd03346c-edb0-6972-5769-234584db1c56",
+    "slug": "security-update-for-the-windows-clfs-elevation-of-privilege-vulnerability-in-windows-server-2008-august-8-2017-cd03346c-edb0-6972-5769-234584db1c56",
     "url": "https://support.microsoft.com/help/4034745",
     "uuid_ia64": [
       "abd096c0-1631-43ca-bc3b-efb6777ee446"
     ]
   },
   "4035055": {
-    "date": "2017-08-08",
-    "uuid": "56afbf2f-759c-454c-a0c1-99b58e873153",
-    "slug": null,
+    "date": "2008-08-08",
+    "uuid": "b52932a4-2f84-0c9f-81f7-bb2f0349eb72",
+    "slug": "security-update-for-the-win32k-information-disclosure-vulnerability-in-windows-server-2008-august-8-2017-b52932a4-2f84-0c9f-81f7-bb2f0349eb72",
     "url": "https://support.microsoft.com/help/4035055",
     "uuid_ia64": [
       "56afbf2f-759c-454c-a0c1-99b58e873153"
     ]
   },
   "4034775": {
-    "date": "2017-08-08",
-    "uuid": "db0778d8-0e42-4d48-a3a1-cebe303f25a7",
-    "slug": null,
+    "date": "2008-08-08",
+    "uuid": "febc694d-5773-d5e7-7967-1ea2771ef2c3",
+    "slug": "security-update-for-the-microsoft-jet-database-engine-remote-code-execution-vulnerability-in-windows-server-2008-august-8-2017-febc694d-5773-d5e7-7967-1ea2771ef2c3",
     "url": "https://support.microsoft.com/help/4034775",
     "uuid_ia64": [
       "db0778d8-0e42-4d48-a3a1-cebe303f25a7"
@@ -83049,9 +83050,9 @@
     ]
   },
   "4022746": {
-    "date": "2017-07-11",
-    "uuid": "40d8bc1d-ad80-48bd-a0a8-f218746ef859",
-    "slug": null,
+    "date": "2008-07-11",
+    "uuid": "215af162-b8dd-289b-d5f1-ead1b19ee876",
+    "slug": "security-update-for-the-kerberos-sname-security-feature-bypass-vulnerability-in-windows-server-2008-july-11-2017-215af162-b8dd-289b-d5f1-ead1b19ee876",
     "url": "https://support.microsoft.com/help/4022746",
     "uuid_ia64": [
       "40d8bc1d-ad80-48bd-a0a8-f218746ef859"
@@ -83122,8 +83123,8 @@
   },
   "4021923": {
     "date": "2017-06-13",
-    "uuid": "3d2cd2a2-b379-453a-90f3-c1375351961a",
-    "slug": null,
+    "uuid": "952d16d1-4b60-6040-1b59-d44e25e25e39",
+    "slug": "windows-tdx-elevation-of-privilege-vulnerability-june-13-2017-952d16d1-4b60-6040-1b59-d44e25e25e39",
     "url": "https://support.microsoft.com/help/4021923",
     "uuid_ia64": [
       "3d2cd2a2-b379-453a-90f3-c1375351961a"
@@ -83140,8 +83141,8 @@
   },
   "4022010": {
     "date": "2017-06-13",
-    "uuid": "46a9cf0e-c468-4323-b2c8-7529bdf62fc4",
-    "slug": null,
+    "uuid": "a1a4bd93-3ffe-c373-7cd2-1eeff9dd1db9",
+    "slug": "windows-kernel-information-disclosure-vulnerability-june-13-2017-a1a4bd93-3ffe-c373-7cd2-1eeff9dd1db9",
     "url": "https://support.microsoft.com/help/4022010",
     "uuid_ia64": [
       "46a9cf0e-c468-4323-b2c8-7529bdf62fc4"
@@ -83149,8 +83150,8 @@
   },
   "4022008": {
     "date": "2017-06-13",
-    "uuid": "262e4cc8-8420-4e0d-8ec9-0457f67c99b2",
-    "slug": null,
+    "uuid": "246e1905-e687-3e7e-24e3-ca51c2cce0a1",
+    "slug": "windows-remote-code-execution-vulnerability-june-13-2017-246e1905-e687-3e7e-24e3-ca51c2cce0a1",
     "url": "https://support.microsoft.com/help/4022008",
     "uuid_ia64": [
       "262e4cc8-8420-4e0d-8ec9-0457f67c99b2"
@@ -83176,8 +83177,8 @@
   },
   "4021903": {
     "date": "2017-06-13",
-    "uuid": "995d9d3a-97c4-4f00-bf76-e31ef42365ad",
-    "slug": null,
+    "uuid": "69ec54f7-55a0-bb6c-2c6a-de1e5c139cd6",
+    "slug": "lnk-remote-code-execution-vulnerability-june-13-2017-69ec54f7-55a0-bb6c-2c6a-de1e5c139cd6",
     "url": "https://support.microsoft.com/help/4021903",
     "uuid_ia64": [
       "995d9d3a-97c4-4f00-bf76-e31ef42365ad"
@@ -83194,8 +83195,8 @@
   },
   "4022013": {
     "date": "2017-06-13",
-    "uuid": "b63ff7ef-3fc9-48a3-a284-88064548be88",
-    "slug": null,
+    "uuid": "872137e2-603f-d863-5cc3-6a73899e288d",
+    "slug": "windows-kernel-information-disclosure-vulnerability-june-13-2017-872137e2-603f-d863-5cc3-6a73899e288d",
     "url": "https://support.microsoft.com/help/4022013",
     "uuid_ia64": [
       "b63ff7ef-3fc9-48a3-a284-88064548be88"
@@ -83235,18 +83236,18 @@
     ]
   },
   "4018821": {
-    "date": "2017-05-31",
-    "uuid": "b5b7abb2-4272-4977-b938-0024f62d0eeb",
-    "slug": null,
+    "date": "2008-05-09",
+    "uuid": "ab861513-b12a-b114-9133-f3d5773c78ca",
+    "slug": "security-update-for-the-windows-kernel-information-disclosure-vulnerability-in-windows-server-2008-may-9-2017-ab861513-b12a-b114-9133-f3d5773c78ca",
     "url": "https://support.microsoft.com/help/4018821",
     "uuid_ia64": [
       "b5b7abb2-4272-4977-b938-0024f62d0eeb"
     ]
   },
   "4018927": {
-    "date": "2017-05-31",
-    "uuid": "abd80073-39d6-4e4c-a43d-b9e00e93b603",
-    "slug": null,
+    "date": "2008-05-09",
+    "uuid": "8628cc15-2d36-932d-da4e-c9b94cf10500",
+    "slug": "security-update-for-the-microsoft-activex-information-disclosure-vulnerability-in-windows-server-2008-may-9-2017-8628cc15-2d36-932d-da4e-c9b94cf10500",
     "url": "https://support.microsoft.com/help/4018927",
     "uuid_ia64": [
       "abd80073-39d6-4e4c-a43d-b9e00e93b603"
@@ -83262,9 +83263,9 @@
     ]
   },
   "4018556": {
-    "date": "2017-05-30",
-    "uuid": "a2b5c17f-71bc-4320-b4ed-114e31de9ed3",
-    "slug": null,
+    "date": "2008-05-09",
+    "uuid": "4f9160ef-faf3-3807-4b85-e1b784aa715e",
+    "slug": "security-update-for-the-windows-com-elevation-of-privilege-vulnerability-in-windows-server-2008-may-9-2017-4f9160ef-faf3-3807-4b85-e1b784aa715e",
     "url": "https://support.microsoft.com/help/4018556",
     "uuid_ia64": [
       "a2b5c17f-71bc-4320-b4ed-114e31de9ed3"
@@ -83289,9 +83290,9 @@
     ]
   },
   "4018466": {
-    "date": "2017-05-30",
-    "uuid": "6cf11728-04ff-4916-9c93-36c0eea9ae55",
-    "slug": null,
+    "date": "2008-05-09",
+    "uuid": "b884086b-b763-ed2d-93d4-f0e398f1bef5",
+    "slug": "security-update-for-the-windows-smb-information-disclosure-vulnerability-in-windows-server-2008-may-9-2017-b884086b-b763-ed2d-93d4-f0e398f1bef5",
     "url": "https://support.microsoft.com/help/4018466",
     "uuid_ia64": [
       "6cf11728-04ff-4916-9c93-36c0eea9ae55"
@@ -83322,9 +83323,9 @@
     ]
   },
   "4018885": {
-    "date": "2017-05-30",
-    "uuid": "5caed9e3-37c9-4073-b63e-fa66c974baf6",
-    "slug": null,
+    "date": "2008-05-09",
+    "uuid": "aa038157-b612-ff92-a789-8ca436d89641",
+    "slug": "security-update-for-the-windows-kernel-information-disclosure-vulnerability-in-windows-server-2008-may-9-2017-aa038157-b612-ff92-a789-8ca436d89641",
     "url": "https://support.microsoft.com/help/4018885",
     "uuid_ia64": [
       "5caed9e3-37c9-4073-b63e-fa66c974baf6"
@@ -83340,18 +83341,18 @@
     ]
   },
   "4019149": {
-    "date": "2017-05-30",
-    "uuid": "4e8c3875-f469-451b-8e6e-5de320bce172",
-    "slug": null,
+    "date": "2008-05-09",
+    "uuid": "6abd4638-f410-52c2-2ccf-68529c6c379c",
+    "slug": "security-update-for-the-dxgkrnl-sys-elevation-of-privilege-vulnerability-in-windows-server-2008-may-9-2017-6abd4638-f410-52c2-2ccf-68529c6c379c",
     "url": "https://support.microsoft.com/help/4019149",
     "uuid_ia64": [
       "4e8c3875-f469-451b-8e6e-5de320bce172"
     ]
   },
   "4019204": {
-    "date": "2017-05-30",
-    "uuid": "29a9f16d-ae2a-405a-af9d-a7c9a819e4b0",
-    "slug": null,
+    "date": "2008-05-09",
+    "uuid": "81b09a29-861e-962a-dc28-08c1c3ad590c",
+    "slug": "security-update-for-the-windows-win32k-information-disclosure-vulnerability-in-windows-server-2008-may-9-2017-81b09a29-861e-962a-dc28-08c1c3ad590c",
     "url": "https://support.microsoft.com/help/4019204",
     "uuid_ia64": [
       "29a9f16d-ae2a-405a-af9d-a7c9a819e4b0"
@@ -83377,8 +83378,8 @@
   },
   "4012497": {
     "date": "2017-03-14",
-    "uuid": "c207e332-f299-4661-8682-16c637d46eab",
-    "slug": null,
+    "uuid": "cee1b836-5423-63b6-0846-87da1be695f7",
+    "slug": "ms17-018-and-ms17-013-description-of-the-security-update-for-windows-kernel-mode-drivers-and-for-microsoft-graphics-component-march-14-2017-cee1b836-5423-63b6-0846-87da1be695f7",
     "url": "https://support.microsoft.com/help/4012497",
     "uuid_ia64": [
       "c207e332-f299-4661-8682-16c637d46eab"
@@ -83457,9 +83458,9 @@
     ]
   },
   "4012215": {
-    "date": "2017-03-14",
-    "uuid": "e022f68e-a989-47c1-9a3a-54119f582963",
-    "slug": null,
+    "date": "2017-03-01",
+    "uuid": "07ab0578-0d0e-8844-f60a-13616180aa33",
+    "slug": "march-2017-security-monthly-quality-rollup-for-windows-7-sp1-and-windows-server-2008-r2-sp1-07ab0578-0d0e-8844-f60a-13616180aa33",
     "url": "https://support.microsoft.com/help/4012215",
     "uuid_ia64": [
       "e022f68e-a989-47c1-9a3a-54119f582963"
@@ -83476,8 +83477,8 @@
   },
   "3205638": {
     "date": "2016-12-13",
-    "uuid": "cffd442c-8017-4290-8c5f-8bb3d9043daa",
-    "slug": null,
+    "uuid": "7efd2fde-a4e5-8fc1-c0fd-b953f24da043",
+    "slug": "ms16-146-description-of-the-security-update-for-microsoft-graphics-component-december-13-2016-7efd2fde-a4e5-8fc1-c0fd-b953f24da043",
     "url": "https://support.microsoft.com/help/3205638",
     "uuid_ia64": [
       "cffd442c-8017-4290-8c5f-8bb3d9043daa"
@@ -83485,8 +83486,8 @@
   },
   "3204723": {
     "date": "2016-12-13",
-    "uuid": "1d043d94-1d15-46de-aa61-cc5c58d64614",
-    "slug": null,
+    "uuid": "73f7fecd-119f-a819-7517-5fdd23353233",
+    "slug": "ms16-151-description-of-the-security-update-for-windows-kernel-mode-drivers-december-13-2016-73f7fecd-119f-a819-7517-5fdd23353233",
     "url": "https://support.microsoft.com/help/3204723",
     "uuid_ia64": [
       "1d043d94-1d15-46de-aa61-cc5c58d64614"
@@ -83503,8 +83504,8 @@
   },
   "3204724": {
     "date": "2016-12-13",
-    "uuid": "ad899d0e-78c9-46d9-8d63-3ac5c4366704",
-    "slug": null,
+    "uuid": "7cedb465-78b3-b31e-2384-124f20c82a7f",
+    "slug": "ms16-146-description-of-the-security-update-for-microsoft-graphics-component-december-13-2016-7cedb465-78b3-b31e-2384-124f20c82a7f",
     "url": "https://support.microsoft.com/help/3204724",
     "uuid_ia64": [
       "ad899d0e-78c9-46d9-8d63-3ac5c4366704"
@@ -83521,8 +83522,8 @@
   },
   "3203838": {
     "date": "2016-12-13",
-    "uuid": "bb8fe503-2995-4d24-80de-1aea66c59938",
-    "slug": null,
+    "uuid": "b9ae0413-c817-ae70-fd4a-565b1e1e06df",
+    "slug": "ms16-153-description-of-the-security-update-for-common-log-file-system-driver-december-13-2016-b9ae0413-c817-ae70-fd4a-565b1e1e06df",
     "url": "https://support.microsoft.com/help/3203838",
     "uuid_ia64": [
       "bb8fe503-2995-4d24-80de-1aea66c59938"
@@ -83530,8 +83531,8 @@
   },
   "3204808": {
     "date": "2016-12-13",
-    "uuid": "fa2dfbd1-0581-4d82-bc1d-96caf1545d65",
-    "slug": null,
+    "uuid": "014c8aea-ca0b-4bd5-7eff-4464af945cee",
+    "slug": "ms16-149-description-of-the-security-update-for-windows-december-13-2016-014c8aea-ca0b-4bd5-7eff-4464af945cee",
     "url": "https://support.microsoft.com/help/3204808",
     "uuid_ia64": [
       "fa2dfbd1-0581-4d82-bc1d-96caf1545d65"
