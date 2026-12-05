@@ -133,6 +133,7 @@
   "Cumulative Update for SQL Server 2013",
   "Cumulative Update for SQL Server 2016",
   "Cumulative Update for SQL Server 2019",
+  "Feature update to Windows",
   "Security Monthly Quality Rollup 2016-06",
   "Security Monthly Quality Rollup 2016-07",
   "Security Monthly Quality Rollup 2016-08",
@@ -393,12 +394,14 @@
   "Security Update for Exchange Server 2013",
   "Security Update for Exchange Server 2016",
   "Security Update for Exchange Server 2019",
+  "Security Update for Microsoft .NET Framework",
   "Security Update for Microsoft Access",
   "Security Update for Microsoft Access 2007",
   "Security Update for Microsoft Access 2010",
   "Security Update for Microsoft Access 2013",
   "Security Update for Microsoft Access 2016",
   "Security Update for Microsoft Access 2019",
+  "Security Update for Microsoft Edge",
   "Security Update for Microsoft Excel",
   "Security Update for Microsoft Excel 2007",
   "Security Update for Microsoft Excel 2010",
@@ -583,6 +586,8 @@
   "Servicing Stack Update 2026-09",
   "Servicing Stack Update 2026-10",
   "Servicing Stack Update 2026-11",
-  "Servicing Stack Update 2026-12"
+  "Servicing Stack Update 2026-12",
+  "Update for Windows Defender Antivirus",
+  "Windows Malicious Software Removal Tool"
  ]
 }
