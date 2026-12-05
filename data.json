@@ -28203,7 +28203,6 @@
     "slug": "december-10-2024-kb5048654-os-build-20348-2966-6bdefbfb-1404-4b17-a264-5e025042683e",
     "url": "https://support.microsoft.com/help/5048654",
     "uuid_x64": [
-      "3cddf83e-f964-4ff5-998d-f72eda29554b",
       "ac244d92-9fd7-4512-8e66-4f0a20108410"
     ]
   },
@@ -28793,7 +28792,6 @@
     "slug": "march-11-2025-kb5053603-os-build-20348-3328-1f927b68-5c90-45d7-abd3-3c973873b8f8",
     "url": "https://support.microsoft.com/help/5053603",
     "uuid_x64": [
-      "a1258b4f-97be-4614-87aa-ca709de99e2d",
       "afbf4fd2-f572-4841-891b-ab1de876e82b"
     ]
   },
@@ -29201,7 +29199,6 @@
     "slug": "april-8-2025-kb5055526-os-build-20348-3453-994da1e1-abb8-4219-8e25-a3dcc5f3ecb7",
     "url": "https://support.microsoft.com/help/5055526",
     "uuid_x64": [
-      "a6010c88-2800-4a5c-80f9-018627c93337",
       "dba6fd1d-61dd-49e4-b433-c6c919120260"
     ]
   },
@@ -36061,7 +36058,7 @@
       "ecfce98b-324a-473b-8c6a-f6ed024329c4"
     ],
     "uuid_x64": [
-      "991fc501-95ee-4587-bd22-824ba4208f5b"
+      "84d8dd32-6250-435c-8884-133c1daa4464"
     ]
   },
   "5121000": {
@@ -37112,7 +37109,7 @@
   "5137006": {
     "date": "2026-11-19",
     "uuid": "43fad8fd-c61f-48f0-a787-d13906bd3f33",
-    "slug": null,
+    "slug": "november-19-2026-5137006",
     "url": "https://support.microsoft.com/help/5137006",
     "uuid_arm64": [
       "d88d71b2-ddaa-4136-805c-4faf45de338c"
@@ -37124,7 +37121,7 @@
   "5137005": {
     "date": "2026-11-19",
     "uuid": "726fe524-d41f-4f41-9a65-b3793b1fcfd9",
-    "slug": null,
+    "slug": "november-19-2026-5137005",
     "url": "https://support.microsoft.com/help/5137005",
     "uuid_arm64": [
       "02049e88-0cab-4a65-84f2-d76653f58907"
@@ -37136,7 +37133,7 @@
   "5137003": {
     "date": "2026-11-19",
     "uuid": "be813b87-a962-43d5-8c79-c14f4d900f73",
-    "slug": null,
+    "slug": "november-19-2026-5137003",
     "url": "https://support.microsoft.com/help/5137003",
     "uuid_arm64": [
       "45123a19-39af-468f-beab-f0b2ab2d1a53"
@@ -37384,7 +37381,7 @@
   "5129651": {
     "date": "2026-10-28",
     "uuid": "24913abe-128a-4313-ba1b-95c4edbfe77b",
-    "slug": null,
+    "slug": "kb5129651-windows-11-26h1-setup-du",
     "url": "https://support.microsoft.com/help/5129651",
     "uuid_arm64": [
       "34d2a3cf-c501-4061-8073-9f64921fa656"
@@ -37394,18 +37391,18 @@
     ]
   },
   "5129300": {
-    "date": "2026-11-10",
+    "date": "2026-11-01",
     "uuid": "00178cfd-17c9-4f82-a69e-763e017e49dc",
-    "slug": null,
+    "slug": "kb5129300-cu27-gdr-november-2026",
     "url": "https://support.microsoft.com/help/5129300",
     "uuid_any": [
       "00178cfd-17c9-4f82-a69e-763e017e49dc"
     ]
   },
   "5129299": {
-    "date": "2026-11-10",
+    "date": "2026-11-01",
     "uuid": "c213ad21-abe7-4798-bb61-a943ce328a12",
-    "slug": null,
+    "slug": "kb5129299-cu10-gdr-november-2026",
     "url": "https://support.microsoft.com/help/5129299",
     "uuid_any": [
       "c213ad21-abe7-4798-bb61-a943ce328a12"
@@ -37414,7 +37411,7 @@
   "5129255": {
     "date": "2026-09-14",
     "uuid": "0fbbf273-40bc-44ce-88f2-1612c0e9638c",
-    "slug": null,
+    "slug": "kb5129255-windows-11-26h1-safeos-du",
     "url": "https://support.microsoft.com/help/5129255",
     "uuid_arm64": [
       "82a81ad7-a6a5-4a01-b33b-e55031c8269f"
@@ -37435,7 +37432,7 @@
   "5128977": {
     "date": "2026-10-28",
     "uuid": "ce2de7eb-da88-4ad6-bb09-166772309b9f",
-    "slug": null,
+    "slug": "kb5128977-windows-11-25h2-26h2-setup-du",
     "url": "https://support.microsoft.com/help/5128977",
     "uuid_arm64": [
       "3124ccab-3dc8-4ba2-a50a-0d267a6c1424",
@@ -37449,7 +37446,7 @@
   "5128941": {
     "date": "2026-09-22",
     "uuid": "aa7e207f-97d9-425f-bcaa-419cc61afc0a",
-    "slug": null,
+    "slug": "kb5128941-windows-11-26h1-setup-du",
     "url": "https://support.microsoft.com/help/5128941",
     "uuid_arm64": [
       "9a03bec9-5a98-49b3-b297-5dd7c24d2808"
@@ -37461,7 +37458,7 @@
   "5128928": {
     "date": "2026-10-13",
     "uuid": "f9a18221-4697-4195-8588-387c4b81827f",
-    "slug": null,
+    "slug": "october-13-2026-5128928",
     "url": "https://support.microsoft.com/help/5128928",
     "uuid_x64": [
       "f9a18221-4697-4195-8588-387c4b81827f"
@@ -37470,7 +37467,7 @@
   "5128925": {
     "date": "2026-10-13",
     "uuid": "fdfe53df-d0ba-4a0f-af6c-85f4d40476fd",
-    "slug": null,
+    "slug": "october-13-2026-5128925",
     "url": "https://support.microsoft.com/help/5128925",
     "uuid_any": [
       "28a843ea-336a-4b02-bd92-8857ff251b72"
@@ -37485,7 +37482,7 @@
   "5128924": {
     "date": "2026-10-13",
     "uuid": "8fcfe506-59b8-424f-88ee-3623e7ed22f9",
-    "slug": null,
+    "slug": "october-13-2026-5128924",
     "url": "https://support.microsoft.com/help/5128924",
     "uuid_any": [
       "bfb2ed6c-3f6a-4b13-b81c-4f4143e5eef3"
@@ -37500,7 +37497,7 @@
   "5128923": {
     "date": "2026-10-13",
     "uuid": "4b3cebc0-6c12-4ee5-a0f4-c1c4b71522c7",
-    "slug": null,
+    "slug": "october-13-2026-5128923",
     "url": "https://support.microsoft.com/help/5128923",
     "uuid_any": [
       "e2fc1a98-9ba4-45ac-b98c-5e42cc766598"
@@ -37514,54 +37511,54 @@
     ]
   },
   "5128497": {
-    "date": "2026-10-13",
+    "date": "2026-10-01",
     "uuid": "555e62a3-0927-48c7-bafe-45c512cb9982",
-    "slug": null,
+    "slug": "kb5128497-october-2026",
     "url": "https://support.microsoft.com/help/5128497",
     "uuid_any": [
       "555e62a3-0927-48c7-bafe-45c512cb9982"
     ]
   },
   "5128496": {
-    "date": "2026-10-13",
+    "date": "2026-10-01",
     "uuid": "eeda4f14-f3a3-4ef9-96ef-40a34e8de123",
-    "slug": null,
+    "slug": "kb5128496-cu31-gdr-october-2026",
     "url": "https://support.microsoft.com/help/5128496",
     "uuid_any": [
       "eeda4f14-f3a3-4ef9-96ef-40a34e8de123"
     ]
   },
   "5128495": {
-    "date": "2026-10-13",
+    "date": "2026-10-01",
     "uuid": "654534a6-68d2-4df1-aead-101a01e6248a",
-    "slug": null,
+    "slug": "kb5128495-october-2026",
     "url": "https://support.microsoft.com/help/5128495",
     "uuid_any": [
       "654534a6-68d2-4df1-aead-101a01e6248a"
     ]
   },
   "5128494": {
-    "date": "2026-10-13",
+    "date": "2026-10-01",
     "uuid": "00b2eab2-c3f7-4bc2-b37c-1e8fcb358b19",
-    "slug": null,
+    "slug": "kb5128494-cu32-gdr-october-2026",
     "url": "https://support.microsoft.com/help/5128494",
     "uuid_any": [
       "00b2eab2-c3f7-4bc2-b37c-1e8fcb358b19"
     ]
   },
   "5128493": {
-    "date": "2026-10-13",
+    "date": "2026-10-01",
     "uuid": "18924619-7b56-4d6a-877d-8a1aaa3033fd",
-    "slug": null,
+    "slug": "kb5128493-october-2026",
     "url": "https://support.microsoft.com/help/5128493",
     "uuid_any": [
       "18924619-7b56-4d6a-877d-8a1aaa3033fd"
     ]
   },
   "5128492": {
-    "date": "2026-10-13",
+    "date": "2026-10-01",
     "uuid": "725372a1-f9d1-45e7-90a9-c5ccb86f2e53",
-    "slug": null,
+    "slug": "kb5128492-october-2026",
     "url": "https://support.microsoft.com/help/5128492",
     "uuid_any": [
       "725372a1-f9d1-45e7-90a9-c5ccb86f2e53"
@@ -37570,7 +37567,7 @@
   "5127696": {
     "date": "2026-10-13",
     "uuid": "63c101ba-92f5-407a-af1c-f022a8782929",
-    "slug": null,
+    "slug": "october-13-2026-5127696",
     "url": "https://support.microsoft.com/help/5127696",
     "uuid_any": [
       "63c101ba-92f5-407a-af1c-f022a8782929"
@@ -37579,7 +37576,7 @@
   "5127694": {
     "date": "2026-10-13",
     "uuid": "5b6cf45b-830b-4eb9-b214-aaa1e0067ec9",
-    "slug": null,
+    "slug": "october-13-2026-5127694",
     "url": "https://support.microsoft.com/help/5127694",
     "uuid_arm64": [
       "d415839b-2501-458f-bb83-999d53b68a79"
@@ -37591,7 +37588,7 @@
   "5127693": {
     "date": "2026-10-13",
     "uuid": "4d006740-0b67-4bf9-8941-fc23b3c96e0f",
-    "slug": null,
+    "slug": "october-13-2026-5127693",
     "url": "https://support.microsoft.com/help/5127693",
     "uuid_x64": [
       "4d006740-0b67-4bf9-8941-fc23b3c96e0f"
@@ -37600,7 +37597,7 @@
   "5127692": {
     "date": "2026-10-13",
     "uuid": "cb4dc715-1732-4504-94cb-55d7a2e0da35",
-    "slug": null,
+    "slug": "october-13-2026-5127692",
     "url": "https://support.microsoft.com/help/5127692",
     "uuid_arm64": [
       "557b5d29-bfb8-4df4-bbfa-00b522bbad88"
@@ -37612,7 +37609,7 @@
   "5127691": {
     "date": "2026-10-13",
     "uuid": "464d9317-210e-4347-8f1b-95b17eb89847",
-    "slug": null,
+    "slug": "october-13-2026-5127691",
     "url": "https://support.microsoft.com/help/5127691",
     "uuid_arm64": [
       "7a980e8e-d49b-4321-abc9-63a38a37930c"
@@ -37624,7 +37621,7 @@
   "5127690": {
     "date": "2026-10-13",
     "uuid": "3f8cc115-713d-4622-8ad4-50b3419b8356",
-    "slug": null,
+    "slug": "october-13-2026-5127690",
     "url": "https://support.microsoft.com/help/5127690",
     "uuid_arm64": [
       "562b8c20-5af9-4c58-a880-0f983c74cf30",
@@ -37640,7 +37637,7 @@
   "5127689": {
     "date": "2026-10-13",
     "uuid": "56cd84a7-d706-4f67-9e1a-508702bee463",
-    "slug": null,
+    "slug": "october-13-2026-5127689",
     "url": "https://support.microsoft.com/help/5127689",
     "uuid_any": [
       "0dfd1c17-3527-4aa8-9a96-b17a2f630cde",
@@ -37654,7 +37651,7 @@
   "5127687": {
     "date": "2026-10-13",
     "uuid": "f7cb41a5-a9eb-4e06-80eb-12d2ba767dd4",
-    "slug": null,
+    "slug": "october-13-2026-5127687",
     "url": "https://support.microsoft.com/help/5127687",
     "uuid_x64": [
       "f7cb41a5-a9eb-4e06-80eb-12d2ba767dd4"
@@ -37663,7 +37660,7 @@
   "5127685": {
     "date": "2026-10-13",
     "uuid": "42d79fc7-34f6-4473-8e87-c3fec0ca7618",
-    "slug": null,
+    "slug": "october-13-2026-5127685",
     "url": "https://support.microsoft.com/help/5127685",
     "uuid_any": [
       "e3c4af42-dd1e-4a48-be34-f233eff1a663"
@@ -37676,7 +37673,7 @@
   "5127684": {
     "date": "2026-10-13",
     "uuid": "89b7b069-7ad1-47f3-a471-a37d5dabfa1d",
-    "slug": null,
+    "slug": "october-13-2026-5127684",
     "url": "https://support.microsoft.com/help/5127684",
     "uuid_any": [
       "dfb76dad-582f-451e-9f4e-e5969ca24a8d"
@@ -37689,7 +37686,7 @@
   "5127683": {
     "date": "2026-10-13",
     "uuid": "469bea7c-525c-4a79-a5e2-2609dd17a5bb",
-    "slug": null,
+    "slug": "october-13-2026-5127683",
     "url": "https://support.microsoft.com/help/5127683",
     "uuid_any": [
       "01cb4df9-55f5-41b3-9fdf-49f4418d4e2c",
@@ -37707,7 +37704,7 @@
   "5127666": {
     "date": "2026-10-13",
     "uuid": "66acf47f-d331-4d81-b186-15cb7128aa4e",
-    "slug": null,
+    "slug": "october-13-2026-5127666",
     "url": "https://support.microsoft.com/help/5127666",
     "uuid_any": [
       "6fb612bb-4ae5-4531-89df-6b8b563dd5c2"
@@ -37723,7 +37720,7 @@
   "5127654": {
     "date": "2026-10-13",
     "uuid": "26f12550-4e5c-48af-9a01-6eb26efd121d",
-    "slug": null,
+    "slug": "kb5127654-windows-11-24h2-25h2-26h2-safeos-du",
     "url": "https://support.microsoft.com/help/5127654",
     "uuid_arm64": [
       "1ee51e2a-6c65-4b9e-ab2f-5e601500bcc7",
@@ -37739,7 +37736,7 @@
   "5127652": {
     "date": "2026-10-28",
     "uuid": "e2b8ecac-70c0-461e-b0df-e805ae74215e",
-    "slug": null,
+    "slug": "kb5127652-windows-11-26h1-safeos-du",
     "url": "https://support.microsoft.com/help/5127652",
     "uuid_arm64": [
       "9a274fb9-4de5-4fed-a9fc-9013030a5675"
@@ -37751,7 +37748,7 @@
   "5127651": {
     "date": "2026-10-13",
     "uuid": "87bbe6b6-5a4f-470c-a494-c14dc3445bc9",
-    "slug": null,
+    "slug": "kb5127651-windows-11-26h1-safeos-du",
     "url": "https://support.microsoft.com/help/5127651",
     "uuid_arm64": [
       "e6c2807e-8094-4a1d-aa4c-bc57d035ab93"
@@ -37763,7 +37760,7 @@
   "5127650": {
     "date": "2026-10-13",
     "uuid": "193685d7-3cb8-4c6c-a56b-e31cff024726",
-    "slug": null,
+    "slug": "kb5127650-windows-11-24h2-25h2-26h2-setup-du",
     "url": "https://support.microsoft.com/help/5127650",
     "uuid_arm64": [
       "122160d9-0069-4608-bde9-b439c0d2d270",
@@ -37779,7 +37776,7 @@
   "5127649": {
     "date": "2026-10-13",
     "uuid": "7e85139e-8580-49d3-974a-5d9bbb8913f1",
-    "slug": null,
+    "slug": "kb5127649-windows-11-26h1-setup-du",
     "url": "https://support.microsoft.com/help/5127649",
     "uuid_arm64": [
       "7b0fe78d-adc5-46be-997a-11557d676b98"
@@ -37791,7 +37788,7 @@
   "5127363": {
     "date": "2026-10-13",
     "uuid": "2fc5a404-ce79-49ad-851b-dafe8807b3d2",
-    "slug": null,
+    "slug": "kb5127363-windows-11-23h2-setup-du",
     "url": "https://support.microsoft.com/help/5127363",
     "uuid_arm64": [
       "87e70406-9c33-4907-97e2-1b2f3b6f6c25"
@@ -37803,7 +37800,7 @@
   "5127359": {
     "date": "2026-10-13",
     "uuid": "11fd5fd7-2d72-4eb8-b669-71e52ebffc91",
-    "slug": null,
+    "slug": "kb5127359-windows-server-2025-setup-du",
     "url": "https://support.microsoft.com/help/5127359",
     "uuid_x64": [
       "11fd5fd7-2d72-4eb8-b669-71e52ebffc91"
@@ -37812,7 +37809,7 @@
   "5127357": {
     "date": "2026-10-13",
     "uuid": "0fabb18b-27d6-4d87-9d4a-1b9980eb19f6",
-    "slug": null,
+    "slug": "kb5127357-windows-server-2012-ssu",
     "url": "https://support.microsoft.com/help/5127357",
     "uuid_x64": [
       "0fabb18b-27d6-4d87-9d4a-1b9980eb19f6"
@@ -37821,7 +37818,7 @@
   "5127356": {
     "date": "2026-10-13",
     "uuid": "63f4f3ee-1b6d-4245-acca-ae50d17d2f9f",
-    "slug": null,
+    "slug": "kb5127356-windows-8-1-ssu",
     "url": "https://support.microsoft.com/help/5127356",
     "uuid_x64": [
       "63f4f3ee-1b6d-4245-acca-ae50d17d2f9f"
@@ -37830,7 +37827,7 @@
   "5127216": {
     "date": "2026-09-22",
     "uuid": "068967a2-602e-4012-924d-157b20937256",
-    "slug": null,
+    "slug": "kb5127216-windows-11-24h2-25h2-setup-du",
     "url": "https://support.microsoft.com/help/5127216",
     "uuid_arm64": [
       "5aa33289-9c2a-4dda-90ec-d27aecb6b57f",
@@ -37844,18 +37841,18 @@
     ]
   },
   "5126967": {
-    "date": "2026-10-13",
+    "date": "2026-10-01",
     "uuid": "ad647ac5-9768-4dd7-b19a-60d8ca15d966",
-    "slug": null,
+    "slug": "kb5126967-cu9-gdr-october-2026",
     "url": "https://support.microsoft.com/help/5126967",
     "uuid_any": [
       "ad647ac5-9768-4dd7-b19a-60d8ca15d966"
     ]
   },
   "5126934": {
-    "date": "2026-10-13",
+    "date": "2026-10-01",
     "uuid": "ff6b594c-cb32-4c73-ae6d-4c87e8e036ee",
-    "slug": null,
+    "slug": "kb5126934-cu27-gdr-october-2026",
     "url": "https://support.microsoft.com/help/5126934",
     "uuid_any": [
       "ff6b594c-cb32-4c73-ae6d-4c87e8e036ee"
@@ -37864,7 +37861,7 @@
   "5126773": {
     "date": "2026-10-13",
     "uuid": "15d49b33-04af-4957-8a52-bccbc6bdb906",
-    "slug": null,
+    "slug": "kb5126773-windows-server-2012-iecu",
     "url": "https://support.microsoft.com/help/5126773",
     "uuid_x64": [
       "15d49b33-04af-4957-8a52-bccbc6bdb906",
@@ -37874,7 +37871,7 @@
   "5126666": {
     "date": "2026-10-13",
     "uuid": "69d99296-df59-477a-8a08-f11303782bd9",
-    "slug": null,
+    "slug": "kb5126666-windows-11-23h2-safeos-du",
     "url": "https://support.microsoft.com/help/5126666",
     "uuid_arm64": [
       "c6ae534d-97fd-44c4-97b5-2f69fa47016f"
@@ -37886,7 +37883,7 @@
   "5126660": {
     "date": "2026-10-13",
     "uuid": "23852af5-daee-4e1b-9098-5f08d9d48822",
-    "slug": null,
+    "slug": "kb5126660-windows-server-2025-safeos-du",
     "url": "https://support.microsoft.com/help/5126660",
     "uuid_x64": [
       "23852af5-daee-4e1b-9098-5f08d9d48822"
@@ -37895,7 +37892,7 @@
   "5126649": {
     "date": "2026-10-13",
     "uuid": "553e6424-a46e-4a0f-bf07-ecac08a3a6c7",
-    "slug": null,
+    "slug": "kb5126649-windows-10-1607-ssu",
     "url": "https://support.microsoft.com/help/5126649",
     "uuid_x64": [
       "553e6424-a46e-4a0f-bf07-ecac08a3a6c7",
@@ -37908,7 +37905,7 @@
   "5126424": {
     "date": "2026-09-08",
     "uuid": "9cb96f16-a92b-471f-861d-ce3c87556a5d",
-    "slug": null,
+    "slug": "september-8-2026-kb5126424",
     "url": "https://support.microsoft.com/help/5126424",
     "uuid_arm64": [
       "cc7197d8-4097-4dc1-83ff-9a84a6c17904"
@@ -37920,7 +37917,7 @@
   "5126422": {
     "date": "2026-09-08",
     "uuid": "e0a03ed1-c84e-47ca-bb72-7882bd4795b6",
-    "slug": null,
+    "slug": "september-8-2026-kb5126422-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-server-2022",
     "url": "https://support.microsoft.com/help/5126422",
     "uuid_x64": [
       "e0a03ed1-c84e-47ca-bb72-7882bd4795b6"
@@ -37929,7 +37926,7 @@
   "5126421": {
     "date": "2026-09-08",
     "uuid": "150f43e0-d310-4099-b906-ac2f0b31ea55",
-    "slug": null,
+    "slug": "september-8-2026-kb5126421-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-10-version",
     "url": "https://support.microsoft.com/help/5126421",
     "uuid_any": [
       "69014a1b-7702-4722-8f55-0564aa2d826d",
@@ -37943,7 +37940,7 @@
   "5126149": {
     "date": "2026-09-08",
     "uuid": "d283e96a-5c3f-4381-b9fd-9c591c5ae0f2",
-    "slug": null,
+    "slug": "september-8-2026-kb5126149-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-server",
     "url": "https://support.microsoft.com/help/5126149",
     "uuid_x64": [
       "d283e96a-5c3f-4381-b9fd-9c591c5ae0f2"
@@ -37952,7 +37949,7 @@
   "5126146": {
     "date": "2026-09-08",
     "uuid": "23cbf8ee-a802-497b-b7bd-0c54c6916da7",
-    "slug": null,
+    "slug": "september-8-2026-kb5126146-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-10-vers",
     "url": "https://support.microsoft.com/help/5126146",
     "uuid_any": [
       "36c288e3-a490-4107-8ab8-997201d0fd94"
@@ -37967,7 +37964,7 @@
   "5126145": {
     "date": "2026-09-08",
     "uuid": "d6d5052c-b012-4c39-8fb6-24cb925b9464",
-    "slug": null,
+    "slug": "september-8-2026-kb5126145-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-10-vers",
     "url": "https://support.microsoft.com/help/5126145",
     "uuid_any": [
       "8b3718a3-8968-403d-a9ae-9e96803e568f"
@@ -37982,7 +37979,7 @@
   "5126144": {
     "date": "2026-09-08",
     "uuid": "01b92d3a-5360-4ce9-95c7-76afbe4486ee",
-    "slug": null,
+    "slug": "september-8-2026-kb5126144-cumulative-update-for-net-framework-3-5-4-7-2-and-4-8-for-windows-10-vers",
     "url": "https://support.microsoft.com/help/5126144",
     "uuid_any": [
       "a1dada52-f0ca-4778-bac7-e6c9c278bec4"
@@ -37998,7 +37995,7 @@
   "5126056": {
     "date": "2026-09-08",
     "uuid": "274fb653-2f71-49c3-b36f-9f76b16921e2",
-    "slug": null,
+    "slug": "kb5126056-windows-11-24h2-25h2-setup-du",
     "url": "https://support.microsoft.com/help/5126056",
     "uuid_arm64": [
       "04ff91cd-eed2-45ff-97b6-9ff7567a45f3",
@@ -38014,7 +38011,7 @@
   "5126053": {
     "date": "2026-09-08",
     "uuid": "56a79fda-223e-4fcb-84b2-8d5f6bb48508",
-    "slug": null,
+    "slug": "september-8-2026-kb5126053-cumulative-update-for-net-framework-4-8-1-for-windows-11-version-26h1",
     "url": "https://support.microsoft.com/help/5126053",
     "uuid_arm64": [
       "9acf7206-669d-44a8-a676-cbeaa1885cc2"
@@ -38026,7 +38023,7 @@
   "5126052": {
     "date": "2026-09-08",
     "uuid": "2bcb5934-1515-44d3-898f-fcfe55ce3824",
-    "slug": null,
+    "slug": "september-8-2026-kb5126052-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version",
     "url": "https://support.microsoft.com/help/5126052",
     "uuid_arm64": [
       "0456077b-814c-4cc5-a171-5405af28335c",
@@ -38044,7 +38041,7 @@
   "5126050": {
     "date": "2026-09-08",
     "uuid": "a47d6909-426b-4e3f-94ae-a9faab2ac4d6",
-    "slug": null,
+    "slug": "september-8-2026-kb5126050-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-server-2022",
     "url": "https://support.microsoft.com/help/5126050",
     "uuid_x64": [
       "a47d6909-426b-4e3f-94ae-a9faab2ac4d6"
@@ -38053,7 +38050,7 @@
   "5126048": {
     "date": "2026-09-08",
     "uuid": "3e0f05f6-fb1e-4a60-8ec5-6e617622e2fa",
-    "slug": null,
+    "slug": "september-8-2026-kb5126048-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-18",
     "url": "https://support.microsoft.com/help/5126048",
     "uuid_any": [
       "ed89e7ea-e181-40e4-8568-bb2b4194a287"
@@ -38066,7 +38063,7 @@
   "5126047": {
     "date": "2026-09-08",
     "uuid": "7ad18eed-b66e-4c9e-8807-4bcad23c6734",
-    "slug": null,
+    "slug": "september-8-2026-kb5126047-cumulative-update-for-net-framework-4-8-for-windows-10-version-1607-and-w",
     "url": "https://support.microsoft.com/help/5126047",
     "uuid_any": [
       "b4a946ae-bc3e-43e1-840c-46a9f2c44007"
@@ -38079,7 +38076,7 @@
   "5126046": {
     "date": "2026-09-08",
     "uuid": "0fa60993-a59c-414e-b201-304f63748cc6",
-    "slug": null,
+    "slug": "september-8-2026-kb5126046-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-21",
     "url": "https://support.microsoft.com/help/5126046",
     "uuid_any": [
       "4e36f87e-4da1-4684-bc47-0825980acbb2",
@@ -38097,7 +38094,7 @@
   "5126043": {
     "date": "2026-09-08",
     "uuid": "45ef6b5d-f503-4659-b55e-6f6b4bd79935",
-    "slug": null,
+    "slug": "september-8-2026-kb5126043-cumulative-update-for-net-framework-3-5-and-4-7-2-for-windows-10-version",
     "url": "https://support.microsoft.com/help/5126043",
     "uuid_any": [
       "76830beb-7db5-4d54-aca2-feb565b093f1"
@@ -38113,7 +38110,7 @@
   "5126041": {
     "date": "2026-09-08",
     "uuid": "4e149371-fa10-465e-88d3-9b54e09f6de6",
-    "slug": null,
+    "slug": "kb5126041-windows-11-26h1-setup-du",
     "url": "https://support.microsoft.com/help/5126041",
     "uuid_arm64": [
       "cdcf1d59-2e03-4536-ac69-5f6c28286c23"
@@ -38125,7 +38122,7 @@
   "5126030": {
     "date": "2026-09-08",
     "uuid": "500bcf5e-bca2-4657-bd38-8feae480181e",
-    "slug": null,
+    "slug": "kb5126030-windows-11-23h2-setup-du",
     "url": "https://support.microsoft.com/help/5126030",
     "uuid_arm64": [
       "5cdc7afb-ebc5-42ae-8f16-820cc2a11607"
@@ -38137,7 +38134,7 @@
   "5126027": {
     "date": "2026-09-08",
     "uuid": "18ab7795-1770-40f6-8635-ae1b5fc90745",
-    "slug": null,
+    "slug": "kb5126027-windows-server-2025-setup-du",
     "url": "https://support.microsoft.com/help/5126027",
     "uuid_x64": [
       "18ab7795-1770-40f6-8635-ae1b5fc90745"
@@ -38146,7 +38143,7 @@
   "5125758": {
     "date": "2026-09-22",
     "uuid": "218fe31f-bbae-4684-a594-2575b3a03ef1",
-    "slug": null,
+    "slug": "kb5125758-windows-11-24h2-25h2-safeos-du",
     "url": "https://support.microsoft.com/help/5125758",
     "uuid_arm64": [
       "2e61c792-82d6-49ec-90bf-9aff7a5b9bf2",
@@ -38180,7 +38177,7 @@
   "5124015": {
     "date": "2026-09-08",
     "uuid": "6458c833-9a12-4446-8379-1d79d075ab75",
-    "slug": null,
+    "slug": "kb5124015-windows-11-24h2-25h2-safeos-du",
     "url": "https://support.microsoft.com/help/5124015",
     "uuid_arm64": [
       "1c243376-76c9-48d7-a3c5-24440f46846e",
@@ -38196,7 +38193,7 @@
   "5124013": {
     "date": "2026-09-22",
     "uuid": "6076bc30-4b7b-44fa-bb6c-a3fddca161dd",
-    "slug": null,
+    "slug": "kb5124013-windows-11-26h1-safeos-du",
     "url": "https://support.microsoft.com/help/5124013",
     "uuid_arm64": [
       "d293150a-1bbf-4e91-97af-86841fc8f3ea"
@@ -38208,7 +38205,7 @@
   "5124011": {
     "date": "2026-09-08",
     "uuid": "610c85ca-04d7-428d-917f-226d6b92cde3",
-    "slug": null,
+    "slug": "kb5124011-windows-11-26h1-safeos-du",
     "url": "https://support.microsoft.com/help/5124011",
     "uuid_arm64": [
       "690cee2f-711e-4192-8baf-ae0a3394426c"
@@ -38220,7 +38217,7 @@
   "5124001": {
     "date": "2026-08-27",
     "uuid": "640d04df-45ac-4cd9-9acf-8f2c3dc81a75",
-    "slug": null,
+    "slug": "kb5124001-windows-11-26h1-setup-du",
     "url": "https://support.microsoft.com/help/5124001",
     "uuid_arm64": [
       "59fd586a-c465-4352-9f37-dbdb94a5ab37"
@@ -38232,7 +38229,7 @@
   "5123602": {
     "date": "2026-09-08",
     "uuid": "77f46645-afbd-43f5-9ac0-b895b8113bd4",
-    "slug": null,
+    "slug": "kb5123602-windows-server-2012-ssu",
     "url": "https://support.microsoft.com/help/5123602",
     "uuid_x64": [
       "77f46645-afbd-43f5-9ac0-b895b8113bd4"
@@ -38241,7 +38238,7 @@
   "5123499": {
     "date": "2026-09-08",
     "uuid": "350ab5d9-f021-4f00-a3ed-98f4d9694bfb",
-    "slug": null,
+    "slug": "kb5123499-windows-8-1-ssu",
     "url": "https://support.microsoft.com/help/5123499",
     "uuid_x64": [
       "350ab5d9-f021-4f00-a3ed-98f4d9694bfb"
@@ -38250,7 +38247,7 @@
   "5123038": {
     "date": "2026-09-08",
     "uuid": "44b24461-42a8-4803-aa65-1334fd5f97a8",
-    "slug": null,
+    "slug": "kb5123038-windows-server-2012-iecu",
     "url": "https://support.microsoft.com/help/5123038",
     "uuid_x64": [
       "44b24461-42a8-4803-aa65-1334fd5f97a8",
@@ -38260,7 +38257,7 @@
   "5122888": {
     "date": "2026-09-08",
     "uuid": "122c510d-bf4e-4672-ae75-af78ccc060dd",
-    "slug": null,
+    "slug": "kb5122888-windows-11-22h2-23h2-safeos-du",
     "url": "https://support.microsoft.com/help/5122888",
     "uuid_arm64": [
       "bf55cc73-c2fa-4be6-96cd-f349f5a9d2db"
@@ -38272,7 +38269,7 @@
   "5122883": {
     "date": "2026-09-08",
     "uuid": "8f7cd30d-371a-4646-9beb-16ca2cc57a2a",
-    "slug": null,
+    "slug": "kb5122883-windows-server-2025-safeos-du",
     "url": "https://support.microsoft.com/help/5122883",
     "uuid_x64": [
       "8f7cd30d-371a-4646-9beb-16ca2cc57a2a"
@@ -38281,7 +38278,7 @@
   "5122874": {
     "date": "2026-09-08",
     "uuid": "7a313f52-419b-41ec-a032-6bece9b415d8",
-    "slug": null,
+    "slug": "kb5122874-windows-10-1607-ssu",
     "url": "https://support.microsoft.com/help/5122874",
     "uuid_x64": [
       "7a313f52-419b-41ec-a032-6bece9b415d8",
@@ -38292,81 +38289,81 @@
     ]
   },
   "5122775": {
-    "date": "2026-09-08",
+    "date": "2026-09-01",
     "uuid": "2f15fa3d-5cd4-4fa4-8ce3-af65778d188d",
-    "slug": null,
+    "slug": "kb5122775-september-2026",
     "url": "https://support.microsoft.com/help/5122775",
     "uuid_any": [
       "2f15fa3d-5cd4-4fa4-8ce3-af65778d188d"
     ]
   },
   "5122774": {
-    "date": "2026-09-08",
+    "date": "2026-09-01",
     "uuid": "c9275cc7-4882-4040-ae8a-b67b9c4ffd24",
-    "slug": null,
+    "slug": "kb5122774-cu31-gdr-september-2026",
     "url": "https://support.microsoft.com/help/5122774",
     "uuid_any": [
       "c9275cc7-4882-4040-ae8a-b67b9c4ffd24"
     ]
   },
   "5122773": {
-    "date": "2026-09-08",
+    "date": "2026-09-01",
     "uuid": "8b42c12e-9977-48e0-8c67-c8a3e56412e3",
-    "slug": null,
+    "slug": "kb5122773-september-2026",
     "url": "https://support.microsoft.com/help/5122773",
     "uuid_any": [
       "8b42c12e-9977-48e0-8c67-c8a3e56412e3"
     ]
   },
   "5122772": {
-    "date": "2026-09-08",
+    "date": "2026-09-01",
     "uuid": "d03fecd4-b0be-4983-9df4-bff0d2e23bd5",
-    "slug": null,
+    "slug": "kb5122772-cu32-gdr-september-2026",
     "url": "https://support.microsoft.com/help/5122772",
     "uuid_any": [
       "d03fecd4-b0be-4983-9df4-bff0d2e23bd5"
     ]
   },
   "5122771": {
-    "date": "2026-09-08",
+    "date": "2026-09-01",
     "uuid": "3eb3b160-990f-4b5d-947c-cd00b9569b8e",
-    "slug": null,
+    "slug": "kb5122771-september-2026",
     "url": "https://support.microsoft.com/help/5122771",
     "uuid_any": [
       "3eb3b160-990f-4b5d-947c-cd00b9569b8e"
     ]
   },
   "5122770": {
-    "date": "2026-09-08",
+    "date": "2026-09-01",
     "uuid": "39ae317b-a930-4753-a5ee-d301df33582d",
-    "slug": null,
+    "slug": "kb5122770-september-2026",
     "url": "https://support.microsoft.com/help/5122770",
     "uuid_any": [
       "39ae317b-a930-4753-a5ee-d301df33582d"
     ]
   },
   "5122769": {
-    "date": "2026-09-08",
+    "date": "2026-09-01",
     "uuid": "965ef9dd-3d76-4b05-81cc-6fa990317b2e",
-    "slug": null,
+    "slug": "kb5122769-cu8-gdr-september-2026",
     "url": "https://support.microsoft.com/help/5122769",
     "uuid_any": [
       "965ef9dd-3d76-4b05-81cc-6fa990317b2e"
     ]
   },
   "5122768": {
-    "date": "2026-09-08",
+    "date": "2026-09-01",
     "uuid": "43e5bbbf-20e1-4558-ad28-6764055e5d73",
-    "slug": null,
+    "slug": "kb5122768-cu26-gdr-september-2026",
     "url": "https://support.microsoft.com/help/5122768",
     "uuid_any": [
       "43e5bbbf-20e1-4558-ad28-6764055e5d73"
     ]
   },
   "5122386": {
-    "date": "2026-08-27",
+    "date": "2026-08-25",
     "uuid": "a5ff121b-b297-4bbc-903b-e6c47d591b4a",
-    "slug": null,
+    "slug": "august-25-2026-5122386",
     "url": "https://support.microsoft.com/help/5122386",
     "uuid_arm64": [
       "bb0893bb-9ec7-40fd-a637-aa4ecf164dd8"
@@ -38376,9 +38373,9 @@
     ]
   },
   "5122385": {
-    "date": "2026-08-27",
+    "date": "2026-08-25",
     "uuid": "a264f3d2-badd-495e-aaef-b953a6b9f9c6",
-    "slug": null,
+    "slug": "august-25-2026-5122385",
     "url": "https://support.microsoft.com/help/5122385",
     "uuid_arm64": [
       "36ca81de-de84-4587-b243-906befca5e09",
@@ -38401,7 +38398,7 @@
   "5121647": {
     "date": "2026-08-11",
     "uuid": "57e0cd4f-81c2-452a-b0dc-7965bbf92321",
-    "slug": null,
+    "slug": "august-11-2026-kb5121647-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-10-versio",
     "url": "https://support.microsoft.com/help/5121647",
     "uuid_arm64": [
       "57e0cd4f-81c2-452a-b0dc-7965bbf92321"
@@ -38416,7 +38413,7 @@
   "5121646": {
     "date": "2026-08-11",
     "uuid": "609c7e53-d1e2-493e-9ac5-d173eedacd8c",
-    "slug": null,
+    "slug": "august-11-2026-kb5121646-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-10-versio",
     "url": "https://support.microsoft.com/help/5121646",
     "uuid_any": [
       "609c7e53-d1e2-493e-9ac5-d173eedacd8c"
@@ -38431,7 +38428,7 @@
   "5121645": {
     "date": "2026-08-11",
     "uuid": "00a4fc51-1998-420c-abaf-b484c68419a8",
-    "slug": null,
+    "slug": "august-11-2026-kb5121645-cumulative-update-for-net-framework-3-5-4-7-2-and-4-8-for-windows-10-versio",
     "url": "https://support.microsoft.com/help/5121645",
     "uuid_any": [
       "00a4fc51-1998-420c-abaf-b484c68419a8"
@@ -38446,7 +38443,7 @@
   "5121002": {
     "date": "2026-08-11",
     "uuid": "96172ede-740e-47fe-a1c9-65b91de3cbc9",
-    "slug": null,
+    "slug": "kb5121002-windows-11-24h2-25h2-safeos-du",
     "url": "https://support.microsoft.com/help/5121002",
     "uuid_arm64": [
       "35146899-e0bf-445c-83d6-8609f946507a",
@@ -38484,10 +38481,9 @@
   "5120709": {
     "date": "2026-08-11",
     "uuid": "d5a61284-f2bc-4438-b239-d6a68b30f05a",
-    "slug": null,
+    "slug": "august-11-2026-kb5120709-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-10-version-21",
     "url": "https://support.microsoft.com/help/5120709",
     "uuid_x64": [
-      "489b6fa3-a94e-45b6-9441-d501c4e1643d",
       "d5a61284-f2bc-4438-b239-d6a68b30f05a"
     ],
     "uuid_any": [
@@ -38498,7 +38494,7 @@
   "5120703": {
     "date": "2026-08-11",
     "uuid": "44fe24ae-90bc-4c16-8135-80857c602821",
-    "slug": null,
+    "slug": "august-11-2026-kb5120703-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-1809",
     "url": "https://support.microsoft.com/help/5120703",
     "uuid_any": [
       "11002480-14d2-4270-ad9c-299b61f9edd7"
@@ -38510,10 +38506,10 @@
   "5120702": {
     "date": "2026-08-11",
     "uuid": "88eb928c-c3d3-4b79-8e23-bf2785781341",
-    "slug": null,
+    "slug": "august-11-2026-kb5120702-cumulative-update-for-net-framework-4-8-for-windows-10-version-1607-and-win",
     "url": "https://support.microsoft.com/help/5120702",
     "uuid_x64": [
-      "df41468d-505b-40b3-8571-7f923407cae4"
+      "88eb928c-c3d3-4b79-8e23-bf2785781341"
     ],
     "uuid_any": [
       "d9746ffa-3be1-456d-9c7d-528ec0a038c4"
@@ -38522,10 +38518,9 @@
   "5120701": {
     "date": "2026-08-11",
     "uuid": "ca5e6803-0072-4062-a638-75906192de67",
-    "slug": null,
+    "slug": "august-11-2026-kb5120701-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-21h2",
     "url": "https://support.microsoft.com/help/5120701",
     "uuid_any": [
-      "6de0835d-37fd-4991-945c-f48a0a0cdf6d",
       "ca5e6803-0072-4062-a638-75906192de67"
     ],
     "uuid_arm64": [
@@ -38540,7 +38535,7 @@
   "5120698": {
     "date": "2026-08-11",
     "uuid": "095611bd-99b2-4b19-98ec-c8c7beb65929",
-    "slug": null,
+    "slug": "august-11-2026-kb5120698-cumulative-update-for-net-framework-3-5-and-4-7-2-for-windows-10-version-18",
     "url": "https://support.microsoft.com/help/5120698",
     "uuid_any": [
       "be882621-e354-4eb1-9ee7-cbc60c1fc862"
@@ -38555,7 +38550,7 @@
   "5120250": {
     "date": "2026-08-11",
     "uuid": "19be6d97-c548-4c32-819f-3df660f75f76",
-    "slug": null,
+    "slug": "kb5120250-windows-11-23h2-safeos-du",
     "url": "https://support.microsoft.com/help/5120250",
     "uuid_arm64": [
       "f4c6a683-b929-438c-9b06-a87a5436fc59"
@@ -38567,7 +38562,7 @@
   "5120244": {
     "date": "2026-08-11",
     "uuid": "fd546932-3daa-441f-be22-f56c604ecd72",
-    "slug": null,
+    "slug": "kb5120244-windows-server-2025-safeos-du",
     "url": "https://support.microsoft.com/help/5120244",
     "uuid_x64": [
       "fd546932-3daa-441f-be22-f56c604ecd72"
@@ -38576,7 +38571,7 @@
   "5120236": {
     "date": "2026-08-11",
     "uuid": "ac98017e-5809-4b81-9abf-1aa84cb394f4",
-    "slug": null,
+    "slug": "kb5120236-windows-10-1607-ssu",
     "url": "https://support.microsoft.com/help/5120236",
     "uuid_x64": [
       "ac98017e-5809-4b81-9abf-1aa84cb394f4"
@@ -38604,90 +38599,90 @@
     ]
   },
   "5102340": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "b25e309b-7b80-4f46-9f16-1fb15dbb02ab",
-    "slug": null,
+    "slug": "kb5102340-july-2026",
     "url": "https://support.microsoft.com/help/5102340",
     "uuid_any": [
       "b25e309b-7b80-4f46-9f16-1fb15dbb02ab"
     ]
   },
   "5102339": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "9b2e7bfb-8c4b-4330-a052-aa1646e160c3",
-    "slug": null,
+    "slug": "kb5102339-july-2026",
     "url": "https://support.microsoft.com/help/5102339",
     "uuid_any": [
       "9b2e7bfb-8c4b-4330-a052-aa1646e160c3"
     ]
   },
   "5102338": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "000536fd-41ab-4e3a-b887-c510879e5ab4",
-    "slug": null,
+    "slug": "kb5102338-july-2026",
     "url": "https://support.microsoft.com/help/5102338",
     "uuid_any": [
       "000536fd-41ab-4e3a-b887-c510879e5ab4"
     ]
   },
   "5102337": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "38060ec8-7208-472b-a47a-77e1b17f4871",
-    "slug": null,
+    "slug": "kb5102337-cu31-gdr-july-2026",
     "url": "https://support.microsoft.com/help/5102337",
     "uuid_any": [
       "38060ec8-7208-472b-a47a-77e1b17f4871"
     ]
   },
   "5102336": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "a856b248-8606-4409-ab68-addcbc1c5fa8",
-    "slug": null,
+    "slug": "kb5102336-july-2026",
     "url": "https://support.microsoft.com/help/5102336",
     "uuid_any": [
       "a856b248-8606-4409-ab68-addcbc1c5fa8"
     ]
   },
   "5102335": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "799fb2df-967c-4c0c-92f5-7d0b634747a9",
-    "slug": null,
+    "slug": "kb5102335-cu32-gdr-july-2026",
     "url": "https://support.microsoft.com/help/5102335",
     "uuid_any": [
       "799fb2df-967c-4c0c-92f5-7d0b634747a9"
     ]
   },
   "5102334": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "097f6caf-0f32-4663-8083-f1395d37b011",
-    "slug": null,
+    "slug": "kb5102334-july-2026",
     "url": "https://support.microsoft.com/help/5102334",
     "uuid_any": [
       "097f6caf-0f32-4663-8083-f1395d37b011"
     ]
   },
   "5102333": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "f7396edf-bfd9-4483-933e-49ca8ec35d43",
-    "slug": null,
+    "slug": "kb5102333-july-2026",
     "url": "https://support.microsoft.com/help/5102333",
     "uuid_any": [
       "f7396edf-bfd9-4483-933e-49ca8ec35d43"
     ]
   },
   "5101347": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "4b8f673a-3f7e-48fd-8d54-449822fec79c",
-    "slug": null,
+    "slug": "kb5101347-cu25-gdr-july-2026",
     "url": "https://support.microsoft.com/help/5101347",
     "uuid_any": [
       "4b8f673a-3f7e-48fd-8d54-449822fec79c"
     ]
   },
   "5101346": {
-    "date": "2026-07-14",
+    "date": "2026-07-01",
     "uuid": "f455898c-5461-4e09-b35d-f90b95234571",
-    "slug": null,
+    "slug": "kb5101346-cu6-gdr-july-2026",
     "url": "https://support.microsoft.com/help/5101346",
     "uuid_any": [
       "f455898c-5461-4e09-b35d-f90b95234571"
@@ -38699,6 +38694,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5099542",
     "uuid_x64": [
+      "27f8c7c1-52c2-4395-bf75-0adfca3d854c",
       "55062eed-b099-4162-8912-2ec8fffc0a8c"
     ],
     "uuid_x86": [
@@ -38720,6 +38716,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5094141",
     "uuid_x64": [
+      "a5501aa9-aad8-4dc4-922b-23b02e4fe0bf",
       "c095b8d9-f249-47ed-bbda-72d3ef0f0d5c"
     ],
     "uuid_x86": [
@@ -38837,6 +38834,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5075902",
     "uuid_x64": [
+      "064da798-e482-4953-820d-c824e8b6f93e",
       "a03b4ebb-74d5-4f2b-beee-62f685b94c8b"
     ],
     "uuid_x86": [
@@ -40597,21 +40595,19 @@
   "5120708": {
     "date": "2026-08-11",
     "uuid": "2cb7cdf9-4a67-4fcf-aa9b-8df920490b63",
-    "slug": null,
+    "slug": "august-11-2026-kb5120708-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-25",
     "url": "https://support.microsoft.com/help/5120708",
     "uuid_arm64": [
-      "50a89eab-a549-41ba-92f7-a6260258568e",
       "eb7b0760-cd89-4ad7-a76b-502c7c56c088"
     ],
     "uuid_x64": [
-      "2cb7cdf9-4a67-4fcf-aa9b-8df920490b63",
       "eb5ef49b-232d-4b33-ae31-58c2ee7e348a"
     ]
   },
   "5120713": {
     "date": "2026-08-11",
     "uuid": "262d585b-e3de-4aa7-b9f9-d48944d2a6fa",
-    "slug": null,
+    "slug": "august-11-2026-kb5120713-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-23",
     "url": "https://support.microsoft.com/help/5120713",
     "uuid_arm64": [
       "b6ec4d04-2ebc-4723-8979-4a4be5c48bf2"
@@ -40623,7 +40619,7 @@
   "5120710": {
     "date": "2026-08-11",
     "uuid": "f65108fc-7aee-48ec-b11c-eadc63c74275",
-    "slug": null,
+    "slug": "august-11-2026-kb5120710-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-24",
     "url": "https://support.microsoft.com/help/5120710",
     "uuid_arm64": [
       "b3b8cfab-1e1b-4e28-ab78-aca636c6cf35"
@@ -40635,7 +40631,7 @@
   "5120711": {
     "date": "2026-08-11",
     "uuid": "5534bd65-1832-4d55-9171-1fb209506c9b",
-    "slug": null,
+    "slug": "august-11-2026-kb5120711-cumulative-update-for-net-framework-4-8-1-for-windows-11-version-26h1",
     "url": "https://support.microsoft.com/help/5120711",
     "uuid_arm64": [
       "3d9caa35-1f67-44cb-96c1-0410328e56c0"
@@ -40647,7 +40643,7 @@
   "5101718": {
     "date": "2026-07-28",
     "uuid": "1a34b232-6ff7-4663-88ea-17cf5cb6b8b3",
-    "slug": null,
+    "slug": "kb5101718-safe-os-dynamic-update-for-windows-11-version-26h1",
     "url": "https://support.microsoft.com/help/5101718",
     "uuid_arm64": [
       "f5eaf2a1-745c-45fe-81c4-db15b41a87c6"
@@ -40659,7 +40655,7 @@
   "5102117": {
     "date": "2026-07-28",
     "uuid": "0c18f6a1-49f4-4cf0-9f53-136cd6a5b041",
-    "slug": null,
+    "slug": "kb5102117-safe-os-dynamic-update-for-windows-11-versions-24h2-and-25h2",
     "url": "https://support.microsoft.com/help/5102117",
     "uuid_arm64": [
       "35343512-a48d-404c-9f81-b5a9b567eb17",
@@ -40673,7 +40669,7 @@
   "5106084": {
     "date": "2026-07-28",
     "uuid": "4340ad6b-0cea-423e-b7fc-d70d01fcd90d",
-    "slug": null,
+    "slug": "kb5106084-setup-dynamic-update-for-windows-11-versions-24h2-and-25h2",
     "url": "https://support.microsoft.com/help/5106084",
     "uuid_arm64": [
       "14b9e557-c63b-454d-babf-a57dd4c04068",
@@ -40687,7 +40683,7 @@
   "5106083": {
     "date": "2026-07-28",
     "uuid": "6f0e579f-43b7-412e-bcfd-2e2e4825cabb",
-    "slug": null,
+    "slug": "kb5106083-setup-dynamic-update-for-windows-11-version-26h1",
     "url": "https://support.microsoft.com/help/5106083",
     "uuid_arm64": [
       "9f2f426a-d648-4a1d-832a-cf2053d2b575"
@@ -40709,7 +40705,7 @@
   "5101717": {
     "date": "2026-07-14",
     "uuid": "bd8dc603-bcb4-4dce-a5d3-4b468e1c55ee",
-    "slug": null,
+    "slug": "kb5101717-safe-os-dynamic-update-for-windows-11-version-26h1-july-14-2026",
     "url": "https://support.microsoft.com/help/5101717",
     "uuid_arm64": [
       "9893b775-edfc-40f4-a4f7-00fd7604b5d1"
@@ -40721,7 +40717,7 @@
   "5101719": {
     "date": "2026-07-14",
     "uuid": "9aefe28c-7460-4f89-8060-64d15890f9e5",
-    "slug": null,
+    "slug": "kb5101719-safe-os-dynamic-update-for-windows-11-versions-24h2-and-25h2-july-14-2026",
     "url": "https://support.microsoft.com/help/5101719",
     "uuid_arm64": [
       "501072ec-c2d2-4901-aeaa-2e74e28e50ba",
@@ -40747,11 +40743,10 @@
   "5106056": {
     "date": "2026-07-14",
     "uuid": "8af713e3-1b24-4e34-8e6c-147fe3f8e615",
-    "slug": null,
+    "slug": "kb5106056-setup-dynamic-update-for-windows-11-versions-24h2-and-25h2-july-14-2026",
     "url": "https://support.microsoft.com/help/5106056",
     "uuid_arm64": [
-      "afe8a51a-12d8-4877-ab71-b5b09a93c451",
-      "b632c8da-5abb-48f1-99ba-25ee324d2280"
+      "afe8a51a-12d8-4877-ab71-b5b09a93c451"
     ],
     "uuid_x64": [
       "8af713e3-1b24-4e34-8e6c-147fe3f8e615",
@@ -40761,7 +40756,7 @@
   "5101002": {
     "date": "2026-07-14",
     "uuid": "1aa684b5-fc68-4b43-92fd-e8c0bea1c255",
-    "slug": null,
+    "slug": "july-14-2026-kb5101002-cumulative-update-for-net-framework-4-8-1-for-windows-11-version-26h1",
     "url": "https://support.microsoft.com/help/5101002",
     "uuid_arm64": [
       "31f1a21c-cf2b-45a3-98cd-870797e7face"
@@ -40773,7 +40768,7 @@
   "5101001": {
     "date": "2026-07-14",
     "uuid": "ecebbfc7-ec1b-4d64-a0ab-574c0a2a457d",
-    "slug": null,
+    "slug": "july-14-2026-kb5101001-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-24h2",
     "url": "https://support.microsoft.com/help/5101001",
     "uuid_arm64": [
       "46edcd10-b05d-4501-8660-3f5d1ad91725"
@@ -40788,18 +40783,16 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5100998",
     "uuid_arm64": [
-      "06102503-0b28-4024-8afe-6f655415aa8e",
       "da7df47f-bc23-42fe-b312-31490da967b0"
     ],
     "uuid_x64": [
-      "135f9611-8de1-4e9b-90e6-7bbdce590ef4",
-      "89c01166-b7a3-415a-b872-4798803d9a8d"
+      "135f9611-8de1-4e9b-90e6-7bbdce590ef4"
     ]
   },
   "5101004": {
     "date": "2026-07-14",
     "uuid": "380b121a-d732-4796-a766-0f2821cab4b2",
-    "slug": null,
+    "slug": "july-14-2026-kb5101004-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-23h2",
     "url": "https://support.microsoft.com/help/5101004",
     "uuid_arm64": [
       "3dcf6363-de25-487d-a7f1-35f91f2af027"
@@ -40836,8 +40829,8 @@
   },
   "5102558": {
     "date": "2026-06-23",
-    "uuid": "a577e3d8-aa5c-4760-be00-4c791ecc0287",
-    "slug": null,
+    "uuid": "37bdcd07-89b0-46b4-b4dd-bae881002b6a",
+    "slug": "kb5102558-setup-dynamic-update-for-windows-11-versions-24h2-and-25h2-june-23-2026-37bdcd07-89b0-46b4-b4dd-bae881002b6a",
     "url": "https://support.microsoft.com/help/5102558",
     "uuid_arm64": [
       "62a06684-a504-4978-bad7-341faa8f07d3",
@@ -41002,12 +40995,10 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5087051",
     "uuid_arm64": [
-      "45a191b6-d531-4866-b5ae-94f978891735",
-      "4aadbeb4-d322-4049-9850-05730de9bc00"
+      "45a191b6-d531-4866-b5ae-94f978891735"
     ],
     "uuid_x64": [
-      "d30126cf-e709-45b8-be5c-c102057423ad",
-      "f0367edd-233b-4b6d-8adb-570a71bf1946"
+      "d30126cf-e709-45b8-be5c-c102057423ad"
     ]
   },
   "5087058": {
@@ -41074,12 +41065,10 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5082417",
     "uuid_arm64": [
-      "af605366-8541-4979-af09-c4844c196c5d",
       "c78c8b0f-7958-4f40-98f3-e89dd3d151bf"
     ],
     "uuid_x64": [
-      "343888ae-2dc3-4389-9013-07d86e3ff015",
-      "e3ab483a-c300-4578-b083-043936afbe53"
+      "343888ae-2dc3-4389-9013-07d86e3ff015"
     ]
   },
   "5082424": {
@@ -41189,7 +41178,7 @@
   "5101007": {
     "date": "2026-07-14",
     "uuid": "5e158f9b-da03-41d7-aef2-7bc180e7e030",
-    "slug": null,
+    "slug": "july-14-2026-kb5101007-cumulative-update-for-net-framework-4-8-for-windows-10-version-1607-and-windo",
     "url": "https://support.microsoft.com/help/5101007",
     "uuid_any": [
       "73b73f11-e69c-41e0-803c-d677f9ad6373"
@@ -41201,7 +41190,7 @@
   "5102201": {
     "date": "2026-07-14",
     "uuid": "6ae6bace-7e58-41cb-b128-ce8ce8a05860",
-    "slug": null,
+    "slug": "july-14-2026-kb5102201-cumulative-update-for-net-framework-3-5-4-7-2-and-4-8-for-windows-10-version",
     "url": "https://support.microsoft.com/help/5102201",
     "uuid_any": [
       "d610d93d-2cb0-4019-b427-c344032de878"
@@ -41228,7 +41217,7 @@
   "5102202": {
     "date": "2026-07-14",
     "uuid": "b03d8d1c-02ec-433e-98d2-4a2eb878c309",
-    "slug": null,
+    "slug": "july-14-2026-kb5102202-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-10-version",
     "url": "https://support.microsoft.com/help/5102202",
     "uuid_any": [
       "0604b627-7293-4fe0-9fa4-1923709a66ac"
@@ -41243,7 +41232,7 @@
   "5102203": {
     "date": "2026-07-14",
     "uuid": "83d3c0a9-1b58-42c0-8fef-1cf4f6f66164",
-    "slug": null,
+    "slug": "july-14-2026-kb5102203-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-10-version",
     "url": "https://support.microsoft.com/help/5102203",
     "uuid_any": [
       "d04cae19-7e02-4f1c-903f-83ac21c36d48"
@@ -41272,7 +41261,7 @@
   "5101006": {
     "date": "2026-07-14",
     "uuid": "4009ed3a-aed9-4d57-a8fc-820f14c27c3f",
-    "slug": null,
+    "slug": "july-14-2026-kb5101006-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-21h2-a",
     "url": "https://support.microsoft.com/help/5101006",
     "uuid_any": [
       "13345675-4a62-4dbd-93ab-72e3882438b4",
@@ -41596,7 +41585,7 @@
   "5121650": {
     "date": "2026-08-11",
     "uuid": "3a98ed5b-e5f0-402e-ac1e-13ad1998fad3",
-    "slug": null,
+    "slug": "august-11-2026-kb5121650-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-server-20",
     "url": "https://support.microsoft.com/help/5121650",
     "uuid_x64": [
       "3a98ed5b-e5f0-402e-ac1e-13ad1998fad3"
@@ -41605,7 +41594,7 @@
   "5120705": {
     "date": "2026-08-11",
     "uuid": "663ec79f-4c1e-43c3-936b-7e660edb53f4",
-    "slug": null,
+    "slug": "august-11-2026-kb5120705-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-server-2022",
     "url": "https://support.microsoft.com/help/5120705",
     "uuid_x64": [
       "663ec79f-4c1e-43c3-936b-7e660edb53f4"
@@ -41614,7 +41603,7 @@
   "5120714": {
     "date": "2026-08-11",
     "uuid": "9071f04a-7e27-4263-91e7-5c2988702bee",
-    "slug": null,
+    "slug": "august-11-2026-kb5120714-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-server-2022",
     "url": "https://support.microsoft.com/help/5120714",
     "uuid_x64": [
       "9071f04a-7e27-4263-91e7-5c2988702bee"
@@ -41623,7 +41612,7 @@
   "5120747": {
     "date": "2026-08-11",
     "uuid": "63479e45-ad47-4dc1-9325-ff498163bcf8",
-    "slug": null,
+    "slug": "august-11-2026-kb5120747-cumulative-update-for-net-framework-3-5-for-windows-11-version-26h1-build-2",
     "url": "https://support.microsoft.com/help/5120747",
     "uuid_any": [
       "63479e45-ad47-4dc1-9325-ff498163bcf8"
@@ -41632,7 +41621,7 @@
   "5120385": {
     "date": "2026-08-11",
     "uuid": "e57dd677-5ea3-4ee1-8f9c-de8a81038898",
-    "slug": null,
+    "slug": "kb5120385-windows-8-1-mr",
     "url": "https://support.microsoft.com/help/5120385",
     "uuid_x64": [
       "e57dd677-5ea3-4ee1-8f9c-de8a81038898"
@@ -41641,7 +41630,7 @@
   "5120386": {
     "date": "2026-08-11",
     "uuid": "647165e4-7403-464a-b15b-941b093b1ce2",
-    "slug": null,
+    "slug": "kb5120386-windows-server-2012-mr",
     "url": "https://support.microsoft.com/help/5120386",
     "uuid_x64": [
       "647165e4-7403-464a-b15b-941b093b1ce2"
@@ -41650,7 +41639,7 @@
   "5101005": {
     "date": "2026-07-14",
     "uuid": "2895d3ec-53f4-44ab-979a-75cb346af883",
-    "slug": null,
+    "slug": "july-14-2026-kb5101005-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-server-2022",
     "url": "https://support.microsoft.com/help/5101005",
     "uuid_x64": [
       "2895d3ec-53f4-44ab-979a-75cb346af883"
@@ -41668,7 +41657,7 @@
   "5102206": {
     "date": "2026-07-14",
     "uuid": "7ea3dbc9-347c-42dd-b76e-1b13dc4607b8",
-    "slug": null,
+    "slug": "july-14-2026-kb5102206-cumulative-update-for-net-framework-3-5-4-8-and-4-8-1-for-windows-server-2022",
     "url": "https://support.microsoft.com/help/5102206",
     "uuid_x64": [
       "7ea3dbc9-347c-42dd-b76e-1b13dc4607b8"
@@ -41677,16 +41666,16 @@
   "5101014": {
     "date": "2026-07-14",
     "uuid": "e2ed9e90-9c00-4837-8907-2ae889152a56",
-    "slug": null,
+    "slug": "july-14-2026-kb5101014-cumulative-update-for-net-framework-3-5-for-windows-11-version-26h1-build-280",
     "url": "https://support.microsoft.com/help/5101014",
     "uuid_any": [
       "e2ed9e90-9c00-4837-8907-2ae889152a56"
     ]
   },
   "5106414": {
-    "date": "2026-07-14",
+    "date": "2012-07-14",
     "uuid": "43c63df3-f7ab-474d-85c4-f627c90e6688",
-    "slug": null,
+    "slug": "kb5106414-servicing-stack-update-for-windows-server-2012-july-14-2026",
     "url": "https://support.microsoft.com/help/5106414",
     "uuid_x64": [
       "43c63df3-f7ab-474d-85c4-f627c90e6688"
@@ -41695,7 +41684,7 @@
   "5106412": {
     "date": "2026-07-14",
     "uuid": "3cd6a0c1-0b8e-4360-87d0-c1f11d4d2f33",
-    "slug": null,
+    "slug": "kb5106412-servicing-stack-update-for-windows-server-2012-r2-july-14-2026",
     "url": "https://support.microsoft.com/help/5106412",
     "uuid_x64": [
       "3cd6a0c1-0b8e-4360-87d0-c1f11d4d2f33"
@@ -42028,12 +42017,10 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5066131",
     "uuid_arm64": [
-      "eb05c527-9f36-4ec8-b84c-8b2428ea9b0b",
       "fc71e05f-e1e6-4fee-903d-063cc56618fa"
     ],
     "uuid_x64": [
-      "6ac03546-d113-43a9-a1ab-7c2c40bc1595",
-      "f581fd07-5d4f-4cd1-97ea-24775dfda5c1"
+      "6ac03546-d113-43a9-a1ab-7c2c40bc1595"
     ]
   },
   "5066133": {
@@ -42296,11 +42283,9 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5049622",
     "uuid_arm64": [
-      "ec640857-7d91-4a92-ae7a-feb251f2d1e0",
       "facfafb4-b767-489b-999f-0b670817d641"
     ],
     "uuid_x64": [
-      "091db147-6642-4115-9607-493f13cb3733",
       "f33d5732-6733-4366-a395-6b00c45b1004"
     ]
   },
@@ -43382,8 +43367,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5060954",
     "uuid_x64": [
-      "6b38c376-f79a-4954-b4c7-5eefdd0b371b",
-      "9a4c1e3e-f57f-452b-950f-cc72e44fb8f3"
+      "6b38c376-f79a-4954-b4c7-5eefdd0b371b"
     ],
     "uuid_x86": [
       "8dd5a7be-d010-405b-8410-3d5cce1c2c48"
@@ -43395,8 +43379,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5058524",
     "uuid_x64": [
-      "50cdca5b-7089-4b75-ab39-df8307fd8f6f",
-      "e7d17abb-e477-4ca0-9577-dc46050a4b53"
+      "50cdca5b-7089-4b75-ab39-df8307fd8f6f"
     ],
     "uuid_x86": [
       "f827bed3-423d-4145-ba3d-126e503f91de"
@@ -43445,7 +43428,6 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5054006",
     "uuid_x64": [
-      "a88f8521-2c0b-4a91-a4f2-3a311038df3c",
       "fc849866-c826-41ff-b881-42f7d603e383"
     ],
     "uuid_x86": [
@@ -44679,8 +44661,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/5044030",
     "uuid_arm64": [
-      "061fb17c-a60d-42db-bf7f-8d3b4b52e550",
-      "1dfb7aaa-e9a0-4bc2-95aa-f1df63275168"
+      "061fb17c-a60d-42db-bf7f-8d3b4b52e550"
     ],
     "uuid_x64": [
       "d03f422c-8d1e-48cf-9e93-4afc760cd91c",
@@ -77573,6 +77554,152 @@
     ],
     "uuid_x86": [
       "6526a519-becd-42b9-9bb5-45bcbf6c6ee1"
+    ]
+  },
+  "5104852": {
+    "date": "2026-06-01",
+    "uuid": "e0e7c277-cf1b-4c65-b0b2-4f697d260bf0",
+    "slug": "azure-file-sync-agent-v22-4-june-2026-e0e7c277-cf1b-4c65-b0b2-4f697d260bf0",
+    "url": "https://support.microsoft.com/help/5104852",
+    "uuid_any": [
+      "18997fca-1cb8-4fc0-9de1-6f882d6930db",
+      "afd06ec0-01ef-4266-a74c-ae866f897907",
+      "bb110400-19f4-423b-9f54-f014e60535bd",
+      "e05f1d1d-b5ab-498b-9e3c-8ced75980255"
+    ]
+  },
+  "5072940": {
+    "date": "2026-11-10",
+    "uuid": "2bc6e82d-7adc-4fa1-b368-23904a835644",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/5072940",
+    "uuid_any": [
+      "2bc6e82d-7adc-4fa1-b368-23904a835644",
+      "515fd65e-a400-4ff7-89e3-53f340ecc464",
+      "58e09677-779e-4303-8494-9c7ef2d6384c",
+      "784af346-feb1-45e2-8977-035e266f7ab4"
+    ]
+  },
+  "5063486": {
+    "date": "2025-08-01",
+    "uuid": "e0016f74-573d-492c-8bf7-c3be1e380836",
+    "slug": "azure-file-sync-agent-v21-1-release-august-2025-security-only-update-e0016f74-573d-492c-8bf7-c3be1e380836",
+    "url": "https://support.microsoft.com/help/5063486",
+    "uuid_any": [
+      "959aa54c-701b-4fa7-a3bc-e8765f3af526",
+      "a3b61ac1-0947-4f14-8471-6f6be36456ac",
+      "c12d5149-5538-461d-bd44-f8da9b47bafa",
+      "f50ce4ac-c837-45bc-a144-b4a97033e46d"
+    ]
+  },
+  "5056953": {
+    "date": "2025-08-01",
+    "uuid": "6a558f5d-005d-4111-9ebd-21e5dd652d77",
+    "slug": "azure-file-sync-agent-v20-1-release-august-2025-security-only-update-6a558f5d-005d-4111-9ebd-21e5dd652d77",
+    "url": "https://support.microsoft.com/help/5056953",
+    "uuid_any": [
+      "18320389-24bf-4f03-9fc0-4b11cccdfccd",
+      "312179b0-2306-4d84-a5cc-1170dfccd327",
+      "62c1e3ce-534e-4058-ac18-b253e766633c",
+      "f4203924-cc10-4009-86c3-d496cdef092a"
+    ]
+  },
+  "5050181": {
+    "date": "2025-01-14",
+    "uuid": "54522c1b-19e3-473e-bef6-609e20f99fcb",
+    "slug": "january-14-2025-security-only-update-for-net-framework-4-6-2-for-windows-server-2008-sp2-kb5050181-54522c1b-19e3-473e-bef6-609e20f99fcb",
+    "url": "https://support.microsoft.com/help/5050181",
+    "uuid_x64": [
+      "4d0e1344-c2b6-4763-987b-a3b52a9bd6f8"
+    ]
+  },
+  "5049611": {
+    "date": "2025-01-14",
+    "uuid": "5fc31460-29d9-41a8-a36f-30fa5668d38f",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2008-r2-sp1-and-windows-server-2008-sp2-kb5049611-5fc31460-29d9-41a8-a36f-30fa5668d38f",
+    "url": "https://support.microsoft.com/help/5049611",
+    "uuid_x64": [
+      "41849fbe-1e21-41cc-a375-3ef00018da7e"
+    ]
+  },
+  "5040925": {
+    "date": "2025-08-01",
+    "uuid": "5b457dbd-7615-490b-84ea-235fde9d65c8",
+    "slug": "azure-file-sync-agent-v19-2-release-august-2025-security-only-update-5b457dbd-7615-490b-84ea-235fde9d65c8",
+    "url": "https://support.microsoft.com/help/5040925",
+    "uuid_any": [
+      "bb8a5c3b-9903-4c60-9e68-ae568f2faf53"
+    ]
+  },
+  "4052623": {
+    "date": "2020-02-27",
+    "uuid": "62afbd9b-097b-4300-9e4d-275c9a35be2c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/4052623",
+    "uuid_any": [
+      "62afbd9b-097b-4300-9e4d-275c9a35be2c",
+      "9eddef94-1c84-4a74-be8c-4d0cca81b169",
+      "c01629fc-64ea-45f3-b7cb-cabc7d566933"
+    ]
+  },
+  "890830": {
+    "date": "2021-07-13",
+    "uuid": "08488e39-fb0d-47ab-b89c-35ee834dade7",
+    "slug": "remove-specific-prevalent-malware-with-windows-malicious-software-removal-tool-kb890830-ba51b71f-39cd-cdec-73eb-61979b0661e0",
+    "url": "https://support.microsoft.com/help/890830",
+    "uuid_any": [
+      "2370a69b-950d-49e5-9d0d-28eaceccb7f5",
+      "34c0a061-b60f-4381-8224-6351ff719a27",
+      "3ce4e301-54a0-4834-b295-b0722081c1a2",
+      "3f754288-ff49-4e4d-9df9-c73592a2fd7a",
+      "3f8ff714-dbd3-4a90-b3db-6982b43b552d",
+      "413269f2-14f0-414b-aaa7-a9c6ead32f1d",
+      "485eceff-d201-47e3-95ca-73dc062adb1d",
+      "62e3f017-c0a9-43dd-a4cf-910d45219c53",
+      "64f21052-8bb3-43b6-b68d-43e5d65a4664",
+      "679c67a0-55b2-4539-97cf-8a9067f41f3b",
+      "7fb55fef-a7aa-43ad-bd7b-ce06c5d2511a",
+      "86bf3410-b146-4983-8cc1-353ad1e82c6d",
+      "89bc1215-8f47-4c9f-b8bb-000568ca75e2",
+      "8bae51e1-29b4-4ea7-a000-1e5617164ff8",
+      "8bd36587-36f0-4234-87e4-c297249911db",
+      "926fb77c-1cf8-4f7f-8239-9b0a4f5f75a5",
+      "b58b4776-109d-4c15-88e6-7bdea76f3f98",
+      "c365a660-8e6a-4554-bca3-a856f5060abe",
+      "c85f3735-6b37-4e7a-8a00-13e3af1b17e3",
+      "ca97c6fd-3e71-4e12-95d0-f2db119bddca",
+      "ce40ea52-c7a4-4ec7-bb38-e1384917fc6f",
+      "d8a0bc25-ff06-41bc-8648-9be7b0911538",
+      "f603c0fc-3d93-4557-bd60-b189181993e2",
+      "fcb9c534-8749-4bb2-829e-2d9e6012e983",
+      "fcd33078-d360-4a50-8a8b-17f2d114fdd9"
+    ],
+    "uuid_x64": [
+      "08488e39-fb0d-47ab-b89c-35ee834dade7",
+      "09587deb-d255-4be6-8c09-17ea39cc586f",
+      "0e213e8c-2847-4c5e-b438-2d2d22c3fbc1",
+      "0e8cda0d-5244-483c-a153-f902a6c36d97",
+      "14229217-fd17-4213-b2bc-6fe2be68033b",
+      "20a25326-d78f-4a69-bc81-fa8430093374",
+      "3d6484a2-3e2f-4d89-8290-33b9e39f0aaf",
+      "48e8ac1f-c665-47d9-aa16-92c1dcb1a1dc",
+      "519e067f-15c5-4ce2-bdec-5696a13d50ab",
+      "5a989325-3a5f-4c02-8b0b-058498abd834",
+      "93245ee3-97a5-4e51-bb7b-7a364fe43524",
+      "94a07cec-f76d-40ee-b66b-0c03a237ad8b",
+      "979e9eff-3b91-4da9-8404-1546ccb2340b",
+      "9b1b3429-68a7-4012-9761-e0f272ecf3aa",
+      "9ba69000-b60b-4aae-96bb-a5506eb6ccfe",
+      "ac4e5527-6f1f-4fb3-a5cf-956e7e9b350a",
+      "cb6bf2cf-30a1-4933-9f49-cfd06d02f2d1",
+      "db5bac0b-a277-4d18-9bfd-6c9b08e3251c",
+      "e20ecd7e-9517-4f2d-9530-5cd83d0c1e9f",
+      "e8020692-8cd7-4125-a1e5-3fb616e58209",
+      "ea2e212b-298a-4edb-93b6-3cbe6030b570",
+      "eb2bb2c1-ff9c-452b-b9b7-e4ba574c02d9",
+      "eb76bd82-91cb-4240-bfb3-a8a0777478a5",
+      "f716b542-be91-43b1-b015-0a3ce2d9ee3e",
+      "fdde99e0-d805-4c36-987b-4d90c2dc913f"
     ]
   }
 }
