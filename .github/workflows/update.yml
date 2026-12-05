@@ -7,7 +7,7 @@ on:
         default: normal
   push:
   schedule:
-    - cron: '7 18 * * *'
+    - cron: '7 * * * *'
 # runs commit to main, so they must not overlap
 concurrency:
   group: update-data
@@ -19,7 +19,7 @@ jobs:
       packages: write
     name: Update data
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 60
     outputs:
       updated: ${{ steps.commit.outputs.changes_detected }}
     steps:
