@@ -102,12 +102,20 @@ def parse_release_date(session, kb_id, page_url=None):
         return None
     soup = BeautifulSoup(response.text, features="html5lib")
     meta = soup.find('meta', attrs={'name': 'release-date'})
-    if meta and meta.get('content'):
-        return datetime.datetime.strptime(meta['content'], "%m/%d/%Y").strftime("%Y-%m-%d")
+    # some pages carry a malformed date such as 009/22/2026, fall back to the title for those
+    date = parse_date(meta['content'], "%m/%d/%Y") if meta and meta.get('content') else None
+    if date:
+        return date
     # ms.date is the last edit, so use the date in the title instead
     m = re.search(TITLE_DATE_REGEX, soup.title.get_text() if soup.title else "")
     if m:
-        return datetime.datetime.strptime(" ".join(m.groups()).replace(",", ""), "%B %d %Y").strftime("%Y-%m-%d")
+        return parse_date(" ".join(m.groups()).replace(",", ""), "%B %d %Y")
+
+def parse_date(text, fmt):
+    try:
+        return datetime.datetime.strptime(text.strip(), fmt).strftime("%Y-%m-%d")
+    except ValueError:
+        return None
 
 MAX_CONSECUTIVE_BLOCKS = 25
 # stop resolving after this long so data.json is saved before the job timeout
@@ -389,7 +397,7 @@ def refresh_catalog_only(session, kb):
         except Blocked:
             blocked += 1
             continue
-        except RequestException as e:
+        except (RequestException, ValueError) as e:
             print(f"::warning::refresh {kb_id}: {e}")
             continue
         state[kb_id] = datetime.date.today().isoformat()
@@ -443,7 +451,7 @@ def update_mapping(session, kb_ids):
                 via_archive = True
                 if not new_data:
                     SOURCES[source]["no_archive"] += 1
-        except RequestException as e:
+        except (RequestException, ValueError) as e:
             print(f"::warning::{kb_id}: {e}")
             SOURCES[source]["error"] += 1
             continue
