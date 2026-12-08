@@ -36411,7 +36411,6 @@
     "slug": "kb5120998-windows-11-24h2-25h2-update",
     "url": "https://support.microsoft.com/help/5120998",
     "uuid_arm64": [
-      "46642f89-b557-4ab9-a10a-24660c6ab18a",
       "aa6b4cd2-3a80-44c0-ab40-9874d3a5a907"
     ],
     "uuid_x64": [
@@ -38428,6 +38427,7 @@
       "f9695686-243d-44ac-96e5-fb74cd881935"
     ],
     "uuid_x64": [
+      "45ef6b5d-f503-4659-b55e-6f6b4bd79935",
       "bf240013-62db-40d2-916c-8898630563a9"
     ]
   },
@@ -39092,7 +39092,6 @@
     "slug": "kb5082089-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-april-14-2026-0b8e5a40-7904-4462-9790-68599077e583",
     "url": "https://support.microsoft.com/help/5082089",
     "uuid_x64": [
-      "0158fc31-9969-4b98-abee-140001b85e6b",
       "af9f9fe0-6990-416e-8bf5-fe71f7c8d202"
     ],
     "uuid_x86": [
