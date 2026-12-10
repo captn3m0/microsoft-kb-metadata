@@ -35930,7 +35930,8 @@
     "slug": "kb5129239-windows-10-1607-update",
     "url": "https://support.microsoft.com/help/5129239",
     "uuid_x64": [
-      "5edbcc90-3afa-4e6a-aadd-882ee1876268"
+      "5edbcc90-3afa-4e6a-aadd-882ee1876268",
+      "c38e4c04-1db8-4d60-a997-a30eff356496"
     ],
     "uuid_x86": [
       "4f77404b-40b9-4b14-b638-c76767231ca1"
@@ -35942,7 +35943,8 @@
     "slug": "kb5129238-windows-10-1809-update",
     "url": "https://support.microsoft.com/help/5129238",
     "uuid_x64": [
-      "a47707f6-2c59-4ffa-aad1-57bd061e1f60"
+      "a47707f6-2c59-4ffa-aad1-57bd061e1f60",
+      "b17e8efe-33b9-4452-a39b-f1138fbb260b"
     ],
     "uuid_x86": [
       "049f8e52-9c0d-421b-84bc-04f28a675272"
@@ -38352,11 +38354,13 @@
     "slug": "september-8-2026-kb5126052-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version",
     "url": "https://support.microsoft.com/help/5126052",
     "uuid_arm64": [
+      "0456077b-814c-4cc5-a171-5405af28335c",
       "3bffb023-6b74-4f07-9144-125d4a835224",
       "7cbb0afd-fa3b-43ca-bca3-494cda4baebb",
       "d1431088-e9e7-45c7-8b67-f0bfd0b2f527"
     ],
     "uuid_x64": [
+      "2bcb5934-1515-44d3-898f-fcfe55ce3824",
       "35ad7ed1-5e7a-4c6f-9985-3d6855e1d0cf",
       "d7afc73d-c48b-4e9a-8811-080241c5b8bc",
       "f3bfe0d5-fae9-4257-89b5-0062ddceac06"
@@ -39015,7 +39019,8 @@
     "slug": "kb5099542-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-july-14-2026",
     "url": "https://support.microsoft.com/help/5099542",
     "uuid_x64": [
-      "27f8c7c1-52c2-4395-bf75-0adfca3d854c"
+      "27f8c7c1-52c2-4395-bf75-0adfca3d854c",
+      "55062eed-b099-4162-8912-2ec8fffc0a8c"
     ],
     "uuid_x86": [
       "936aecc1-38f6-4068-a8ee-783dacf8959a"
@@ -39036,7 +39041,8 @@
     "slug": "kb5094141-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-june-9-2026-0fbc1ccd-8a30-46b5-9202-d3dd1b112526",
     "url": "https://support.microsoft.com/help/5094141",
     "uuid_x64": [
-      "a5501aa9-aad8-4dc4-922b-23b02e4fe0bf"
+      "a5501aa9-aad8-4dc4-922b-23b02e4fe0bf",
+      "c095b8d9-f249-47ed-bbda-72d3ef0f0d5c"
     ],
     "uuid_x86": [
       "93b8e724-d170-4dd1-858f-81fbbf4846c6"
@@ -39087,7 +39093,6 @@
     "slug": "kb5082089-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-april-14-2026-0b8e5a40-7904-4462-9790-68599077e583",
     "url": "https://support.microsoft.com/help/5082089",
     "uuid_x64": [
-      "0158fc31-9969-4b98-abee-140001b85e6b",
       "af9f9fe0-6990-416e-8bf5-fe71f7c8d202"
     ],
     "uuid_x86": [
@@ -39154,7 +39159,8 @@
     "slug": "kb5075902-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-february-10-2026-55aac2aa-95c3-43d7-9e1e-e9be5c28dd5c",
     "url": "https://support.microsoft.com/help/5075902",
     "uuid_x64": [
-      "064da798-e482-4953-820d-c824e8b6f93e"
+      "064da798-e482-4953-820d-c824e8b6f93e",
+      "a03b4ebb-74d5-4f2b-beee-62f685b94c8b"
     ],
     "uuid_x86": [
       "dd4c6ddd-cd3b-40e8-bfae-b93994ef7ebd"
@@ -44506,8 +44512,7 @@
     "slug": "january-14-2025-kb5049617-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-server-2022-fad22808-2252-4ff7-84f8-d0c23f04a867",
     "url": "https://support.microsoft.com/help/5049617",
     "uuid_x64": [
-      "89c8c968-867b-4694-9e8b-b442b852da80",
-      "f965e950-b407-4134-98e0-41136550feaf"
+      "89c8c968-867b-4694-9e8b-b442b852da80"
     ]
   },
   "5050187": {
@@ -44525,7 +44530,7 @@
     "slug": "january-14-2025-kb5049625-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-server-2022-e8295731-34a4-4712-abca-1b01134479d8",
     "url": "https://support.microsoft.com/help/5049625",
     "uuid_x64": [
-      "6fcb3d37-e34e-4868-ab3d-180f751b0bf2"
+      "fb18aede-7e22-451f-95b2-0cf9c721acd2"
     ]
   },
   "5050004": {
@@ -77792,7 +77797,6 @@
       "89bc1215-8f47-4c9f-b8bb-000568ca75e2",
       "8bae51e1-29b4-4ea7-a000-1e5617164ff8",
       "8bd36587-36f0-4234-87e4-c297249911db",
-      "926fb77c-1cf8-4f7f-8239-9b0a4f5f75a5",
       "aec68d11-caf4-4ea5-b3dd-198eaec7eee5",
       "b58b4776-109d-4c15-88e6-7bdea76f3f98",
       "c365a660-8e6a-4554-bca3-a856f5060abe",
@@ -77825,6 +77829,7 @@
       "e8020692-8cd7-4125-a1e5-3fb616e58209",
       "ea2e212b-298a-4edb-93b6-3cbe6030b570",
       "eb2bb2c1-ff9c-452b-b9b7-e4ba574c02d9",
+      "eb76bd82-91cb-4240-bfb3-a8a0777478a5",
       "f43aa149-154f-41b9-a154-f9482e499a9f",
       "f716b542-be91-43b1-b015-0a3ce2d9ee3e",
       "fdde99e0-d805-4c36-987b-4d90c2dc913f"
