@@ -19293,8 +19293,7 @@
       "85e7379e-80f7-4259-9986-6bdbc48e5f4f"
     ],
     "uuid_x64": [
-      "88b49b93-5dd4-40a1-9ee6-f6423e271903",
-      "c2625bb5-0968-42dd-9510-36e0ba6763ed"
+      "88b49b93-5dd4-40a1-9ee6-f6423e271903"
     ]
   },
   "3138327": {
@@ -21757,8 +21756,7 @@
     "slug": "ms12-072-vulnerabilities-in-windows-shell-could-allow-remote-code-execution-november-13-2012-22bc1276-1c12-f19e-7271-4b8fed192454",
     "url": "https://support.microsoft.com/help/2727528",
     "uuid_any": [
-      "086a5afb-72d8-40e6-8685-94f37a73914c",
-      "1eb507be-2040-4eeb-803d-abc55700b715"
+      "086a5afb-72d8-40e6-8685-94f37a73914c"
     ]
   },
   "2733829": {
@@ -22064,7 +22062,8 @@
     "slug": "ms13-027-vulnerabilities-in-kernel-mode-drivers-could-allow-elevation-of-privilege-march-12-2013-2e746e79-4451-7686-5f79-365dcffeb1bf",
     "url": "https://support.microsoft.com/help/2807986",
     "uuid_any": [
-      "bec67f2f-7a02-489d-814c-08f385be0e62"
+      "bec67f2f-7a02-489d-814c-08f385be0e62",
+      "fd51679a-fe56-4ca0-a4ac-cabf2d3f44be"
     ]
   },
   "2817183": {
@@ -24686,7 +24685,8 @@
     "slug": "ms12-043-description-of-the-security-update-for-xml-core-services-4-0-july-10-2012-9a26f9cd-be7a-37cd-5b24-bfd7dca4c092",
     "url": "https://support.microsoft.com/help/2721691",
     "uuid_any": [
-      "28afb215-0cd3-471a-8b2d-03dc50474c04"
+      "28afb215-0cd3-471a-8b2d-03dc50474c04",
+      "759f0039-ef07-4c2d-bf6f-daf5e084ddf8"
     ],
     "uuid_ia64": [
       "8786e1f0-a18f-40a4-ad52-920ca9d4ba4a"
@@ -25972,6 +25972,7 @@
     "slug": "ms10-083-description-of-the-security-update-for-windows-shell-october-12-2010-7d9e84e5-cae5-45f1-409b-8f8004687e81",
     "url": "https://support.microsoft.com/help/979688",
     "uuid_ia64": [
+      "477abbba-d30e-4c82-9871-8c6348f83478",
       "9da8e0e2-1dcb-4cb5-9cbf-867e3051bb08"
     ]
   },
@@ -35930,8 +35931,7 @@
     "slug": "kb5129239-windows-10-1607-update",
     "url": "https://support.microsoft.com/help/5129239",
     "uuid_x64": [
-      "5edbcc90-3afa-4e6a-aadd-882ee1876268",
-      "c38e4c04-1db8-4d60-a997-a30eff356496"
+      "5edbcc90-3afa-4e6a-aadd-882ee1876268"
     ],
     "uuid_x86": [
       "4f77404b-40b9-4b14-b638-c76767231ca1"
@@ -35943,8 +35943,7 @@
     "slug": "kb5129238-windows-10-1809-update",
     "url": "https://support.microsoft.com/help/5129238",
     "uuid_x64": [
-      "a47707f6-2c59-4ffa-aad1-57bd061e1f60",
-      "b17e8efe-33b9-4452-a39b-f1138fbb260b"
+      "a47707f6-2c59-4ffa-aad1-57bd061e1f60"
     ],
     "uuid_x86": [
       "049f8e52-9c0d-421b-84bc-04f28a675272"
@@ -36411,10 +36410,10 @@
     "slug": "kb5120998-windows-11-24h2-25h2-update",
     "url": "https://support.microsoft.com/help/5120998",
     "uuid_arm64": [
+      "46642f89-b557-4ab9-a10a-24660c6ab18a",
       "aa6b4cd2-3a80-44c0-ab40-9874d3a5a907"
     ],
     "uuid_x64": [
-      "0e809224-1179-4276-8769-afb7cdad3eb3",
       "9cde511a-bed1-4ca3-be64-eb6ba6d73a29"
     ]
   },
@@ -38354,13 +38353,11 @@
     "slug": "september-8-2026-kb5126052-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version",
     "url": "https://support.microsoft.com/help/5126052",
     "uuid_arm64": [
-      "0456077b-814c-4cc5-a171-5405af28335c",
       "3bffb023-6b74-4f07-9144-125d4a835224",
       "7cbb0afd-fa3b-43ca-bca3-494cda4baebb",
       "d1431088-e9e7-45c7-8b67-f0bfd0b2f527"
     ],
     "uuid_x64": [
-      "2bcb5934-1515-44d3-898f-fcfe55ce3824",
       "35ad7ed1-5e7a-4c6f-9985-3d6855e1d0cf",
       "d7afc73d-c48b-4e9a-8811-080241c5b8bc",
       "f3bfe0d5-fae9-4257-89b5-0062ddceac06"
@@ -38606,7 +38603,6 @@
     "slug": "kb5122874-windows-10-1607-ssu",
     "url": "https://support.microsoft.com/help/5122874",
     "uuid_x64": [
-      "7a313f52-419b-41ec-a032-6bece9b415d8",
       "f783cf56-4c85-470a-99db-1a565ead2304"
     ],
     "uuid_x86": [
@@ -39019,8 +39015,7 @@
     "slug": "kb5099542-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-july-14-2026",
     "url": "https://support.microsoft.com/help/5099542",
     "uuid_x64": [
-      "27f8c7c1-52c2-4395-bf75-0adfca3d854c",
-      "55062eed-b099-4162-8912-2ec8fffc0a8c"
+      "27f8c7c1-52c2-4395-bf75-0adfca3d854c"
     ],
     "uuid_x86": [
       "936aecc1-38f6-4068-a8ee-783dacf8959a"
@@ -39041,8 +39036,7 @@
     "slug": "kb5094141-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-june-9-2026-0fbc1ccd-8a30-46b5-9202-d3dd1b112526",
     "url": "https://support.microsoft.com/help/5094141",
     "uuid_x64": [
-      "a5501aa9-aad8-4dc4-922b-23b02e4fe0bf",
-      "c095b8d9-f249-47ed-bbda-72d3ef0f0d5c"
+      "a5501aa9-aad8-4dc4-922b-23b02e4fe0bf"
     ],
     "uuid_x86": [
       "93b8e724-d170-4dd1-858f-81fbbf4846c6"
@@ -39093,7 +39087,7 @@
     "slug": "kb5082089-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-april-14-2026-0b8e5a40-7904-4462-9790-68599077e583",
     "url": "https://support.microsoft.com/help/5082089",
     "uuid_x64": [
-      "af9f9fe0-6990-416e-8bf5-fe71f7c8d202"
+      "0158fc31-9969-4b98-abee-140001b85e6b"
     ],
     "uuid_x86": [
       "f21e6e10-920a-43b6-9a2a-79c80c3ee4fc"
@@ -39159,8 +39153,7 @@
     "slug": "kb5075902-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-february-10-2026-55aac2aa-95c3-43d7-9e1e-e9be5c28dd5c",
     "url": "https://support.microsoft.com/help/5075902",
     "uuid_x64": [
-      "064da798-e482-4953-820d-c824e8b6f93e",
-      "a03b4ebb-74d5-4f2b-beee-62f685b94c8b"
+      "064da798-e482-4953-820d-c824e8b6f93e"
     ],
     "uuid_x86": [
       "dd4c6ddd-cd3b-40e8-bfae-b93994ef7ebd"
@@ -57331,7 +57324,6 @@
     "slug": "kb5005260-servicing-stack-update-for-windows-10-version-2004-20h2-and-21h1-august-10-2021-ec4c5daa-2cec-4b06-be93-037f150fe3ba",
     "url": "https://support.microsoft.com/help/5005260",
     "uuid_arm64": [
-      "2058577f-59d5-4ee7-8e97-6f5d2e4eb838",
       "f07d7cab-4e02-4d23-af2b-06ae6a6eb540"
     ],
     "uuid_x64": [
@@ -57731,10 +57723,10 @@
     "slug": "servicing-stack-update-for-windows-10-version-2004-and-20h2-january-12-2021-c8a86bf7-6d49-b7fe-4369-44b1429b33cf",
     "url": "https://support.microsoft.com/help/4598481",
     "uuid_arm64": [
-      "c9c0ef8b-c6ba-4641-9d68-a4b84419ebe4",
       "cde129e3-71d4-47f8-845f-50eb556e056a"
     ],
     "uuid_x64": [
+      "21d537db-933e-4f33-a50a-19fab7dd624c",
       "63805296-e2c1-4ccc-ab70-1b5e1e487cbf"
     ],
     "uuid_x86": [
@@ -59810,8 +59802,7 @@
       "c3ec2e6a-e806-459c-a277-e6a46b7f125d"
     ],
     "uuid_x64": [
-      "970f2eb9-a396-42be-9252-3b50f9d7c174",
-      "a5631487-d6ea-4989-aa1b-72c2cdfb9780"
+      "970f2eb9-a396-42be-9252-3b50f9d7c174"
     ],
     "uuid_x86": [
       "20314e1f-9ed1-458d-815d-a873cfa0b875",
@@ -61239,11 +61230,11 @@
     "slug": "servicing-stack-update-for-windows-10-version-1903-and-1909-october-13-2020-f006dd0b-2d56-90f2-3a31-d0ee7b59dc27",
     "url": "https://support.microsoft.com/help/4577670",
     "uuid_arm64": [
-      "cf13c08c-6fd4-4f37-8fbe-9ac4ec7b8d6a",
       "f543be31-8dd3-4bd1-ba24-ad5c5b2f8824"
     ],
     "uuid_x64": [
-      "3d95c338-2392-4700-9f1e-3042198b41d2"
+      "3d95c338-2392-4700-9f1e-3042198b41d2",
+      "3dc6679d-308d-4eca-88f7-a9b93c1e297f"
     ],
     "uuid_x86": [
       "7ec30df6-d084-48e4-9bae-681f9c713afd",
@@ -61508,8 +61499,7 @@
       "f5f99fee-3872-4597-a62e-552c58479aae"
     ],
     "uuid_x64": [
-      "a6eb569f-6dc0-4753-a9af-094eef0a8904",
-      "d26a5563-e55c-4885-809c-1a729ab17e71"
+      "a6eb569f-6dc0-4753-a9af-094eef0a8904"
     ],
     "uuid_x86": [
       "0f7b833c-c87e-47b0-8d74-4cc80d08af8d",
@@ -61829,7 +61819,6 @@
       "ec3ac391-53b3-4991-8d34-3145d2f76d92"
     ],
     "uuid_x64": [
-      "245a4e34-3286-4386-a9e6-4b30771451cc",
       "762fe85d-e528-4bc4-95fb-799b7c60f427"
     ],
     "uuid_x86": [
@@ -84452,7 +84441,9 @@
     "slug": "ms10-033-description-of-the-security-update-for-asycfilt-dll-com-component-june-8-2010-ac9ad4b2-4289-33d3-5796-fbfaab0a274f",
     "url": "https://support.microsoft.com/help/979482",
     "uuid_ia64": [
-      "30b9cea6-6c37-4be0-b36b-467e893838f4"
+      "30b9cea6-6c37-4be0-b36b-467e893838f4",
+      "8156143d-818f-49e5-8e6b-b5951afa8bea",
+      "d532d837-bb1c-4754-8a62-1d800c43ad62"
     ]
   },
   "980218": {
@@ -85000,8 +84991,7 @@
       "c875469f-7dc4-4841-8b9a-a4c28be4f06d"
     ],
     "uuid_ia64": [
-      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9",
-      "9267dc0d-a85c-458f-866a-98e5bdd53bdd"
+      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9"
     ],
     "uuid_x64": [
       "ee106fca-ca29-4a90-976d-4efb22c5efe8"
@@ -85013,7 +85003,6 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/958644",
     "uuid_ia64": [
-      "0b8bea98-be70-41f8-9861-e924dd7d0071",
       "1e806ffe-574e-4ea5-b274-e22d63a5fbef"
     ],
     "uuid_x64": [
@@ -85074,7 +85063,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/927978",
     "uuid_any": [
-      "3dc8aa5a-f09e-4c2b-9b7d-589561dac2ec"
+      "95a13763-d07b-4bd1-9a31-b38435ce259d"
     ]
   },
   "911280": {
