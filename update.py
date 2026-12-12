@@ -366,6 +366,36 @@ def archive_resolve(session, kb_id):
         print(f"::warning::archive {kb_id}: {e}")
         return None
 
+MSRC_FILE = "msrc.json"
+MSRC_API = "https://api.msrc.microsoft.com/cvrf/v3.0"
+
+def msrc_discover(session):
+    # every Patch Tuesday CVRF lists the KBs that fix its CVEs; refetch a month only when it was revised
+    state = load_json(MSRC_FILE, {})
+    try:
+        r = session.get(f"{MSRC_API}/updates", headers={"Accept": "application/json"}, timeout=60)
+        r.raise_for_status()
+        months = [m for m in r.json()["value"] if m["ID"][:4] >= "2016" and "Mariner" not in (m["DocumentTitle"] or "")]
+    except (RequestException, ValueError, KeyError) as e:
+        print(f"::warning::msrc index: {e}")
+        return {kb for m in state.values() for kb in m["kbs"]}
+    # newest months first, as they change the most
+    for m in sorted(months, key=lambda m: m["InitialReleaseDate"], reverse=True):
+        if state.get(m["ID"], {}).get("rev") == m["CurrentReleaseDate"]:
+            continue
+        if time.time() > DEADLINE:
+            break
+        try:
+            r = session.get(m["CvrfUrl"], headers={"Accept": "application/json"}, timeout=600)
+            r.raise_for_status()
+            found = set(re.findall(r"KB(\d{6,7})", r.text)) | set(re.findall(r'"Description":\{"Value":"(\d{6,7})"', r.text))
+        except RequestException as e:
+            print(f"::warning::msrc {m['ID']}: {e}")
+            continue
+        state[m["ID"]] = {"rev": m["CurrentReleaseDate"], "kbs": sorted(k for k in found if int(k) >= 500000)}
+        save_json(MSRC_FILE, state)
+    return {kb for m in state.values() for kb in m["kbs"]}
+
 def kb_sort_key(item):
     # newest KBs have the largest numbers, so they are fetched first
     return -int(item[0]) if item[0].isdigit() else 0
@@ -541,6 +571,8 @@ if __name__ == "__main__":
     # KBs seen earlier that never resolved are retried even if their page is unchanged
     for kb_id, source in load_json(PENDING_FILE, {}).items():
         kbs.setdefault(kb_id, source)
+    for kb_id in msrc_discover(s):
+        kbs.setdefault(kb_id, "msrc")
     for kb_id in catalog_discover(s):
         kbs.setdefault(kb_id, "catalog")
     try:
@@ -550,5 +582,5 @@ if __name__ == "__main__":
             backfill(s)
     finally:
         done = load_json('data.json', {})
-        save_json(PENDING_FILE, {k: v for k, v in kbs.items() if k not in done and v != "catalog"})
+        save_json(PENDING_FILE, {k: v for k, v in kbs.items() if k not in done and v not in ("catalog", "msrc")})
         write_stats()
