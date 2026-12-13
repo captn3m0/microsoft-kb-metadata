@@ -88551,5 +88551,575 @@
     "uuid": "0b35e42e-e43d-461a-9d69-36f8b65a7fac",
     "slug": "december-13-2022-security-only-update-for-net-framework-4-8-for-windows-7-sp1-and-windows-server-2008-r2-sp1-kb5020903-0b35e42e-e43d-461a-9d69-36f8b65a7fac",
     "url": "https://support.microsoft.com/help/5020903"
+  },
+  "5120716": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "august-11-2026-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-kb5120716",
+    "url": "https://support.microsoft.com/help/5120716"
+  },
+  "5120706": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "august-11-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb512070",
+    "url": "https://support.microsoft.com/help/5120706"
+  },
+  "5120704": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "august-11-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5120704",
+    "url": "https://support.microsoft.com/help/5120704"
+  },
+  "5120700": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "august-11-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-serve-1",
+    "url": "https://support.microsoft.com/help/5120700"
+  },
+  "5120699": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "august-11-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-serve",
+    "url": "https://support.microsoft.com/help/5120699"
+  },
+  "5120695": {
+    "date": "2026-08-11",
+    "uuid": null,
+    "slug": "august-11-2026-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-r2-kb512069",
+    "url": "https://support.microsoft.com/help/5120695"
+  },
+  "5087063": {
+    "date": "2026-05-12",
+    "uuid": null,
+    "slug": "may-12-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2-1",
+    "url": "https://support.microsoft.com/help/5087063"
+  },
+  "5082406": {
+    "date": "2026-04-14",
+    "uuid": null,
+    "slug": "april-14-2026-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-r2-kb5082406",
+    "url": "https://support.microsoft.com/help/5082406"
+  },
+  "5082404": {
+    "date": "2026-04-14",
+    "uuid": null,
+    "slug": "april-14-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5082404",
+    "url": "https://support.microsoft.com/help/5082404"
+  },
+  "5082403": {
+    "date": "2026-04-14",
+    "uuid": null,
+    "slug": "april-14-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5082403",
+    "url": "https://support.microsoft.com/help/5082403"
+  },
+  "5082402": {
+    "date": "2026-04-14",
+    "uuid": null,
+    "slug": "april-14-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-1",
+    "url": "https://support.microsoft.com/help/5082402"
+  },
+  "5082400": {
+    "date": "2026-04-14",
+    "uuid": null,
+    "slug": "april-14-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server",
+    "url": "https://support.microsoft.com/help/5082400"
+  },
+  "5074353": {
+    "date": "2025-12-09",
+    "uuid": null,
+    "slug": "kb5074353-security-update-for-windows-powershell-os-build-20348-4467",
+    "url": "https://support.microsoft.com/help/5074353"
+  },
+  "5074204": {
+    "date": "2025-12-09",
+    "uuid": null,
+    "slug": "kb5074204-security-update-for-windows-powershell-os-builds-26100-7392-and-26200-7392",
+    "url": "https://support.microsoft.com/help/5074204"
+  },
+  "5066151": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-3-5-1-for-windows-server-2012-r2-kb506",
+    "url": "https://support.microsoft.com/help/5066151"
+  },
+  "5066150": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-3-5-1-for-windows-server-2008-r2-sp1-k",
+    "url": "https://support.microsoft.com/help/5066150"
+  },
+  "5066149": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-2-0-for-windows-server-2008-sp2-kb5066",
+    "url": "https://support.microsoft.com/help/5066149"
+  },
+  "5066148": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-kb5066148",
+    "url": "https://support.microsoft.com/help/5066148"
+  },
+  "5066146": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-serv-2",
+    "url": "https://support.microsoft.com/help/5066146"
+  },
+  "5066145": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-serv-1",
+    "url": "https://support.microsoft.com/help/5066145"
+  },
+  "5066144": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-serv",
+    "url": "https://support.microsoft.com/help/5066144"
+  },
+  "5066141": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2008-r2-sp1-kb5",
+    "url": "https://support.microsoft.com/help/5066141"
+  },
+  "5066140": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb50661",
+    "url": "https://support.microsoft.com/help/5066140"
+  },
+  "5066138": {
+    "date": "2025-10-14",
+    "uuid": null,
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5066138",
+    "url": "https://support.microsoft.com/help/5066138"
+  },
+  "5046254": {
+    "date": "2024-10-08",
+    "uuid": null,
+    "slug": "kb5046254-vulnerability-when-using-a-third-party-input-method-editor-at-the-microsoft-windows-sign-i",
+    "url": "https://support.microsoft.com/help/5046254"
+  },
+  "5041080": {
+    "date": "2024-07-09",
+    "uuid": null,
+    "slug": "net-6-0-update-july-9-2024-kb5041080",
+    "url": "https://support.microsoft.com/help/5041080"
+  },
+  "5040268": {
+    "date": "2024-07-09",
+    "uuid": null,
+    "slug": "kb5040268-how-to-manage-the-access-request-packets-attack-vulnerability-associated-with-cve-2024-359",
+    "url": "https://support.microsoft.com/help/5040268"
+  },
+  "5039814": {
+    "date": "2024-06-01",
+    "uuid": null,
+    "slug": "azure-file-sync-agent-v17-3-release-june-2024-security-only-update",
+    "url": "https://support.microsoft.com/help/5039814"
+  },
+  "5035121": {
+    "date": "2024-02-13",
+    "uuid": null,
+    "slug": "net-8-0-update-february-13-2024-kb5035121",
+    "url": "https://support.microsoft.com/help/5035121"
+  },
+  "5035120": {
+    "date": "2024-02-13",
+    "uuid": null,
+    "slug": "net-7-0-update-february-13-2024-kb5035120",
+    "url": "https://support.microsoft.com/help/5035120"
+  },
+  "5035119": {
+    "date": "2024-02-13",
+    "uuid": null,
+    "slug": "net-6-0-update-february-13-2024-kb5035119",
+    "url": "https://support.microsoft.com/help/5035119"
+  },
+  "5032884": {
+    "date": "2023-11-14",
+    "uuid": null,
+    "slug": "net-7-0-update-november-14-2023-kb5032884",
+    "url": "https://support.microsoft.com/help/5032884"
+  },
+  "5032883": {
+    "date": "2023-11-14",
+    "uuid": null,
+    "slug": "net-6-0-update-november-14-2023-kb5032883",
+    "url": "https://support.microsoft.com/help/5032883"
+  },
+  "5029689": {
+    "date": "2023-08-08",
+    "uuid": null,
+    "slug": "net-7-0-update-august-8-2023-kb5029689",
+    "url": "https://support.microsoft.com/help/5029689"
+  },
+  "5029688": {
+    "date": "2023-08-08",
+    "uuid": null,
+    "slug": "net-6-0-update-august-8-2023-kb5029688",
+    "url": "https://support.microsoft.com/help/5029688"
+  },
+  "5028706": {
+    "date": "2023-07-11",
+    "uuid": null,
+    "slug": "net-7-0-update-july-11-2023-kb5028706",
+    "url": "https://support.microsoft.com/help/5028706"
+  },
+  "5028705": {
+    "date": "2023-07-11",
+    "uuid": null,
+    "slug": "net-6-0-update-july-11-2023-kb5028705",
+    "url": "https://support.microsoft.com/help/5028705"
+  },
+  "5027798": {
+    "date": "2023-06-13",
+    "uuid": null,
+    "slug": "net-7-0-update-june-13-2023-kb5027798",
+    "url": "https://support.microsoft.com/help/5027798"
+  },
+  "5027797": {
+    "date": "2023-06-13",
+    "uuid": null,
+    "slug": "net-6-0-update-june-13-2023-kb5027797",
+    "url": "https://support.microsoft.com/help/5027797"
+  },
+  "5025916": {
+    "date": "2023-04-11",
+    "uuid": null,
+    "slug": "net-7-0-update-april-11-2023-kb5025916",
+    "url": "https://support.microsoft.com/help/5025916"
+  },
+  "5025915": {
+    "date": "2023-04-11",
+    "uuid": null,
+    "slug": "net-6-0-update-april-11-2023-kb5025915",
+    "url": "https://support.microsoft.com/help/5025915"
+  },
+  "5023884": {
+    "date": "2023-01-01",
+    "uuid": null,
+    "slug": "kb5023884-description-of-the-security-update-for-power-bi-report-server-january-2023",
+    "url": "https://support.microsoft.com/help/5023884"
+  },
+  "5023288": {
+    "date": "2023-02-14",
+    "uuid": null,
+    "slug": "net-6-0-update-february-14-2023-kb5023288",
+    "url": "https://support.microsoft.com/help/5023288"
+  },
+  "5023286": {
+    "date": "2023-02-14",
+    "uuid": null,
+    "slug": "net-7-0-update-february-14-2023-kb5023286",
+    "url": "https://support.microsoft.com/help/5023286"
+  },
+  "5023058": {
+    "date": "2024-06-01",
+    "uuid": null,
+    "slug": "azure-file-sync-agent-v18-1-release-june-2024-security-only-update",
+    "url": "https://support.microsoft.com/help/5023058"
+  },
+  "5022546": {
+    "date": "2023-01-10",
+    "uuid": null,
+    "slug": "net-6-0-update-january-10-2023-kb5022546",
+    "url": "https://support.microsoft.com/help/5022546"
+  },
+  "5021955": {
+    "date": "2022-12-13",
+    "uuid": null,
+    "slug": "net-7-0-update-december-13-2022-kb5021955",
+    "url": "https://support.microsoft.com/help/5021955"
+  },
+  "5021954": {
+    "date": "2022-12-13",
+    "uuid": null,
+    "slug": "net-6-0-update-december-13-2022-kb5021954",
+    "url": "https://support.microsoft.com/help/5021954"
+  },
+  "5021953": {
+    "date": "2022-12-13",
+    "uuid": null,
+    "slug": "net-core-3-1-update-december-13-2022-kb5021953",
+    "url": "https://support.microsoft.com/help/5021953"
+  },
+  "5020902": {
+    "date": "2022-12-13",
+    "uuid": "cdb039bd-61c2-40d3-96c9-7caa920243f3",
+    "slug": "december-13-2022-security-only-update-for-net-framework-4-8-for-windows-server-2012-r2-kb5020902-cdb039bd-61c2-40d3-96c9-7caa920243f3",
+    "url": "https://support.microsoft.com/help/5020902"
+  },
+  "5020901": {
+    "date": "2022-12-13",
+    "uuid": "d0cd4a5c-8620-4bad-aad8-da7f085011e1",
+    "slug": "december-13-2022-security-only-update-for-net-framework-4-8-for-windows-server-2012-kb5020901-d0cd4a5c-8620-4bad-aad8-da7f085011e1",
+    "url": "https://support.microsoft.com/help/5020901"
+  },
+  "5020880": {
+    "date": "2022-12-13",
+    "uuid": null,
+    "slug": "december-13-2022-kb5020880-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version",
+    "url": "https://support.microsoft.com/help/5020880"
+  },
+  "5020805": {
+    "date": "2022-11-08",
+    "uuid": null,
+    "slug": "kb5020805-how-to-manage-kerberos-protocol-changes-related-to-cve-2022-37967",
+    "url": "https://support.microsoft.com/help/5020805"
+  },
+  "5020622": {
+    "date": "2022-11-08",
+    "uuid": null,
+    "slug": "november-8-2022-kb5020622-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-2",
+    "url": "https://support.microsoft.com/help/5020622"
+  },
+  "5019351": {
+    "date": "2022-10-11",
+    "uuid": null,
+    "slug": "net-6-0-update-october-11-2022-kb5019351",
+    "url": "https://support.microsoft.com/help/5019351"
+  },
+  "5019349": {
+    "date": "2022-10-11",
+    "uuid": null,
+    "slug": "net-core-3-1-update-october-11-2022-kb5019349",
+    "url": "https://support.microsoft.com/help/5019349"
+  },
+  "5019080": {
+    "date": "2022-11-08",
+    "uuid": null,
+    "slug": "november-8-2022-hotpatch-kb5019080-os-build-20348-1251",
+    "url": "https://support.microsoft.com/help/5019080"
+  },
+  "5017915": {
+    "date": "2022-09-13",
+    "uuid": null,
+    "slug": "net-6-0-update-september-13-2022-kb5017915",
+    "url": "https://support.microsoft.com/help/5017915"
+  },
+  "5017903": {
+    "date": "2022-09-13",
+    "uuid": null,
+    "slug": "net-core-3-1-update-september-13-2022-kb5017903",
+    "url": "https://support.microsoft.com/help/5017903"
+  },
+  "5017392": {
+    "date": "2022-09-13",
+    "uuid": null,
+    "slug": "september-13-2022-hotpatch-kb5017392-os-build-20348-916",
+    "url": "https://support.microsoft.com/help/5017392"
+  },
+  "5016990": {
+    "date": "2022-08-09",
+    "uuid": null,
+    "slug": "net-6-0-update-august-9-2022-kb5016990",
+    "url": "https://support.microsoft.com/help/5016990"
+  },
+  "5016987": {
+    "date": "2022-08-09",
+    "uuid": null,
+    "slug": "net-core-3-1-update-august-9-2022-kb5016987",
+    "url": "https://support.microsoft.com/help/5016987"
+  },
+  "5015429": {
+    "date": "2022-06-14",
+    "uuid": null,
+    "slug": "net-6-0-update-june-14-2022-kb5015429",
+    "url": "https://support.microsoft.com/help/5015429"
+  },
+  "5015424": {
+    "date": "2022-06-14",
+    "uuid": null,
+    "slug": "net-core-3-1-update-june-14-2022-kb5015424",
+    "url": "https://support.microsoft.com/help/5015424"
+  },
+  "5014677": {
+    "date": "2022-06-14",
+    "uuid": null,
+    "slug": "june-14-2022-hotpatch-kb5014677-os-build-20348-770",
+    "url": "https://support.microsoft.com/help/5014677"
+  },
+  "5014330": {
+    "date": "2022-05-10",
+    "uuid": null,
+    "slug": "net-6-0-update-may-10-2022-kb5014330",
+    "url": "https://support.microsoft.com/help/5014330"
+  },
+  "5014329": {
+    "date": "2022-05-10",
+    "uuid": null,
+    "slug": "net-5-0-update-may-10-2022-kb5014329",
+    "url": "https://support.microsoft.com/help/5014329"
+  },
+  "5014326": {
+    "date": "2022-05-10",
+    "uuid": null,
+    "slug": "net-core-3-1-update-may-10-2022-kb5014326",
+    "url": "https://support.microsoft.com/help/5014326"
+  },
+  "5013872": {
+    "date": "2022-05-10",
+    "uuid": "1f2f28a4-ce37-4501-aae5-0cf37eb0c15b",
+    "slug": "may-10-2022-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-8-1-rt-8-1-and-windows-server-2012-r2-kb5013872-1f2f28a4-ce37-4501-aae5-0cf37eb0c15b",
+    "url": "https://support.microsoft.com/help/5013872"
+  },
+  "5013871": {
+    "date": "2022-05-10",
+    "uuid": "b0b9544a-84a9-4ee4-8dab-5ff10e2b2da6",
+    "slug": "may-10-2022-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-kb5013871-b0b9544a-84a9-4ee4-8dab-5ff10e2b2da6",
+    "url": "https://support.microsoft.com/help/5013871"
+  },
+  "5012686": {
+    "date": "2022-04-12",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-skype-for-business-server-april-12-2022-kb5012686",
+    "url": "https://support.microsoft.com/help/5012686"
+  },
+  "5011580": {
+    "date": "2022-03-08",
+    "uuid": null,
+    "slug": "march-8-2022-hotpatch-kb5011580-os-build-20348-587",
+    "url": "https://support.microsoft.com/help/5011580"
+  },
+  "5010657": {
+    "date": "2022-02-01",
+    "uuid": null,
+    "slug": "kb5010657-february-2022",
+    "url": "https://support.microsoft.com/help/5010657"
+  },
+  "5010456": {
+    "date": "2022-02-08",
+    "uuid": null,
+    "slug": "february-8-2022-hotpatch-kb5010456-os-build-20348-525",
+    "url": "https://support.microsoft.com/help/5010456"
+  },
+  "5009763": {
+    "date": "2021-12-14",
+    "uuid": null,
+    "slug": "kb5009763-efs-security-hardening-changes-in-cve-2021-43217",
+    "url": "https://support.microsoft.com/help/5009763"
+  },
+  "5005010": {
+    "date": "2021-07-06",
+    "uuid": null,
+    "slug": "kb5005010-restricting-installation-of-new-printer-drivers-after-applying-the-july-6-2021-updates",
+    "url": "https://support.microsoft.com/help/5005010"
+  },
+  "5002984": {
+    "date": "2021-05-11",
+    "uuid": null,
+    "slug": "kb5002984-configuring-jet-red-database-engine-and-access-connectivity-engine-to-block-access-to-remo",
+    "url": "https://support.microsoft.com/help/5002984"
+  },
+  "5002362": {
+    "date": "2013-03-14",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-march-14-2023-kb5002362",
+    "url": "https://support.microsoft.com/help/5002362"
+  },
+  "5002313": {
+    "date": "2013-02-14",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-february-14-2023-kb5002313",
+    "url": "https://support.microsoft.com/help/5002313"
+  },
+  "5002261": {
+    "date": "2013-11-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-november-8-2022-kb5002261",
+    "url": "https://support.microsoft.com/help/5002261"
+  },
+  "5002169": {
+    "date": "2013-04-12",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-april-12-2022-kb5002169",
+    "url": "https://support.microsoft.com/help/5002169"
+  },
+  "5002149": {
+    "date": "2013-02-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-february-8-2022-kb5002149",
+    "url": "https://support.microsoft.com/help/5002149"
+  },
+  "5002122": {
+    "date": "2013-01-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-january-11-2022-kb5002122",
+    "url": "https://support.microsoft.com/help/5002122"
+  },
+  "5002103": {
+    "date": "2013-12-14",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-december-14-2021-kb5002103",
+    "url": "https://support.microsoft.com/help/5002103"
+  },
+  "5002065": {
+    "date": "2013-11-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-november-9-2021-kb5002065",
+    "url": "https://support.microsoft.com/help/5002065"
+  },
+  "5002036": {
+    "date": "2013-10-12",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-october-12-2021-kb5002036",
+    "url": "https://support.microsoft.com/help/5002036"
+  },
+  "5002009": {
+    "date": "2013-09-14",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-september-14-2021-kb5002009",
+    "url": "https://support.microsoft.com/help/5002009"
+  },
+  "5001986": {
+    "date": "2013-07-13",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-july-13-2021-kb5001986",
+    "url": "https://support.microsoft.com/help/5001986"
+  },
+  "5001956": {
+    "date": "2013-06-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-june-8-2021-kb5001956",
+    "url": "https://support.microsoft.com/help/5001956"
+  },
+  "5001928": {
+    "date": "2013-05-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-may-11-2021-kb5001928",
+    "url": "https://support.microsoft.com/help/5001928"
+  },
+  "4602915": {
+    "date": "2021-02-09",
+    "uuid": null,
+    "slug": "xss-attack-in-links-and-notes-feature-in-microsoft-dynamics-nav-kb4602915",
+    "url": "https://support.microsoft.com/help/4602915"
+  },
+  "4601269": {
+    "date": "2021-02-09",
+    "uuid": null,
+    "slug": "update-for-event-log-channel-in-system-center-operations-manager-2019-kb4601269",
+    "url": "https://support.microsoft.com/help/4601269"
+  },
+  "4551259": {
+    "date": "2015-03-10",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-microsoft-dynamics-nav-2015-march-10-2020",
+    "url": "https://support.microsoft.com/help/4551259"
+  },
+  "4537765": {
+    "date": "2020-02-11",
+    "uuid": null,
+    "slug": "february-11-2020-kb4537765-os-build-15063-2284",
+    "url": "https://support.microsoft.com/help/4537765"
+  },
+  "4535680": {
+    "date": "2021-01-12",
+    "uuid": null,
+    "slug": "kb4535680-security-update-for-secure-boot-dbx-january-12-2021",
+    "url": "https://support.microsoft.com/help/4535680"
   }
 }
