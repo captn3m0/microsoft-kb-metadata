@@ -89241,5 +89241,47 @@
     "uuid": "d2b664c1-5622-4d07-bb92-9543f95ec4de",
     "slug": "description-of-the-security-update-for-power-bi-report-server-october-2020-march-9-2021-kb5001285-d2b664c1-5622-4d07-bb92-9543f95ec4de",
     "url": "https://support.microsoft.com/help/5001285"
+  },
+  "5016316": {
+    "date": "2022-08-09",
+    "uuid": "605ea7a4-d916-4f61-8d37-8934fd93ca4b",
+    "slug": "description-of-the-security-update-for-the-remote-code-execution-vulnerability-in-microsoft-visual-studio-2015-update-3-august-9-2022-kb5016316-605ea7a4-d916-4f61-8d37-8934fd93ca4b",
+    "url": "https://support.microsoft.com/help/5016316"
+  },
+  "5016315": {
+    "date": "2022-08-09",
+    "uuid": "ed838b43-88b6-41b0-b048-f6f47e8e5c00",
+    "slug": "description-of-the-security-update-for-the-remote-code-execution-vulnerability-in-microsoft-visual-studio-2013-update-5-august-9-2022-kb5016315-ed838b43-88b6-41b0-b048-f6f47e8e5c00",
+    "url": "https://support.microsoft.com/help/5016315"
+  },
+  "5016314": {
+    "date": "2022-08-09",
+    "uuid": "76c357ee-8f34-4385-a407-cb3e4607942a",
+    "slug": "description-of-the-security-update-for-the-remote-code-execution-vulnerability-in-microsoft-visual-studio-2012-update-5-august-9-2022-kb5016314-76c357ee-8f34-4385-a407-cb3e4607942a",
+    "url": "https://support.microsoft.com/help/5016314"
+  },
+  "5016268": {
+    "date": "2022-11-08",
+    "uuid": "a0a81cf6-4887-4151-8f26-412da5274b00",
+    "slug": "november-8-2022-security-and-quality-rollup-for-net-framework-3-5-for-windows-8-1-rt-8-1-and-windows-server-2012-r2-kb5016268-a0a81cf6-4887-4151-8f26-412da5274b00",
+    "url": "https://support.microsoft.com/help/5016268"
+  },
+  "5013870": {
+    "date": "2022-05-10",
+    "uuid": "0d6a400d-e829-45f3-b666-88dfe647766a",
+    "slug": "may-10-2022-security-and-quality-rollup-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-7-sp1-and-windows-server-2008-r2-sp1-kb5013870-0d6a400d-e829-45f3-b666-88dfe647766a",
+    "url": "https://support.microsoft.com/help/5013870"
+  },
+  "5001284": {
+    "date": "2021-03-09",
+    "uuid": null,
+    "slug": "5001284",
+    "url": "https://support.microsoft.com/help/5001284"
+  },
+  "4576950": {
+    "date": "2020-09-08",
+    "uuid": "a66b01d9-ae11-0a95-6375-ed86ab8c5269",
+    "slug": "description-of-the-security-update-for-the-elevation-of-privilege-vulnerability-in-microsoft-visual-studio-2015-update-3-september-8-2020-a66b01d9-ae11-0a95-6375-ed86ab8c5269",
+    "url": "https://support.microsoft.com/help/4576950"
   }
 }
