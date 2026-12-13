@@ -11519,8 +11519,8 @@
     "url": "https://support.microsoft.com/help/5019758",
     "uuid_any": [
       "0b574ac1-21fe-47fc-ad43-fbbba90e6833",
+      "0fa25141-1e48-4990-b537-c84d269cb4e2",
       "41f54fca-884d-4e86-9509-341106689a34",
-      "4741cd4e-9e08-4879-a56b-b70263aeb8a9",
       "755e1d90-a77d-4609-8b8e-139198367bac"
     ]
   },
@@ -19292,8 +19292,7 @@
       "85e7379e-80f7-4259-9986-6bdbc48e5f4f"
     ],
     "uuid_x64": [
-      "88b49b93-5dd4-40a1-9ee6-f6423e271903",
-      "c2625bb5-0968-42dd-9510-36e0ba6763ed"
+      "88b49b93-5dd4-40a1-9ee6-f6423e271903"
     ]
   },
   "3138327": {
@@ -21756,8 +21755,7 @@
     "slug": "ms12-072-vulnerabilities-in-windows-shell-could-allow-remote-code-execution-november-13-2012-22bc1276-1c12-f19e-7271-4b8fed192454",
     "url": "https://support.microsoft.com/help/2727528",
     "uuid_any": [
-      "086a5afb-72d8-40e6-8685-94f37a73914c",
-      "1eb507be-2040-4eeb-803d-abc55700b715"
+      "086a5afb-72d8-40e6-8685-94f37a73914c"
     ]
   },
   "2733829": {
@@ -22063,7 +22061,8 @@
     "slug": "ms13-027-vulnerabilities-in-kernel-mode-drivers-could-allow-elevation-of-privilege-march-12-2013-2e746e79-4451-7686-5f79-365dcffeb1bf",
     "url": "https://support.microsoft.com/help/2807986",
     "uuid_any": [
-      "bec67f2f-7a02-489d-814c-08f385be0e62"
+      "bec67f2f-7a02-489d-814c-08f385be0e62",
+      "fd51679a-fe56-4ca0-a4ac-cabf2d3f44be"
     ]
   },
   "2817183": {
@@ -24685,7 +24684,8 @@
     "slug": "ms12-043-description-of-the-security-update-for-xml-core-services-4-0-july-10-2012-9a26f9cd-be7a-37cd-5b24-bfd7dca4c092",
     "url": "https://support.microsoft.com/help/2721691",
     "uuid_any": [
-      "28afb215-0cd3-471a-8b2d-03dc50474c04"
+      "28afb215-0cd3-471a-8b2d-03dc50474c04",
+      "759f0039-ef07-4c2d-bf6f-daf5e084ddf8"
     ],
     "uuid_ia64": [
       "8786e1f0-a18f-40a4-ad52-920ca9d4ba4a"
@@ -25971,6 +25971,7 @@
     "slug": "ms10-083-description-of-the-security-update-for-windows-shell-october-12-2010-7d9e84e5-cae5-45f1-409b-8f8004687e81",
     "url": "https://support.microsoft.com/help/979688",
     "uuid_ia64": [
+      "477abbba-d30e-4c82-9871-8c6348f83478",
       "9da8e0e2-1dcb-4cb5-9cbf-867e3051bb08"
     ]
   },
@@ -35132,7 +35133,7 @@
     "slug": "kb5122878-windows-10-21h2-22h2-security-update",
     "url": "https://support.microsoft.com/help/5122878",
     "uuid_arm64": [
-      "32b87c4f-f665-42a3-8947-8ad0e638b494",
+      "f7eb9000-ab44-48bb-8094-e1ca3801ff1c",
       "fa59b2dc-025c-4e44-ace0-64b9c6034640"
     ],
     "uuid_x64": [
@@ -38354,14 +38355,12 @@
     "url": "https://support.microsoft.com/help/5126052",
     "uuid_arm64": [
       "0456077b-814c-4cc5-a171-5405af28335c",
-      "3bffb023-6b74-4f07-9144-125d4a835224",
       "7cbb0afd-fa3b-43ca-bca3-494cda4baebb",
       "d1431088-e9e7-45c7-8b67-f0bfd0b2f527"
     ],
     "uuid_x64": [
       "2bcb5934-1515-44d3-898f-fcfe55ce3824",
-      "d7afc73d-c48b-4e9a-8811-080241c5b8bc",
-      "f3bfe0d5-fae9-4257-89b5-0062ddceac06"
+      "d7afc73d-c48b-4e9a-8811-080241c5b8bc"
     ]
   },
   "5126050": {
@@ -38394,7 +38393,8 @@
       "b4a946ae-bc3e-43e1-840c-46a9f2c44007"
     ],
     "uuid_x64": [
-      "7ad18eed-b66e-4c9e-8807-4bcad23c6734"
+      "7ad18eed-b66e-4c9e-8807-4bcad23c6734",
+      "ad4f5108-d264-4b29-be18-bd927788a84b"
     ]
   },
   "5126046": {
@@ -38403,6 +38403,7 @@
     "slug": "september-8-2026-kb5126046-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-21",
     "url": "https://support.microsoft.com/help/5126046",
     "uuid_any": [
+      "4e36f87e-4da1-4684-bc47-0825980acbb2",
       "cfb58fd4-97c4-4acb-8089-0c4dadb267c7"
     ],
     "uuid_arm64": [
@@ -38410,6 +38411,7 @@
       "9add15bd-ac34-4371-b9ef-98ca915439e5"
     ],
     "uuid_x64": [
+      "0fa60993-a59c-414e-b201-304f63748cc6",
       "cde5752e-f0c5-4caf-8f4d-7b95ae356b4a"
     ]
   },
@@ -38425,6 +38427,7 @@
       "f9695686-243d-44ac-96e5-fb74cd881935"
     ],
     "uuid_x64": [
+      "45ef6b5d-f503-4659-b55e-6f6b4bd79935",
       "bf240013-62db-40d2-916c-8898630563a9"
     ]
   },
@@ -44509,8 +44512,7 @@
     "slug": "january-14-2025-kb5049617-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-server-2022-fad22808-2252-4ff7-84f8-d0c23f04a867",
     "url": "https://support.microsoft.com/help/5049617",
     "uuid_x64": [
-      "89c8c968-867b-4694-9e8b-b442b852da80",
-      "f965e950-b407-4134-98e0-41136550feaf"
+      "89c8c968-867b-4694-9e8b-b442b852da80"
     ]
   },
   "5050187": {
@@ -44528,7 +44530,7 @@
     "slug": "january-14-2025-kb5049625-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-server-2022-e8295731-34a4-4712-abca-1b01134479d8",
     "url": "https://support.microsoft.com/help/5049625",
     "uuid_x64": [
-      "6fcb3d37-e34e-4868-ab3d-180f751b0bf2"
+      "fb18aede-7e22-451f-95b2-0cf9c721acd2"
     ]
   },
   "5050004": {
@@ -57329,7 +57331,6 @@
     "slug": "kb5005260-servicing-stack-update-for-windows-10-version-2004-20h2-and-21h1-august-10-2021-ec4c5daa-2cec-4b06-be93-037f150fe3ba",
     "url": "https://support.microsoft.com/help/5005260",
     "uuid_arm64": [
-      "2058577f-59d5-4ee7-8e97-6f5d2e4eb838",
       "f07d7cab-4e02-4d23-af2b-06ae6a6eb540"
     ],
     "uuid_x64": [
@@ -57729,10 +57730,10 @@
     "slug": "servicing-stack-update-for-windows-10-version-2004-and-20h2-january-12-2021-c8a86bf7-6d49-b7fe-4369-44b1429b33cf",
     "url": "https://support.microsoft.com/help/4598481",
     "uuid_arm64": [
-      "c9c0ef8b-c6ba-4641-9d68-a4b84419ebe4",
       "cde129e3-71d4-47f8-845f-50eb556e056a"
     ],
     "uuid_x64": [
+      "21d537db-933e-4f33-a50a-19fab7dd624c",
       "63805296-e2c1-4ccc-ab70-1b5e1e487cbf"
     ],
     "uuid_x86": [
@@ -59808,8 +59809,7 @@
       "c3ec2e6a-e806-459c-a277-e6a46b7f125d"
     ],
     "uuid_x64": [
-      "970f2eb9-a396-42be-9252-3b50f9d7c174",
-      "a5631487-d6ea-4989-aa1b-72c2cdfb9780"
+      "970f2eb9-a396-42be-9252-3b50f9d7c174"
     ],
     "uuid_x86": [
       "20314e1f-9ed1-458d-815d-a873cfa0b875",
@@ -61237,11 +61237,11 @@
     "slug": "servicing-stack-update-for-windows-10-version-1903-and-1909-october-13-2020-f006dd0b-2d56-90f2-3a31-d0ee7b59dc27",
     "url": "https://support.microsoft.com/help/4577670",
     "uuid_arm64": [
-      "cf13c08c-6fd4-4f37-8fbe-9ac4ec7b8d6a",
       "f543be31-8dd3-4bd1-ba24-ad5c5b2f8824"
     ],
     "uuid_x64": [
-      "3d95c338-2392-4700-9f1e-3042198b41d2"
+      "3d95c338-2392-4700-9f1e-3042198b41d2",
+      "3dc6679d-308d-4eca-88f7-a9b93c1e297f"
     ],
     "uuid_x86": [
       "7ec30df6-d084-48e4-9bae-681f9c713afd",
@@ -61506,8 +61506,7 @@
       "f5f99fee-3872-4597-a62e-552c58479aae"
     ],
     "uuid_x64": [
-      "a6eb569f-6dc0-4753-a9af-094eef0a8904",
-      "d26a5563-e55c-4885-809c-1a729ab17e71"
+      "a6eb569f-6dc0-4753-a9af-094eef0a8904"
     ],
     "uuid_x86": [
       "0f7b833c-c87e-47b0-8d74-4cc80d08af8d",
@@ -61827,7 +61826,6 @@
       "ec3ac391-53b3-4991-8d34-3145d2f76d92"
     ],
     "uuid_x64": [
-      "245a4e34-3286-4386-a9e6-4b30771451cc",
       "762fe85d-e528-4bc4-95fb-799b7c60f427"
     ],
     "uuid_x86": [
@@ -77795,7 +77793,6 @@
       "89bc1215-8f47-4c9f-b8bb-000568ca75e2",
       "8bae51e1-29b4-4ea7-a000-1e5617164ff8",
       "8bd36587-36f0-4234-87e4-c297249911db",
-      "926fb77c-1cf8-4f7f-8239-9b0a4f5f75a5",
       "aec68d11-caf4-4ea5-b3dd-198eaec7eee5",
       "b58b4776-109d-4c15-88e6-7bdea76f3f98",
       "c365a660-8e6a-4554-bca3-a856f5060abe",
@@ -77828,6 +77825,7 @@
       "e8020692-8cd7-4125-a1e5-3fb616e58209",
       "ea2e212b-298a-4edb-93b6-3cbe6030b570",
       "eb2bb2c1-ff9c-452b-b9b7-e4ba574c02d9",
+      "eb76bd82-91cb-4240-bfb3-a8a0777478a5",
       "f43aa149-154f-41b9-a154-f9482e499a9f",
       "f716b542-be91-43b1-b015-0a3ce2d9ee3e",
       "fdde99e0-d805-4c36-987b-4d90c2dc913f"
@@ -84450,7 +84448,9 @@
     "slug": "ms10-033-description-of-the-security-update-for-asycfilt-dll-com-component-june-8-2010-ac9ad4b2-4289-33d3-5796-fbfaab0a274f",
     "url": "https://support.microsoft.com/help/979482",
     "uuid_ia64": [
-      "30b9cea6-6c37-4be0-b36b-467e893838f4"
+      "30b9cea6-6c37-4be0-b36b-467e893838f4",
+      "8156143d-818f-49e5-8e6b-b5951afa8bea",
+      "d532d837-bb1c-4754-8a62-1d800c43ad62"
     ]
   },
   "980218": {
@@ -84998,8 +84998,7 @@
       "c875469f-7dc4-4841-8b9a-a4c28be4f06d"
     ],
     "uuid_ia64": [
-      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9",
-      "9267dc0d-a85c-458f-866a-98e5bdd53bdd"
+      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9"
     ],
     "uuid_x64": [
       "ee106fca-ca29-4a90-976d-4efb22c5efe8"
@@ -85011,7 +85010,6 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/958644",
     "uuid_ia64": [
-      "0b8bea98-be70-41f8-9861-e924dd7d0071",
       "1e806ffe-574e-4ea5-b274-e22d63a5fbef"
     ],
     "uuid_x64": [
@@ -85072,7 +85070,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/927978",
     "uuid_any": [
-      "3dc8aa5a-f09e-4c2b-9b7d-589561dac2ec"
+      "95a13763-d07b-4bd1-9a31-b38435ce259d"
     ]
   },
   "911280": {
@@ -86592,5 +86590,1199 @@
       "81212b30-5f54-4b3f-8131-49f1625db979",
       "a43a726b-dfc5-4389-b4cb-2c655dda20af"
     ]
+  },
+  "5143588": {
+    "date": "2026-12-10",
+    "uuid": null,
+    "slug": "kb5143588-windows-server-2025-security-update",
+    "url": "https://support.microsoft.com/help/5143588"
+  },
+  "5143587": {
+    "date": "2026-12-10",
+    "uuid": null,
+    "slug": "kb5143587-windows-11-24h2-25h2-26h2-security-update",
+    "url": "https://support.microsoft.com/help/5143587"
+  },
+  "5143439": {
+    "date": "2026-12-08",
+    "uuid": null,
+    "slug": "kb5143439-windows-server-2025-security-update",
+    "url": "https://support.microsoft.com/help/5143439"
+  },
+  "5141821": {
+    "date": "2026-12-08",
+    "uuid": null,
+    "slug": "kb5141821-windows-server-2025-standalone-cbs-hotpatch",
+    "url": "https://support.microsoft.com/help/5141821"
+  },
+  "5141820": {
+    "date": "2026-12-08",
+    "uuid": null,
+    "slug": "kb5141820-windows-11-24h2-25h2-26h2-standalone-cbs-hotpatch",
+    "url": "https://support.microsoft.com/help/5141820"
+  },
+  "5135659": {
+    "date": "2026-12-08",
+    "uuid": null,
+    "slug": "kb5135659-windows-11-24h2-25h2-26h2-security-update",
+    "url": "https://support.microsoft.com/help/5135659"
+  },
+  "5134633": {
+    "date": "2026-12-08",
+    "uuid": null,
+    "slug": "kb5134633-windows-server-2025-security-update",
+    "url": "https://support.microsoft.com/help/5134633"
+  },
+  "5132779": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "5132779",
+    "url": "https://support.microsoft.com/help/5132779"
+  },
+  "5131693": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "5131693",
+    "url": "https://support.microsoft.com/help/5131693"
+  },
+  "5131692": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "5131692",
+    "url": "https://support.microsoft.com/help/5131692"
+  },
+  "5127688": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "october-13-2026-5127688",
+    "url": "https://support.microsoft.com/help/5127688"
+  },
+  "5127686": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "october-13-2026-5127686",
+    "url": "https://support.microsoft.com/help/5127686"
+  },
+  "5127668": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "october-13-2026-5127668",
+    "url": "https://support.microsoft.com/help/5127668"
+  },
+  "5127667": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "october-13-2026-5127667",
+    "url": "https://support.microsoft.com/help/5127667"
+  },
+  "5127664": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "october-13-2026-5127664",
+    "url": "https://support.microsoft.com/help/5127664"
+  },
+  "5127660": {
+    "date": "2026-10-13",
+    "uuid": null,
+    "slug": "october-13-2026-5127660",
+    "url": "https://support.microsoft.com/help/5127660"
+  },
+  "5126051": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "september-8-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5126",
+    "url": "https://support.microsoft.com/help/5126051"
+  },
+  "5126049": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "september-8-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5126049",
+    "url": "https://support.microsoft.com/help/5126049"
+  },
+  "5126045": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "september-8-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-ser-1",
+    "url": "https://support.microsoft.com/help/5126045"
+  },
+  "5123301": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5123301",
+    "url": "https://support.microsoft.com/help/5123301"
+  },
+  "5123300": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5123300",
+    "url": "https://support.microsoft.com/help/5123300"
+  },
+  "5123287": {
+    "date": "2026-09-08",
+    "uuid": null,
+    "slug": "5123287",
+    "url": "https://support.microsoft.com/help/5123287"
+  },
+  "5101011": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "july-14-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5101011",
+    "url": "https://support.microsoft.com/help/5101011"
+  },
+  "5101009": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "july-14-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5101009",
+    "url": "https://support.microsoft.com/help/5101009"
+  },
+  "5100991": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "july-14-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-1",
+    "url": "https://support.microsoft.com/help/5100991"
+  },
+  "5100990": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "july-14-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server",
+    "url": "https://support.microsoft.com/help/5100990"
+  },
+  "5100985": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "july-14-2026-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-r2-kb5100985",
+    "url": "https://support.microsoft.com/help/5100985"
+  },
+  "5100984": {
+    "date": "2026-07-14",
+    "uuid": null,
+    "slug": "july-14-2026-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-kb5100984",
+    "url": "https://support.microsoft.com/help/5100984"
+  },
+  "5097150": {
+    "date": "2026-06-09",
+    "uuid": "be4063ae-f65a-4565-acbb-e9089023d1eb",
+    "slug": "-net-9-0-update-june-9-2026-be4063ae-f65a-4565-acbb-e9089023d1eb",
+    "url": "https://support.microsoft.com/help/5097150"
+  },
+  "5097149": {
+    "date": "2026-06-09",
+    "uuid": "028c91ef-10ba-4bbb-b61f-d48d0112ec83",
+    "slug": "-net-8-0-update-june-9-2026-028c91ef-10ba-4bbb-b61f-d48d0112ec83",
+    "url": "https://support.microsoft.com/help/5097149"
+  },
+  "5097148": {
+    "date": "2026-06-09",
+    "uuid": "db4bf939-2597-4895-86da-677659352ca0",
+    "slug": "-net-10-0-update-june-9-2026-db4bf939-2597-4895-86da-677659352ca0",
+    "url": "https://support.microsoft.com/help/5097148"
+  },
+  "5093448": {
+    "date": "2026-05-12",
+    "uuid": "6661b777-01bb-435b-86c5-c763cfada291",
+    "slug": "-net-9-0-update-may-12-2026-6661b777-01bb-435b-86c5-c763cfada291",
+    "url": "https://support.microsoft.com/help/5093448"
+  },
+  "5093447": {
+    "date": "2026-05-12",
+    "uuid": "e24b9b2e-bcf9-4acf-a508-9bdf504d4123",
+    "slug": "-net-8-0-update-may-12-2026-e24b9b2e-bcf9-4acf-a508-9bdf504d4123",
+    "url": "https://support.microsoft.com/help/5093447"
+  },
+  "5093446": {
+    "date": "2026-05-12",
+    "uuid": "1733217c-6fe1-41f5-aa4b-6a425f304ecd",
+    "slug": "-net-10-0-update-may-12-2026-1733217c-6fe1-41f5-aa4b-6a425f304ecd",
+    "url": "https://support.microsoft.com/help/5093446"
+  },
+  "5091596": {
+    "date": "2026-04-21",
+    "uuid": "f163c5c4-30f2-42e8-9775-cf07c04c819b",
+    "slug": "-net-10-0-update-april-21-2026-f163c5c4-30f2-42e8-9775-cf07c04c819b",
+    "url": "https://support.microsoft.com/help/5091596"
+  },
+  "5087069": {
+    "date": "2026-05-12",
+    "uuid": "0dc4d0ef-08a5-4866-83f3-f9b17fc3e747",
+    "slug": "may-12-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5087069-0dc4d0ef-08a5-4866-83f3-f9b17fc3e747",
+    "url": "https://support.microsoft.com/help/5087069"
+  },
+  "5087067": {
+    "date": "2026-05-12",
+    "uuid": "3fcf50d9-fafd-45e2-866e-659b65b39ca1",
+    "slug": "may-12-2026-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5087067-3fcf50d9-fafd-45e2-866e-659b65b39ca1",
+    "url": "https://support.microsoft.com/help/5087067"
+  },
+  "5087062": {
+    "date": "2026-05-12",
+    "uuid": "82f28808-3fc7-49e5-acbc-369851d1bb96",
+    "slug": "may-12-2026-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-kb5087062-82f28808-3fc7-49e5-acbc-369851d1bb96",
+    "url": "https://support.microsoft.com/help/5087062"
+  },
+  "5087049": {
+    "date": "2026-05-12",
+    "uuid": "1034e381-cd01-446b-a2b0-8881186b7382",
+    "slug": "may-12-2026-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-r2-kb5087049-1034e381-cd01-446b-a2b0-8881186b7382",
+    "url": "https://support.microsoft.com/help/5087049"
+  },
+  "5087048": {
+    "date": "2026-05-12",
+    "uuid": "3392cba8-b33a-4505-bfb9-ee51376309e4",
+    "slug": "may-12-2026-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-kb5087048-3392cba8-b33a-4505-bfb9-ee51376309e4",
+    "url": "https://support.microsoft.com/help/5087048"
+  },
+  "5084597": {
+    "date": "2026-03-13",
+    "uuid": "ef323fee-e70f-4f43-8bbc-1021c435bf5c",
+    "slug": "march-13-2026-hotpatch-kb5084597-os-builds-26200-7982-and-26100-7982-out-of-band-ef323fee-e70f-4f43-8bbc-1021c435bf5c",
+    "url": "https://support.microsoft.com/help/5084597"
+  },
+  "5082398": {
+    "date": "2026-04-14",
+    "uuid": "4d267f06-e0fa-4399-b501-e37ee0ee17bc",
+    "slug": "april-14-2026-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-kb5082398-4d267f06-e0fa-4399-b501-e37ee0ee17bc",
+    "url": "https://support.microsoft.com/help/5082398"
+  },
+  "5081278": {
+    "date": "2026-03-10",
+    "uuid": "46011d31-2c53-4899-8ec7-476e1bdcccbd",
+    "slug": "-net-9-0-update-march-10-2026-46011d31-2c53-4899-8ec7-476e1bdcccbd",
+    "url": "https://support.microsoft.com/help/5081278"
+  },
+  "5081276": {
+    "date": "2026-03-10",
+    "uuid": "6222e0bf-e904-4cdc-ad36-9eba247e3746",
+    "slug": "-net-10-0-update-march-10-2026-6222e0bf-e904-4cdc-ad36-9eba247e3746",
+    "url": "https://support.microsoft.com/help/5081276"
+  },
+  "5077864": {
+    "date": "2026-02-10",
+    "uuid": "f4c1c21e-8fdd-46fa-8867-03484ed12903",
+    "slug": "-net-9-0-update-february-10-2026-f4c1c21e-8fdd-46fa-8867-03484ed12903",
+    "url": "https://support.microsoft.com/help/5077864"
+  },
+  "5077863": {
+    "date": "2026-02-10",
+    "uuid": "e8151d36-5d0d-4682-93ee-f021d2ad8047",
+    "slug": "-net-8-0-update-february-10-2026-e8151d36-5d0d-4682-93ee-f021d2ad8047",
+    "url": "https://support.microsoft.com/help/5077863"
+  },
+  "5077862": {
+    "date": "2026-02-10",
+    "uuid": "8f92b4a7-5f32-4943-a6aa-4abac452bb34",
+    "slug": "-net-10-0-update-february-10-2026-8f92b4a7-5f32-4943-a6aa-4abac452bb34",
+    "url": "https://support.microsoft.com/help/5077862"
+  },
+  "5070893": {
+    "date": "2025-10-24",
+    "uuid": "78f3720c-9511-4deb-b0d7-7bed2016fefd",
+    "slug": "october-24-2025-kb5070893-os-build-26100-6905-security-update-for-windows-server-update-services-78f3720c-9511-4deb-b0d7-7bed2016fefd",
+    "url": "https://support.microsoft.com/help/5070893"
+  },
+  "5070892": {
+    "date": "2025-10-24",
+    "uuid": "9d6a2cee-4e8e-4f32-b5e4-326774a792f3",
+    "slug": "october-24-2025-kb5070892-os-build-20348-4297-security-update-for-windows-server-update-services-9d6a2cee-4e8e-4f32-b5e4-326774a792f3",
+    "url": "https://support.microsoft.com/help/5070892"
+  },
+  "5068332": {
+    "date": "2025-10-14",
+    "uuid": "be5e63c5-d89c-4b47-b5fb-f306673a5f1a",
+    "slug": "-net-9-0-update-october-14-2025-kb5068332-be5e63c5-d89c-4b47-b5fb-f306673a5f1a",
+    "url": "https://support.microsoft.com/help/5068332"
+  },
+  "5068331": {
+    "date": "2025-10-14",
+    "uuid": "d5973a95-48e8-440e-9def-356b36feeaa4",
+    "slug": "-net-8-0-update-october-14-2025-kb5068331-d5973a95-48e8-440e-9def-356b36feeaa4",
+    "url": "https://support.microsoft.com/help/5068331"
+  },
+  "5066742": {
+    "date": "2025-10-14",
+    "uuid": "7ea9b166-4b4b-4f47-9cfd-a5c287ee4637",
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5066742-7ea9b166-4b4b-4f47-9cfd-a5c287ee4637",
+    "url": "https://support.microsoft.com/help/5066742"
+  },
+  "5066741": {
+    "date": "2025-10-14",
+    "uuid": "4b70348f-47c0-4e09-ae9d-a523e6542527",
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-r2-kb5066741-4b70348f-47c0-4e09-ae9d-a523e6542527",
+    "url": "https://support.microsoft.com/help/5066741"
+  },
+  "5066740": {
+    "date": "2025-10-14",
+    "uuid": "4c8b74f6-78ba-47ac-a2c6-53ee5b551cb1",
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-kb5066740-4c8b74f6-78ba-47ac-a2c6-53ee5b551cb1",
+    "url": "https://support.microsoft.com/help/5066740"
+  },
+  "5066739": {
+    "date": "2025-10-14",
+    "uuid": "146d9b19-d83e-45f8-97f3-990ee19ef6a8",
+    "slug": "october-14-2025-security-and-quality-rollup-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2008-r2-sp1-kb5066739-146d9b19-d83e-45f8-97f3-990ee19ef6a8",
+    "url": "https://support.microsoft.com/help/5066739"
+  },
+  "5063035": {
+    "date": "2025-07-08",
+    "uuid": "69d2bea3-3f46-4832-8888-03653515708a",
+    "slug": "description-of-the-security-update-for-visual-studio-2015-update-3-july-8-2025-kb5063035-69d2bea3-3f46-4832-8888-03653515708a",
+    "url": "https://support.microsoft.com/help/5063035"
+  },
+  "5061936": {
+    "date": "2025-06-10",
+    "uuid": "8996a082-e0a3-46da-8ed8-af41db881107",
+    "slug": "-net-9-0-update-june-10-2025-kb5061936-8996a082-e0a3-46da-8ed8-af41db881107",
+    "url": "https://support.microsoft.com/help/5061936"
+  },
+  "5061935": {
+    "date": "2025-06-10",
+    "uuid": "7dc8163c-eaa1-4ba5-b196-c3e399af115e",
+    "slug": "-net-8-0-update-june-10-2025-kb5061935-7dc8163c-eaa1-4ba5-b196-c3e399af115e",
+    "url": "https://support.microsoft.com/help/5061935"
+  },
+  "5061258": {
+    "date": "2025-05-16",
+    "uuid": "6826d54b-8acd-4bc1-b8bf-c839ca8e77a0",
+    "slug": "may-16-2025-hotpatch-kb5061258-os-build-26100-3983-out-of-band-6826d54b-8acd-4bc1-b8bf-c839ca8e77a0",
+    "url": "https://support.microsoft.com/help/5061258"
+  },
+  "5059201": {
+    "date": "2025-05-13",
+    "uuid": "7e7ff861-2b4e-447f-a063-079bda46618b",
+    "slug": "-net-9-0-update-may-13-2025-kb5059201-7e7ff861-2b4e-447f-a063-079bda46618b",
+    "url": "https://support.microsoft.com/help/5059201"
+  },
+  "5059200": {
+    "date": "2025-05-13",
+    "uuid": "8ace2b08-2644-454e-a43f-157c60835e49",
+    "slug": "-net-8-0-update-may-13-2025-kb5059200-8ace2b08-2644-454e-a43f-157c60835e49",
+    "url": "https://support.microsoft.com/help/5059200"
+  },
+  "5054230": {
+    "date": "2025-03-11",
+    "uuid": "29d8ccfe-77f7-4d39-8e63-dbf296c1a4de",
+    "slug": "-net-9-0-update-march-11-2025-kb5054230-29d8ccfe-77f7-4d39-8e63-dbf296c1a4de",
+    "url": "https://support.microsoft.com/help/5054230"
+  },
+  "5054229": {
+    "date": "2025-03-11",
+    "uuid": "3a2860cb-78b1-48c8-becb-5c25ee5aca2f",
+    "slug": "-net-8-0-update-march-11-2025-kb5054229-3a2860cb-78b1-48c8-becb-5c25ee5aca2f",
+    "url": "https://support.microsoft.com/help/5054229"
+  },
+  "5053636": {
+    "date": "2025-03-11",
+    "uuid": "d3053ceb-88e9-41a3-b6a5-040f8f9935e4",
+    "slug": "march-11-2025-hotpatch-kb5053636-os-build-26100-3403-d3053ceb-88e9-41a3-b6a5-040f8f9935e4",
+    "url": "https://support.microsoft.com/help/5053636"
+  },
+  "5052105": {
+    "date": "2025-02-11",
+    "uuid": "6dda7015-f0c5-40d9-8de2-941ff9b7e3fc",
+    "slug": "february-11-2025-hotpatch-kb5052105-os-build-26100-3107-6dda7015-f0c5-40d9-8de2-941ff9b7e3fc",
+    "url": "https://support.microsoft.com/help/5052105"
+  },
+  "5050526": {
+    "date": "2025-01-14",
+    "uuid": "5762381f-517b-487d-90a1-c4e0130a1ed3",
+    "slug": "-net-9-0-update-january-14-2025-kb5050526-5762381f-517b-487d-90a1-c4e0130a1ed3",
+    "url": "https://support.microsoft.com/help/5050526"
+  },
+  "5050525": {
+    "date": "2025-01-14",
+    "uuid": "1922b7fa-831e-4973-8ae9-c4559b56dc40",
+    "slug": "-net-8-0-update-january-14-2025-kb5050525-1922b7fa-831e-4973-8ae9-c4559b56dc40",
+    "url": "https://support.microsoft.com/help/5050525"
+  },
+  "5050186": {
+    "date": "2025-01-14",
+    "uuid": "613f4aef-53a7-40fa-906d-d75dd1afa139",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5050186-613f4aef-53a7-40fa-906d-d75dd1afa139",
+    "url": "https://support.microsoft.com/help/5050186"
+  },
+  "5050185": {
+    "date": "2025-01-14",
+    "uuid": "1a8c5592-01fe-4914-8f83-9cb30ff781c3",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-r2-kb5050185-1a8c5592-01fe-4914-8f83-9cb30ff781c3",
+    "url": "https://support.microsoft.com/help/5050185"
+  },
+  "5050184": {
+    "date": "2025-01-14",
+    "uuid": "873089b8-d0af-4f33-9922-090dfefc4efe",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-kb5050184-873089b8-d0af-4f33-9922-090dfefc4efe",
+    "url": "https://support.microsoft.com/help/5050184"
+  },
+  "5050183": {
+    "date": "2025-01-14",
+    "uuid": "b4b508e2-0138-46bc-a5ca-7292ac0ff075",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2008-r2-sp1-kb5050183-b4b508e2-0138-46bc-a5ca-7292ac0ff075",
+    "url": "https://support.microsoft.com/help/5050183"
+  },
+  "5050180": {
+    "date": "2025-01-14",
+    "uuid": null,
+    "slug": "5050180",
+    "url": "https://support.microsoft.com/help/5050180"
+  },
+  "5049628": {
+    "date": "2025-01-14",
+    "uuid": "b1a63ec4-1f96-4a6a-a79c-200a4610fdf4",
+    "slug": "january-14-2025-security-only-update-for-net-framework-4-8-for-windows-server-2008-r2-sp1-kb5049628-b1a63ec4-1f96-4a6a-a79c-200a4610fdf4",
+    "url": "https://support.microsoft.com/help/5049628"
+  },
+  "5049627": {
+    "date": "2025-01-14",
+    "uuid": null,
+    "slug": "5049627",
+    "url": "https://support.microsoft.com/help/5049627"
+  },
+  "5049619": {
+    "date": "2025-01-14",
+    "uuid": "a9a9090f-d725-4286-8028-5e2de3fa1ed3",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2008-r2-sp1-kb5049619-a9a9090f-d725-4286-8028-5e2de3fa1ed3",
+    "url": "https://support.microsoft.com/help/5049619"
+  },
+  "5049618": {
+    "date": "2025-01-14",
+    "uuid": "3e12e660-79d5-47f5-a108-87078d38fa50",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5049618-3e12e660-79d5-47f5-a108-87078d38fa50",
+    "url": "https://support.microsoft.com/help/5049618"
+  },
+  "5049616": {
+    "date": "2025-01-14",
+    "uuid": "e83391f0-1f95-469f-b788-5aaaf8751549",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5049616-e83391f0-1f95-469f-b788-5aaaf8751549",
+    "url": "https://support.microsoft.com/help/5049616"
+  },
+  "5049610": {
+    "date": "2025-01-14",
+    "uuid": "afb5650d-fb88-4eb7-8b76-7d8981b90c4b",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-r2-kb5049610-afb5650d-fb88-4eb7-8b76-7d8981b90c4b",
+    "url": "https://support.microsoft.com/help/5049610"
+  },
+  "5049609": {
+    "date": "2025-01-14",
+    "uuid": "b38a99a9-594c-49d1-a20e-eebd943b7b26",
+    "slug": "january-14-2025-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-kb5049609-b38a99a9-594c-49d1-a20e-eebd943b7b26",
+    "url": "https://support.microsoft.com/help/5049609"
+  },
+  "5048794": {
+    "date": "2024-12-10",
+    "uuid": "b03075b9-0573-43c4-9d16-73822ce6cefa",
+    "slug": "december-10-2024-hotpatch-kb5048794-os-build-26100-2528-b03075b9-0573-43c4-9d16-73822ce6cefa",
+    "url": "https://support.microsoft.com/help/5048794"
+  },
+  "5046696": {
+    "date": "2024-11-12",
+    "uuid": "8807348d-14d6-4d28-9c4b-c006ff748d44",
+    "slug": "november-12-2024-hotpatch-kb5046696-os-build-26100-2240-8807348d-14d6-4d28-9c4b-c006ff748d44",
+    "url": "https://support.microsoft.com/help/5046696"
+  },
+  "5046400": {
+    "date": "2024-10-08",
+    "uuid": "62ea1496-d349-4dfb-b326-28dd7b9f99b9",
+    "slug": "kb5046400-windows-recovery-environment-update-for-windows-10-version-21h2-and-22h2-october-8-2024-62ea1496-d349-4dfb-b326-28dd7b9f99b9",
+    "url": "https://support.microsoft.com/help/5046400"
+  },
+  "5046399": {
+    "date": "2022-10-08",
+    "uuid": "9ba1937f-5191-4080-84df-6bc7b226690d",
+    "slug": "kb5046399-windows-recovery-environment-update-for-windows-server-2022-october-8-2024-9ba1937f-5191-4080-84df-6bc7b226690d",
+    "url": "https://support.microsoft.com/help/5046399"
+  },
+  "5046398": {
+    "date": "2024-10-08",
+    "uuid": "927f02f0-ce74-4cff-bbfe-a7d96e1b76d9",
+    "slug": "kb5046398-windows-recovery-environment-update-for-windows-11-version-21h2-october-8-2024-927f02f0-ce74-4cff-bbfe-a7d96e1b76d9",
+    "url": "https://support.microsoft.com/help/5046398"
+  },
+  "5045998": {
+    "date": "2024-10-08",
+    "uuid": "5056e353-d134-4c1b-8ee6-bbf0faeb6671",
+    "slug": "-net-6-0-update-october-08-2024-kb5045998-5056e353-d134-4c1b-8ee6-bbf0faeb6671",
+    "url": "https://support.microsoft.com/help/5045998"
+  },
+  "5045993": {
+    "date": "2024-10-08",
+    "uuid": "127739c9-5f74-4243-90ab-d44de201a62a",
+    "slug": "-net-8-0-update-october-08-2024-kb5045993-127739c9-5f74-4243-90ab-d44de201a62a",
+    "url": "https://support.microsoft.com/help/5045993"
+  },
+  "5045536": {
+    "date": "2024-10-08",
+    "uuid": "3c763824-5995-4ae8-8434-08ace1428b38",
+    "slug": "description-of-the-security-update-for-visual-studio-2015-update-3-october-8-2024-kb5045536-3c763824-5995-4ae8-8434-08ace1428b38",
+    "url": "https://support.microsoft.com/help/5045536"
+  },
+  "5044098": {
+    "date": "2024-10-08",
+    "uuid": "491cd80f-dc3b-42a0-9a17-9482479ed09e",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5044098-491cd80f-dc3b-42a0-9a17-9482479ed09e",
+    "url": "https://support.microsoft.com/help/5044098"
+  },
+  "5044097": {
+    "date": "2024-10-08",
+    "uuid": "bce0956d-b0ff-4afc-9835-8a9651bbd219",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-r2-kb5044097-bce0956d-b0ff-4afc-9835-8a9651bbd219",
+    "url": "https://support.microsoft.com/help/5044097"
+  },
+  "5044096": {
+    "date": "2024-10-08",
+    "uuid": "1de3f594-f31d-45cd-94db-d723eb8fe359",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-kb5044096-1de3f594-f31d-45cd-94db-d723eb8fe359",
+    "url": "https://support.microsoft.com/help/5044096"
+  },
+  "5044095": {
+    "date": "2024-10-08",
+    "uuid": "df1dd8aa-e36b-4a54-8a01-c282ee7de8f8",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2008-r2-sp1-kb5044095-df1dd8aa-e36b-4a54-8a01-c282ee7de8f8",
+    "url": "https://support.microsoft.com/help/5044095"
+  },
+  "5044086": {
+    "date": "2024-10-08",
+    "uuid": "5a92e4ea-bb9c-4058-b89a-4e16bda98663",
+    "slug": "october-8-2024-security-only-update-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5044086-5a92e4ea-bb9c-4058-b89a-4e16bda98663",
+    "url": "https://support.microsoft.com/help/5044086"
+  },
+  "5044085": {
+    "date": "2024-10-08",
+    "uuid": "61b61c6d-c57a-4cb6-9923-c21f8f66bca2",
+    "slug": "october-8-2024-security-only-update-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2008-r2-sp1-kb5044085-61b61c6d-c57a-4cb6-9923-c21f8f66bca2",
+    "url": "https://support.microsoft.com/help/5044085"
+  },
+  "5044033": {
+    "date": "2024-10-08",
+    "uuid": "24b7aa88-587b-4722-9855-366d3ee980c9",
+    "slug": "october-8-2024-kb5044033-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-22h2-and-windows-11-version-23h2-24b7aa88-587b-4722-9855-366d3ee980c9",
+    "url": "https://support.microsoft.com/help/5044033"
+  },
+  "5044027": {
+    "date": "2024-10-08",
+    "uuid": "12e856eb-32c5-4f6f-80ee-2ea5dc2b6f82",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2008-r2-sp1-kb5044027-12e856eb-32c5-4f6f-80ee-2ea5dc2b6f82",
+    "url": "https://support.microsoft.com/help/5044027"
+  },
+  "5044026": {
+    "date": "2024-10-08",
+    "uuid": "cfdad4ec-0e20-4c7e-9131-4beaa7094988",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5044026-cfdad4ec-0e20-4c7e-9131-4beaa7094988",
+    "url": "https://support.microsoft.com/help/5044026"
+  },
+  "5044024": {
+    "date": "2024-10-08",
+    "uuid": "837d218a-cf28-4244-867c-153e775aa499",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5044024-837d218a-cf28-4244-867c-153e775aa499",
+    "url": "https://support.microsoft.com/help/5044024"
+  },
+  "5044019": {
+    "date": "2024-10-08",
+    "uuid": "d7a57010-d3d7-462c-8a1b-a90afb68845b",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2008-r2-sp1-and-windows-server-2008-sp2-kb5044019-d7a57010-d3d7-462c-8a1b-a90afb68845b",
+    "url": "https://support.microsoft.com/help/5044019"
+  },
+  "5044018": {
+    "date": "2024-10-08",
+    "uuid": "934ee166-afe0-4659-bc35-bafda1a88606",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-r2-kb5044018-934ee166-afe0-4659-bc35-bafda1a88606",
+    "url": "https://support.microsoft.com/help/5044018"
+  },
+  "5044017": {
+    "date": "2024-10-08",
+    "uuid": "4a4ff56b-a0c9-42e1-9eef-84f8d1d06337",
+    "slug": "october-8-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-kb5044017-4a4ff56b-a0c9-42e1-9eef-84f8d1d06337",
+    "url": "https://support.microsoft.com/help/5044017"
+  },
+  "5044012": {
+    "date": "2024-11-12",
+    "uuid": "5b671326-89c0-40d4-bdf2-2f7f03a98265",
+    "slug": "november-12-2024-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-r2-kb5044012-5b671326-89c0-40d4-bdf2-2f7f03a98265",
+    "url": "https://support.microsoft.com/help/5044012"
+  },
+  "5044011": {
+    "date": "2024-11-12",
+    "uuid": "fafc0650-d8c1-4d25-bf46-eaa8bc6b15c6",
+    "slug": "november-12-2024-security-and-quality-rollup-for-net-framework-3-5-1-for-windows-server-2008-r2-sp1-kb5044011-fafc0650-d8c1-4d25-bf46-eaa8bc6b15c6",
+    "url": "https://support.microsoft.com/help/5044011"
+  },
+  "5044010": {
+    "date": "2024-11-12",
+    "uuid": "7c8bb2bc-ddad-4984-ac02-f26d271e5655",
+    "slug": "november-12-2024-security-and-quality-rollup-for-net-framework-2-0-3-0-for-windows-server-2008-sp2-kb5044010-7c8bb2bc-ddad-4984-ac02-f26d271e5655",
+    "url": "https://support.microsoft.com/help/5044010"
+  },
+  "5044009": {
+    "date": "2024-11-12",
+    "uuid": "3c8a2442-c7e1-43b0-8163-7339eb4cb151",
+    "slug": "november-12-2024-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-kb5044009-3c8a2442-c7e1-43b0-8163-7339eb4cb151",
+    "url": "https://support.microsoft.com/help/5044009"
+  },
+  "5043948": {
+    "date": "2024-10-08",
+    "uuid": "53c9388a-a202-45b9-89cf-f65e402490e9",
+    "slug": "october-8-2024-security-only-update-for-net-framework-4-8-for-windows-server-2008-r2-sp1-kb5043948-53c9388a-a202-45b9-89cf-f65e402490e9",
+    "url": "https://support.microsoft.com/help/5043948"
+  },
+  "5043947": {
+    "date": "2024-10-08",
+    "uuid": "7804a411-773d-4bc4-812c-fc3eb8882beb",
+    "slug": "october-8-2024-security-only-update-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2008-r2-sp1-and-windows-server-2008-sp2-kb5043947-7804a411-773d-4bc4-812c-fc3eb8882beb",
+    "url": "https://support.microsoft.com/help/5043947"
+  },
+  "5043946": {
+    "date": "2024-10-08",
+    "uuid": "e0dc7f6a-7cd1-474b-b725-58ab9c8aba34",
+    "slug": "october-8-2024-security-only-update-for-net-framework-3-5-1-for-windows-server-2008-r2-sp1-kb5043946-e0dc7f6a-7cd1-474b-b725-58ab9c8aba34",
+    "url": "https://support.microsoft.com/help/5043946"
+  },
+  "5043945": {
+    "date": "2024-10-08",
+    "uuid": "80c168f0-8ee4-4db9-a008-504009256f1a",
+    "slug": "october-8-2024-security-only-update-for-net-framework-2-0-3-0-for-windows-server-2008-sp2-kb5043945-80c168f0-8ee4-4db9-a008-504009256f1a",
+    "url": "https://support.microsoft.com/help/5043945"
+  },
+  "5042322": {
+    "date": "2022-01-09",
+    "uuid": "833df3fb-77f8-47e7-85d7-55d0a70172c5",
+    "slug": "kb5042322-windows-recovery-environment-update-for-windows-server-2022-january-9-2024-833df3fb-77f8-47e7-85d7-55d0a70172c5",
+    "url": "https://support.microsoft.com/help/5042322"
+  },
+  "5042321": {
+    "date": "2024-01-09",
+    "uuid": "18b20014-fe47-4075-94cb-066490b4b265",
+    "slug": "kb5042321-windows-recovery-environment-update-for-windows-11-version-21h2-january-9-2024-18b20014-fe47-4075-94cb-066490b4b265",
+    "url": "https://support.microsoft.com/help/5042321"
+  },
+  "5042320": {
+    "date": "2024-01-09",
+    "uuid": "f5784a62-2b82-4522-b5b2-c31b67049526",
+    "slug": "kb5042320-windows-recovery-environment-update-for-windows-10-version-21h2-and-22h2-january-9-2024-f5784a62-2b82-4522-b5b2-c31b67049526",
+    "url": "https://support.microsoft.com/help/5042320"
+  },
+  "5042132": {
+    "date": "2024-08-13",
+    "uuid": "7656be55-8ec9-4e96-95c8-defabebecd70",
+    "slug": "-net-8-0-update-august-13-2024-kb5042132-7656be55-8ec9-4e96-95c8-defabebecd70",
+    "url": "https://support.microsoft.com/help/5042132"
+  },
+  "5041081": {
+    "date": "2024-07-09",
+    "uuid": "bddb40e7-bd0c-429c-8725-e2f6f7de16b1",
+    "slug": "-net-8-0-update-july-9-2024-kb5041081-bddb40e7-bd0c-429c-8725-e2f6f7de16b1",
+    "url": "https://support.microsoft.com/help/5041081"
+  },
+  "5041027": {
+    "date": "2024-07-09",
+    "uuid": "c9b1cdc3-495c-47c5-8ba4-3fae84390597",
+    "slug": "july-9-2024-security-only-update-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5041027-c9b1cdc3-495c-47c5-8ba4-3fae84390597",
+    "url": "https://support.microsoft.com/help/5041027"
+  },
+  "5041026": {
+    "date": "2024-07-09",
+    "uuid": null,
+    "slug": "5041026",
+    "url": "https://support.microsoft.com/help/5041026"
+  },
+  "5041024": {
+    "date": "2024-07-09",
+    "uuid": "2b9629f7-f8d2-42bb-a8bb-018d76bc2554",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5041024-2b9629f7-f8d2-42bb-a8bb-018d76bc2554",
+    "url": "https://support.microsoft.com/help/5041024"
+  },
+  "5041023": {
+    "date": "2024-07-09",
+    "uuid": "f1d53359-a2bb-4cde-bec3-6405699b0a01",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-r2-kb5041023-f1d53359-a2bb-4cde-bec3-6405699b0a01",
+    "url": "https://support.microsoft.com/help/5041023"
+  },
+  "5041022": {
+    "date": "2024-07-09",
+    "uuid": "f70c54f8-2778-4f98-a6d7-13a487aa4516",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-kb5041022-f70c54f8-2778-4f98-a6d7-13a487aa4516",
+    "url": "https://support.microsoft.com/help/5041022"
+  },
+  "5041021": {
+    "date": "2024-07-09",
+    "uuid": "39896102-5131-4a98-8ba6-ee81457b261a",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2008-r2-sp1-kb5041021-39896102-5131-4a98-8ba6-ee81457b261a",
+    "url": "https://support.microsoft.com/help/5041021"
+  },
+  "5040712": {
+    "date": "2024-07-09",
+    "uuid": "bda7bb32-9ce3-44bb-917a-e128822e4633",
+    "slug": "description-of-the-security-update-for-microsoft-ole-db-driver-19-for-sql-server-july-9-2024-bda7bb32-9ce3-44bb-917a-e128822e4633",
+    "url": "https://support.microsoft.com/help/5040712"
+  },
+  "5040711": {
+    "date": "2024-07-09",
+    "uuid": "a5c2d35a-0fe6-4a8f-90bc-7e577ae49b95",
+    "slug": "description-of-the-security-update-for-microsoft-ole-db-driver-for-sql-server-july-9-2024-a5c2d35a-0fe6-4a8f-90bc-7e577ae49b95",
+    "url": "https://support.microsoft.com/help/5040711"
+  },
+  "5040680": {
+    "date": "2024-07-09",
+    "uuid": "3caebe65-c206-4aec-a900-9e8a102115ca",
+    "slug": "july-9-2024-security-only-update-for-net-framework-3-5-sp1-for-windows-server-2008-sp2-kb5040680-3caebe65-c206-4aec-a900-9e8a102115ca",
+    "url": "https://support.microsoft.com/help/5040680"
+  },
+  "5040673": {
+    "date": "2024-08-13",
+    "uuid": "250b7e26-e783-476d-8ffb-769e92d7d077",
+    "slug": "august-13-2024-security-and-quality-rollup-for-net-framework-3-5-sp1-for-windows-server-2008-sp2-kb5040673-250b7e26-e783-476d-8ffb-769e92d7d077",
+    "url": "https://support.microsoft.com/help/5040673"
+  },
+  "5040123": {
+    "date": "2024-07-09",
+    "uuid": null,
+    "slug": "5040123",
+    "url": "https://support.microsoft.com/help/5040123"
+  },
+  "5040122": {
+    "date": "2024-07-09",
+    "uuid": null,
+    "slug": "5040122",
+    "url": "https://support.microsoft.com/help/5040122"
+  },
+  "5040119": {
+    "date": "2024-07-09",
+    "uuid": "de499122-b8e3-4583-9d55-1546959d3161",
+    "slug": "july-9-2024-security-only-update-for-net-framework-3-5-1-for-windows-server-2008-r2-sp1-kb5040119-de499122-b8e3-4583-9d55-1546959d3161",
+    "url": "https://support.microsoft.com/help/5040119"
+  },
+  "5040118": {
+    "date": "2024-07-09",
+    "uuid": "df7f41ff-3d61-4838-a324-35ec3b036037",
+    "slug": "july-9-2024-security-only-update-for-net-framework-2-0-3-0-for-windows-server-2008-sp2-kb5040118-df7f41ff-3d61-4838-a324-35ec3b036037",
+    "url": "https://support.microsoft.com/help/5040118"
+  },
+  "5039911": {
+    "date": "2024-07-09",
+    "uuid": "64562d20-4b47-4b1a-bdba-2dc751063205",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-2-0-3-0-for-windows-server-2008-sp2-kb5039911-64562d20-4b47-4b1a-bdba-2dc751063205",
+    "url": "https://support.microsoft.com/help/5039911"
+  },
+  "5039910": {
+    "date": "2024-07-09",
+    "uuid": null,
+    "slug": "5039910",
+    "url": "https://support.microsoft.com/help/5039910"
+  },
+  "5039909": {
+    "date": "2024-07-09",
+    "uuid": "b22b6681-c96a-4c33-a4df-22ef34688a42",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-3-5-1-for-windows-server-2008-r2-sp1-kb5039909-b22b6681-c96a-4c33-a4df-22ef34688a42",
+    "url": "https://support.microsoft.com/help/5039909"
+  },
+  "5039908": {
+    "date": "2024-07-09",
+    "uuid": "b69fbf0e-f11c-4859-9bf6-890487813644",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-kb5039908-b69fbf0e-f11c-4859-9bf6-890487813644",
+    "url": "https://support.microsoft.com/help/5039908"
+  },
+  "5039895": {
+    "date": "2024-07-09",
+    "uuid": "ca76f329-6851-4403-b854-6396ced1d56d",
+    "slug": "july-9-2024-kb5039895-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-22h2-and-windows-11-version-23h2-ca76f329-6851-4403-b854-6396ced1d56d",
+    "url": "https://support.microsoft.com/help/5039895"
+  },
+  "5039891": {
+    "date": "2024-07-09",
+    "uuid": "dbb1ba23-a471-4fba-93e4-63d526af4f77",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2008-r2-sp1-kb5039891-dbb1ba23-a471-4fba-93e4-63d526af4f77",
+    "url": "https://support.microsoft.com/help/5039891"
+  },
+  "5039890": {
+    "date": "2024-07-09",
+    "uuid": "bdb019dc-5181-4770-97a2-4443c97d5b89",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5039890-bdb019dc-5181-4770-97a2-4443c97d5b89",
+    "url": "https://support.microsoft.com/help/5039890"
+  },
+  "5039888": {
+    "date": "2024-07-09",
+    "uuid": "1955e58b-7e9f-4028-8319-e19d0b1568a9",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5039888-1955e58b-7e9f-4028-8319-e19d0b1568a9",
+    "url": "https://support.microsoft.com/help/5039888"
+  },
+  "5039882": {
+    "date": "2024-07-09",
+    "uuid": "f2d86b7d-89d2-4b0f-9296-9d0f60611daf",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2008-r2-sp1-and-windows-server-2008-sp2-kb5039882-f2d86b7d-89d2-4b0f-9296-9d0f60611daf",
+    "url": "https://support.microsoft.com/help/5039882"
+  },
+  "5039881": {
+    "date": "2024-07-09",
+    "uuid": "74392a96-3e6d-435d-800c-272dee0c4224",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-r2-kb5039881-74392a96-3e6d-435d-800c-272dee0c4224",
+    "url": "https://support.microsoft.com/help/5039881"
+  },
+  "5039880": {
+    "date": "2024-07-09",
+    "uuid": "6d1c2506-a3ac-40c6-b93c-4971533bd12c",
+    "slug": "july-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-kb5039880-6d1c2506-a3ac-40c6-b93c-4971533bd12c",
+    "url": "https://support.microsoft.com/help/5039880"
+  },
+  "5038352": {
+    "date": "2024-05-14",
+    "uuid": "4112695e-8323-4b71-b34c-e0ce61c62c56",
+    "slug": "-net-8-0-update-may-14-2024-kb5038352-4112695e-8323-4b71-b34c-e0ce61c62c56",
+    "url": "https://support.microsoft.com/help/5038352"
+  },
+  "5038351": {
+    "date": "2024-05-14",
+    "uuid": "1260f033-2127-4a4e-ada9-250b16e33140",
+    "slug": "-net-7-0-update-may-14-2024-kb5038351-1260f033-2127-4a4e-ada9-250b16e33140",
+    "url": "https://support.microsoft.com/help/5038351"
+  },
+  "5037573": {
+    "date": "2024-04-09",
+    "uuid": "fee24bf1-d476-4750-92f9-593c4f846d88",
+    "slug": "description-of-the-security-update-for-microsoft-ole-db-driver-19-for-sql-server-april-9-2024-fee24bf1-d476-4750-92f9-593c4f846d88",
+    "url": "https://support.microsoft.com/help/5037573"
+  },
+  "5037572": {
+    "date": "2024-04-09",
+    "uuid": "4ec72b39-9099-4102-84e2-d000b47ba5d0",
+    "slug": "description-of-the-security-update-for-microsoft-ole-db-driver-18-for-sql-server-april-9-2024-4ec72b39-9099-4102-84e2-d000b47ba5d0",
+    "url": "https://support.microsoft.com/help/5037572"
+  },
+  "5037571": {
+    "date": "2024-04-09",
+    "uuid": "4e3533f3-109c-4ad5-8771-844f55a9fef1",
+    "slug": "description-of-the-security-update-for-microsoft-odbc-driver-18-for-sql-server-april-9-2024-4e3533f3-109c-4ad5-8771-844f55a9fef1",
+    "url": "https://support.microsoft.com/help/5037571"
+  },
+  "5037570": {
+    "date": "2024-04-09",
+    "uuid": "e8c8314d-6e8b-4437-a56e-ab7e3c3c3625",
+    "slug": "description-of-the-security-update-for-microsoft-odbc-driver-17-for-sql-server-april-9-2024-e8c8314d-6e8b-4437-a56e-ab7e3c3c3625",
+    "url": "https://support.microsoft.com/help/5037570"
+  },
+  "5037338": {
+    "date": "2024-04-09",
+    "uuid": "9e1ea291-6e1e-4fe1-9718-bb33d23eafed",
+    "slug": "-net-8-0-update-april-09-2024-kb5037338-9e1ea291-6e1e-4fe1-9718-bb33d23eafed",
+    "url": "https://support.microsoft.com/help/5037338"
+  },
+  "5037336": {
+    "date": "2024-04-09",
+    "uuid": "52c2434c-8b96-47cd-b266-a557dde21e6f",
+    "slug": "-net-6-0-update-april-09-2024-kb5037336-52c2434c-8b96-47cd-b266-a557dde21e6f",
+    "url": "https://support.microsoft.com/help/5037336"
+  },
+  "5037128": {
+    "date": "2024-04-09",
+    "uuid": "19f7a85f-a04f-4085-b68e-f2d8fb7196bd",
+    "slug": "april-9-2024-security-only-update-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5037128-19f7a85f-a04f-4085-b68e-f2d8fb7196bd",
+    "url": "https://support.microsoft.com/help/5037128"
+  },
+  "5037127": {
+    "date": "2024-04-09",
+    "uuid": "2f748164-3053-41aa-b5f2-42f8b9f3ddb3",
+    "slug": "april-9-2024-security-only-update-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2008-r2-sp1-kb5037127-2f748164-3053-41aa-b5f2-42f8b9f3ddb3",
+    "url": "https://support.microsoft.com/help/5037127"
+  },
+  "5037041": {
+    "date": "2024-04-09",
+    "uuid": "aba70d39-e163-4ba3-b770-6e37fb6cd3ac",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5037041-aba70d39-e163-4ba3-b770-6e37fb6cd3ac",
+    "url": "https://support.microsoft.com/help/5037041"
+  },
+  "5037040": {
+    "date": "2024-04-09",
+    "uuid": "c8dfaf9e-6ac6-4cc3-bb12-bed722610d22",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-r2-kb5037040-c8dfaf9e-6ac6-4cc3-bb12-bed722610d22",
+    "url": "https://support.microsoft.com/help/5037040"
+  },
+  "5037039": {
+    "date": "2024-04-09",
+    "uuid": "f7cf6e35-0a1e-4f8d-a308-cc014150f1f2",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-kb5037039-f7cf6e35-0a1e-4f8d-a308-cc014150f1f2",
+    "url": "https://support.microsoft.com/help/5037039"
+  },
+  "5037038": {
+    "date": "2024-04-09",
+    "uuid": "152d7610-66f8-4752-b503-0bd9464ad55b",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2008-r2-sp1-kb5037038-152d7610-66f8-4752-b503-0bd9464ad55b",
+    "url": "https://support.microsoft.com/help/5037038"
+  },
+  "5036632": {
+    "date": "2024-04-09",
+    "uuid": "8905dd54-9049-41a1-aaea-1f9af1e5c7eb",
+    "slug": "april-9-2024-security-only-update-for-net-framework-4-8-for-windows-server-2008-r2-sp1-kb5036632-8905dd54-9049-41a1-aaea-1f9af1e5c7eb",
+    "url": "https://support.microsoft.com/help/5036632"
+  },
+  "5036631": {
+    "date": "2024-04-09",
+    "uuid": null,
+    "slug": "5036631",
+    "url": "https://support.microsoft.com/help/5036631"
+  },
+  "5036620": {
+    "date": "2024-04-09",
+    "uuid": "20c41b49-cd82-4fed-a1b1-0e9ce5a21b5d",
+    "slug": "april-9-2024-kb5036620-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-22h2-and-windows-11-version-23h2-20c41b49-cd82-4fed-a1b1-0e9ce5a21b5d",
+    "url": "https://support.microsoft.com/help/5036620"
+  },
+  "5036614": {
+    "date": "2024-04-09",
+    "uuid": "6acdc2f9-910b-4b80-81cf-fb6fbd92d75a",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5036614-6acdc2f9-910b-4b80-81cf-fb6fbd92d75a",
+    "url": "https://support.microsoft.com/help/5036614"
+  },
+  "5036612": {
+    "date": "2024-04-09",
+    "uuid": "370e8feb-4bcd-4647-8a87-1d27a6e4a39d",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5036612-370e8feb-4bcd-4647-8a87-1d27a6e4a39d",
+    "url": "https://support.microsoft.com/help/5036612"
+  },
+  "5036607": {
+    "date": "2024-04-09",
+    "uuid": "b7b7bcce-5ca0-4689-89e3-f78aaf872af0",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2008-r2-sp1-and-windows-server-2008-sp2-kb5036607-b7b7bcce-5ca0-4689-89e3-f78aaf872af0",
+    "url": "https://support.microsoft.com/help/5036607"
+  },
+  "5036606": {
+    "date": "2024-04-09",
+    "uuid": "e9a12f54-34bb-48c3-b70a-5d3d996ce23d",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-r2-kb5036606-e9a12f54-34bb-48c3-b70a-5d3d996ce23d",
+    "url": "https://support.microsoft.com/help/5036606"
+  },
+  "5036605": {
+    "date": "2024-04-09",
+    "uuid": "60a4d4aa-c68c-441e-aff0-d9c3a58d562d",
+    "slug": "april-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-kb5036605-60a4d4aa-c68c-441e-aff0-d9c3a58d562d",
+    "url": "https://support.microsoft.com/help/5036605"
+  },
+  "5036452": {
+    "date": "2024-03-12",
+    "uuid": "118a3a49-de91-4f65-b12f-f83d7b9dbf50",
+    "slug": "-net-8-0-update-march-12-2024-kb5036452-118a3a49-de91-4f65-b12f-f83d7b9dbf50",
+    "url": "https://support.microsoft.com/help/5036452"
+  },
+  "5036451": {
+    "date": "2024-03-12",
+    "uuid": "2a609009-3dc8-4f7f-b8e3-7b67ee96f8cb",
+    "slug": "-net-7-0-update-march-12-2024-kb5036451-2a609009-3dc8-4f7f-b8e3-7b67ee96f8cb",
+    "url": "https://support.microsoft.com/help/5036451"
+  },
+  "5034957": {
+    "date": "2024-01-09",
+    "uuid": null,
+    "slug": "kb5034957-updating-the-winre-partition-on-deployed-devices-to-address-security-vulnerabilities-in-cve-2024-20666-0190331b-1ca3-42d8-8a55-7fc406910c10",
+    "url": "https://support.microsoft.com/help/5034957"
+  },
+  "5034440": {
+    "date": "2024-01-09",
+    "uuid": "1e07724a-3547-40f5-99ff-862cc48fd523",
+    "slug": "kb5034440-windows-recovery-environment-update-for-windows-11-version-21h2-january-9-2024-1e07724a-3547-40f5-99ff-862cc48fd523",
+    "url": "https://support.microsoft.com/help/5034440"
+  },
+  "5034439": {
+    "date": "2022-01-09",
+    "uuid": "6f9d26e6-784c-4503-a3c6-0beedda443ca",
+    "slug": "kb5034439-windows-recovery-environment-update-for-windows-server-2022-january-9-2024-6f9d26e6-784c-4503-a3c6-0beedda443ca",
+    "url": "https://support.microsoft.com/help/5034439"
+  },
+  "5034280": {
+    "date": "2024-01-09",
+    "uuid": "ed2df090-04f5-42bb-8134-6086acee1b4a",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5034280-ed2df090-04f5-42bb-8134-6086acee1b4a",
+    "url": "https://support.microsoft.com/help/5034280"
+  },
+  "5034279": {
+    "date": "2024-01-09",
+    "uuid": "beb01407-ddf7-49c5-8e92-a385318d3428",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-r2-kb5034279-beb01407-ddf7-49c5-8e92-a385318d3428",
+    "url": "https://support.microsoft.com/help/5034279"
+  },
+  "5034278": {
+    "date": "2024-01-09",
+    "uuid": "788fb9f4-f390-4671-b676-08a77a01f089",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-kb5034278-788fb9f4-f390-4671-b676-08a77a01f089",
+    "url": "https://support.microsoft.com/help/5034278"
+  },
+  "5034277": {
+    "date": "2024-01-09",
+    "uuid": "3d77f549-95e3-4609-af99-99f906859b48",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-kb5034277-3d77f549-95e3-4609-af99-99f906859b48",
+    "url": "https://support.microsoft.com/help/5034277"
+  },
+  "5034270": {
+    "date": "2024-01-09",
+    "uuid": "ee40c020-00a9-4417-850d-50a4a5107988",
+    "slug": "january-9-2024-security-only-update-for-net-framework-2-0-3-0-3-5-sp1-4-6-2-for-windows-server-2008-sp2-kb5034270-ee40c020-00a9-4417-850d-50a4a5107988",
+    "url": "https://support.microsoft.com/help/5034270"
+  },
+  "5034269": {
+    "date": "2024-01-09",
+    "uuid": "dde0b3f0-993d-4b2e-8a52-dc73c62ff6d2",
+    "slug": "january-9-2024-security-only-update-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-kb5034269-dde0b3f0-993d-4b2e-8a52-dc73c62ff6d2",
+    "url": "https://support.microsoft.com/help/5034269"
+  },
+  "5033948": {
+    "date": "2024-01-09",
+    "uuid": "e0152e98-777c-4d62-a477-574282e88f3d",
+    "slug": "january-9-2024-security-only-update-for-net-framework-4-8-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-kb5033948-e0152e98-777c-4d62-a477-574282e88f3d",
+    "url": "https://support.microsoft.com/help/5033948"
+  },
+  "5033947": {
+    "date": "2024-01-09",
+    "uuid": "f3d2c138-9d48-4ff3-95eb-5d1f3568220f",
+    "slug": "january-9-2024-security-only-update-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-and-windows-server-2008-sp2-kb5033947-f3d2c138-9d48-4ff3-95eb-5d1f3568220f",
+    "url": "https://support.microsoft.com/help/5033947"
+  },
+  "5033946": {
+    "date": "2024-01-09",
+    "uuid": "54df6880-2270-4e88-bf88-52cdb6589fce",
+    "slug": "january-9-2024-security-only-update-for-net-framework-3-5-1-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-kb5033946-54df6880-2270-4e88-bf88-52cdb6589fce",
+    "url": "https://support.microsoft.com/help/5033946"
+  },
+  "5033945": {
+    "date": "2024-01-09",
+    "uuid": "be32b2f3-0fc1-4d1d-b6d2-6c7af71507f6",
+    "slug": "january-9-2024-security-only-update-for-net-framework-2-0-3-0-for-windows-server-2008-sp2-kb5033945-be32b2f3-0fc1-4d1d-b6d2-6c7af71507f6",
+    "url": "https://support.microsoft.com/help/5033945"
+  },
+  "5033920": {
+    "date": "2024-01-09",
+    "uuid": "6c8bdc5c-7205-4b3e-b2b4-12e2ea880161",
+    "slug": "january-9-2024-kb5033920-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version-22h2-and-windows-11-version-23h2-6c8bdc5c-7205-4b3e-b2b4-12e2ea880161",
+    "url": "https://support.microsoft.com/help/5033920"
+  },
+  "5033916": {
+    "date": "2024-01-09",
+    "uuid": "6e128ed5-824e-4d8c-8ed7-cc5622cd96fd",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-kb5033916-6e128ed5-824e-4d8c-8ed7-cc5622cd96fd",
+    "url": "https://support.microsoft.com/help/5033916"
+  },
+  "5033915": {
+    "date": "2024-01-09",
+    "uuid": "6896f330-f1d4-47c7-a661-708118bd1af2",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-r2-kb5033915-6896f330-f1d4-47c7-a661-708118bd1af2",
+    "url": "https://support.microsoft.com/help/5033915"
+  },
+  "5033913": {
+    "date": "2024-01-09",
+    "uuid": "34a08f48-5325-4970-b460-6a243597ed1f",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-4-8-for-windows-server-2012-kb5033913-34a08f48-5325-4970-b460-6a243597ed1f",
+    "url": "https://support.microsoft.com/help/5033913"
+  },
+  "5033907": {
+    "date": "2024-01-09",
+    "uuid": "189a36a0-ef38-4d87-bab0-b59a894bf985",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-and-windows-server-2008-sp2-kb5033907-189a36a0-ef38-4d87-bab0-b59a894bf985",
+    "url": "https://support.microsoft.com/help/5033907"
+  },
+  "5033906": {
+    "date": "2024-01-09",
+    "uuid": "006c0f63-dcc7-488b-a28e-a2a5b6d00616",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-r2-kb5033906-006c0f63-dcc7-488b-a28e-a2a5b6d00616",
+    "url": "https://support.microsoft.com/help/5033906"
+  },
+  "5033905": {
+    "date": "2024-01-09",
+    "uuid": "1c3a283b-df8a-4e7d-8007-2af90a8e6233",
+    "slug": "january-9-2024-security-and-quality-rollup-for-net-framework-4-6-2-4-7-4-7-1-4-7-2-for-windows-server-2012-kb5033905-1c3a283b-df8a-4e7d-8007-2af90a8e6233",
+    "url": "https://support.microsoft.com/help/5033905"
+  },
+  "5033900": {
+    "date": "2024-02-13",
+    "uuid": "9f4536f6-74ca-4376-8202-8dd05a1fde60",
+    "slug": "february-13-2024-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-r2-kb5033900-9f4536f6-74ca-4376-8202-8dd05a1fde60",
+    "url": "https://support.microsoft.com/help/5033900"
+  },
+  "5033899": {
+    "date": "2024-02-13",
+    "uuid": "11de4a3b-344f-4eb3-b3a7-d6e12a2f7727",
+    "slug": "february-13-2024-security-and-quality-rollup-for-net-framework-3-5-1-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-kb5033899-11de4a3b-344f-4eb3-b3a7-d6e12a2f7727",
+    "url": "https://support.microsoft.com/help/5033899"
+  },
+  "5033898": {
+    "date": "2024-02-13",
+    "uuid": "81fd22a5-5aef-48b1-90f1-bae98e2ad5a7",
+    "slug": "february-13-2024-security-and-quality-rollup-for-net-framework-2-0-3-0-for-windows-server-2008-sp2-kb5033898-81fd22a5-5aef-48b1-90f1-bae98e2ad5a7",
+    "url": "https://support.microsoft.com/help/5033898"
+  },
+  "5033897": {
+    "date": "2024-02-13",
+    "uuid": "673e46b8-a603-4321-b341-d26caac144d0",
+    "slug": "february-13-2024-security-and-quality-rollup-for-net-framework-3-5-for-windows-server-2012-kb5033897-673e46b8-a603-4321-b341-d26caac144d0",
+    "url": "https://support.microsoft.com/help/5033897"
+  },
+  "5033741": {
+    "date": "2024-01-09",
+    "uuid": "af4fc949-5164-44be-9404-a771352fad6e",
+    "slug": "-net-8-0-update-january-09-2024-kb5033741-af4fc949-5164-44be-9404-a771352fad6e",
+    "url": "https://support.microsoft.com/help/5033741"
+  },
+  "5033734": {
+    "date": "2024-01-09",
+    "uuid": "81462b7d-b267-4375-a059-05ac8abc440d",
+    "slug": "-net-7-0-update-january-09-2024-kb5033734-81462b7d-b267-4375-a059-05ac8abc440d",
+    "url": "https://support.microsoft.com/help/5033734"
+  },
+  "5033733": {
+    "date": "2024-01-09",
+    "uuid": "56af5715-0061-4a82-8706-587c7fc236b5",
+    "slug": "-net-6-0-update-january-09-2024-kb5033733-56af5715-0061-4a82-8706-587c7fc236b5",
+    "url": "https://support.microsoft.com/help/5033733"
+  },
+  "5033464": {
+    "date": "2023-12-12",
+    "uuid": "7e316b60-cbe3-454a-a66a-66dca973eb20",
+    "slug": "december-12-2023-hotpatch-kb5033464-os-build-20348-2144-7e316b60-cbe3-454a-a66a-66dca973eb20",
+    "url": "https://support.microsoft.com/help/5033464"
+  },
+  "5032875": {
+    "date": "2023-10-24",
+    "uuid": "1c20c4da-3b7e-414f-b7e7-5947358c33d9",
+    "slug": "-net-7-0-update-october-24-2023-kb5032875-1c20c4da-3b7e-414f-b7e7-5947358c33d9",
+    "url": "https://support.microsoft.com/help/5032875"
+  },
+  "5032874": {
+    "date": "2023-10-24",
+    "uuid": "c7206ee0-8768-496c-a122-eac43b8b85c9",
+    "slug": "-net-6-0-update-october-24-2023-kb5032874-c7206ee0-8768-496c-a122-eac43b8b85c9",
+    "url": "https://support.microsoft.com/help/5032874"
+  },
+  "5032344": {
+    "date": "2023-11-14",
+    "uuid": "37ca41f5-d4b1-444b-a9f5-f2f7a93f3257",
+    "slug": "november-14-2023-security-and-quality-rollup-for-net-framework-2-0-3-0-4-6-2-for-windows-server-2008-sp2-kb5032344-37ca41f5-d4b1-444b-a9f5-f2f7a93f3257",
+    "url": "https://support.microsoft.com/help/5032344"
+  },
+  "5032343": {
+    "date": "2023-11-14",
+    "uuid": "e469dac3-52ac-47ee-8d80-037af14dc2c8",
+    "slug": "november-14-2023-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-r2-kb5032343-e469dac3-52ac-47ee-8d80-037af14dc2c8",
+    "url": "https://support.microsoft.com/help/5032343"
+  },
+  "5032342": {
+    "date": "2023-11-14",
+    "uuid": "5cfb9964-edb1-4eec-b1f9-197b663ef55b",
+    "slug": "november-14-2023-security-and-quality-rollup-for-net-framework-3-5-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-server-2012-kb5032342-5cfb9964-edb1-4eec-b1f9-197b663ef55b",
+    "url": "https://support.microsoft.com/help/5032342"
+  },
+  "5032341": {
+    "date": "2023-11-14",
+    "uuid": "572996ff-2095-4062-be9e-3e6e23d0415f",
+    "slug": "november-14-2023-security-and-quality-rollup-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-kb5032341-572996ff-2095-4062-be9e-3e6e23d0415f",
+    "url": "https://support.microsoft.com/help/5032341"
+  },
+  "5032304": {
+    "date": "2023-11-14",
+    "uuid": "e2d708c1-65aa-4252-b73d-13f7d253774b",
+    "slug": "november-14-2023-kb5032304-os-build-20348-2091-e2d708c1-65aa-4252-b73d-13f7d253774b",
+    "url": "https://support.microsoft.com/help/5032304"
+  },
+  "5032186": {
+    "date": "2023-11-14",
+    "uuid": "fbd4c8e6-3f97-4fec-b7f1-1a3e71834095",
+    "slug": "november-14-2023-security-only-update-for-net-framework-2-0-3-0-4-6-2-for-windows-server-2008-sp2-kb5032186-fbd4c8e6-3f97-4fec-b7f1-1a3e71834095",
+    "url": "https://support.microsoft.com/help/5032186"
+  },
+  "5032185": {
+    "date": "2023-11-14",
+    "uuid": "78eb8c4f-bd90-4208-9218-7e6aa0481195",
+    "slug": "november-14-2023-security-only-update-for-net-framework-3-5-1-4-6-2-4-7-4-7-1-4-7-2-4-8-for-windows-embedded-7-standard-and-windows-server-2008-r2-sp1-kb5032185-78eb8c4f-bd90-4208-9218-7e6aa0481195",
+    "url": "https://support.microsoft.com/help/5032185"
   }
 }
