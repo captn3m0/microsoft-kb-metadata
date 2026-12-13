@@ -89283,5 +89283,65 @@
     "uuid": "a66b01d9-ae11-0a95-6375-ed86ab8c5269",
     "slug": "description-of-the-security-update-for-the-elevation-of-privilege-vulnerability-in-microsoft-visual-studio-2015-update-3-september-8-2020-a66b01d9-ae11-0a95-6375-ed86ab8c5269",
     "url": "https://support.microsoft.com/help/4576950"
+  },
+  "4519765": {
+    "date": "2019-10-08",
+    "uuid": "8d9aaedf-f658-9fd9-cd85-62484877d5cb",
+    "slug": "compatibility-update-for-installing-windows-10-version-1803-october-8-2019-8d9aaedf-f658-9fd9-cd85-62484877d5cb",
+    "url": "https://support.microsoft.com/help/4519765"
+  },
+  "4519764": {
+    "date": "2019-10-08",
+    "uuid": "dfbbbaa5-15ed-1355-8d24-dd41c0d64ef4",
+    "slug": "compatibility-update-for-installing-windows-10-version-1709-october-8-2019-dfbbbaa5-15ed-1355-8d24-dd41c0d64ef4",
+    "url": "https://support.microsoft.com/help/4519764"
+  },
+  "4519336": {
+    "date": "2019-10-08",
+    "uuid": "d48d9a56-357a-b8b6-aff6-97b19ea5c8f9",
+    "slug": "compatibility-update-for-installing-windows-10-version-1703-october-8-2019-d48d9a56-357a-b8b6-aff6-97b19ea5c8f9",
+    "url": "https://support.microsoft.com/help/4519336"
+  },
+  "4519335": {
+    "date": "2019-10-08",
+    "uuid": "e902a551-9237-ff10-6cce-e952bb05622f",
+    "slug": "compatibility-update-for-installing-windows-10-version-1607-october-8-2019-e902a551-9237-ff10-6cce-e952bb05622f",
+    "url": "https://support.microsoft.com/help/4519335"
+  },
+  "4516115": {
+    "date": "2019-09-10",
+    "uuid": "515d29d8-09a1-c457-05df-2fc0ea6de4a7",
+    "slug": "security-update-for-adobe-flash-player-september-10-2019-515d29d8-09a1-c457-05df-2fc0ea6de4a7",
+    "url": "https://support.microsoft.com/help/4516115"
+  },
+  "4493234": {
+    "date": "2013-03-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-march-9-2021-kb4493234",
+    "url": "https://support.microsoft.com/help/4493234"
+  },
+  "4493233": {
+    "date": "2016-03-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-excel-2016-march-9-2021-kb4493233",
+    "url": "https://support.microsoft.com/help/4493233"
+  },
+  "4493225": {
+    "date": "2016-03-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-march-9-2021-kb4493225",
+    "url": "https://support.microsoft.com/help/4493225"
+  },
+  "4493204": {
+    "date": "2013-02-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-february-9-2021-kb4493204",
+    "url": "https://support.microsoft.com/help/4493204"
+  },
+  "4493200": {
+    "date": "2016-03-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-march-9-2021-kb4493200",
+    "url": "https://support.microsoft.com/help/4493200"
   }
 }
