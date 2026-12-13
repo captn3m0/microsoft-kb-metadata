@@ -11519,8 +11519,8 @@
     "url": "https://support.microsoft.com/help/5019758",
     "uuid_any": [
       "0b574ac1-21fe-47fc-ad43-fbbba90e6833",
-      "0fa25141-1e48-4990-b537-c84d269cb4e2",
       "41f54fca-884d-4e86-9509-341106689a34",
+      "4741cd4e-9e08-4879-a56b-b70263aeb8a9",
       "755e1d90-a77d-4609-8b8e-139198367bac"
     ]
   },
@@ -35132,7 +35132,7 @@
     "slug": "kb5122878-windows-10-21h2-22h2-security-update",
     "url": "https://support.microsoft.com/help/5122878",
     "uuid_arm64": [
-      "f7eb9000-ab44-48bb-8094-e1ca3801ff1c",
+      "32b87c4f-f665-42a3-8947-8ad0e638b494",
       "fa59b2dc-025c-4e44-ace0-64b9c6034640"
     ],
     "uuid_x64": [
@@ -38354,12 +38354,14 @@
     "url": "https://support.microsoft.com/help/5126052",
     "uuid_arm64": [
       "0456077b-814c-4cc5-a171-5405af28335c",
+      "3bffb023-6b74-4f07-9144-125d4a835224",
       "7cbb0afd-fa3b-43ca-bca3-494cda4baebb",
       "d1431088-e9e7-45c7-8b67-f0bfd0b2f527"
     ],
     "uuid_x64": [
       "2bcb5934-1515-44d3-898f-fcfe55ce3824",
-      "d7afc73d-c48b-4e9a-8811-080241c5b8bc"
+      "d7afc73d-c48b-4e9a-8811-080241c5b8bc",
+      "f3bfe0d5-fae9-4257-89b5-0062ddceac06"
     ]
   },
   "5126050": {
@@ -38392,8 +38394,7 @@
       "b4a946ae-bc3e-43e1-840c-46a9f2c44007"
     ],
     "uuid_x64": [
-      "7ad18eed-b66e-4c9e-8807-4bcad23c6734",
-      "ad4f5108-d264-4b29-be18-bd927788a84b"
+      "7ad18eed-b66e-4c9e-8807-4bcad23c6734"
     ]
   },
   "5126046": {
@@ -38402,7 +38403,6 @@
     "slug": "september-8-2026-kb5126046-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-10-version-21",
     "url": "https://support.microsoft.com/help/5126046",
     "uuid_any": [
-      "4e36f87e-4da1-4684-bc47-0825980acbb2",
       "cfb58fd4-97c4-4acb-8089-0c4dadb267c7"
     ],
     "uuid_arm64": [
@@ -38410,7 +38410,6 @@
       "9add15bd-ac34-4371-b9ef-98ca915439e5"
     ],
     "uuid_x64": [
-      "0fa60993-a59c-414e-b201-304f63748cc6",
       "cde5752e-f0c5-4caf-8f4d-7b95ae356b4a"
     ]
   },
@@ -38426,7 +38425,6 @@
       "f9695686-243d-44ac-96e5-fb74cd881935"
     ],
     "uuid_x64": [
-      "45ef6b5d-f503-4659-b55e-6f6b4bd79935",
       "bf240013-62db-40d2-916c-8898630563a9"
     ]
   },
@@ -39091,6 +39089,7 @@
     "slug": "kb5082089-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-april-14-2026-0b8e5a40-7904-4462-9790-68599077e583",
     "url": "https://support.microsoft.com/help/5082089",
     "uuid_x64": [
+      "0158fc31-9969-4b98-abee-140001b85e6b",
       "af9f9fe0-6990-416e-8bf5-fe71f7c8d202"
     ],
     "uuid_x86": [
@@ -44510,7 +44509,8 @@
     "slug": "january-14-2025-kb5049617-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-server-2022-fad22808-2252-4ff7-84f8-d0c23f04a867",
     "url": "https://support.microsoft.com/help/5049617",
     "uuid_x64": [
-      "89c8c968-867b-4694-9e8b-b442b852da80"
+      "89c8c968-867b-4694-9e8b-b442b852da80",
+      "f965e950-b407-4134-98e0-41136550feaf"
     ]
   },
   "5050187": {
@@ -44528,7 +44528,7 @@
     "slug": "january-14-2025-kb5049625-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-server-2022-e8295731-34a4-4712-abca-1b01134479d8",
     "url": "https://support.microsoft.com/help/5049625",
     "uuid_x64": [
-      "fb18aede-7e22-451f-95b2-0cf9c721acd2"
+      "6fcb3d37-e34e-4868-ab3d-180f751b0bf2"
     ]
   },
   "5050004": {
@@ -77795,6 +77795,7 @@
       "89bc1215-8f47-4c9f-b8bb-000568ca75e2",
       "8bae51e1-29b4-4ea7-a000-1e5617164ff8",
       "8bd36587-36f0-4234-87e4-c297249911db",
+      "926fb77c-1cf8-4f7f-8239-9b0a4f5f75a5",
       "aec68d11-caf4-4ea5-b3dd-198eaec7eee5",
       "b58b4776-109d-4c15-88e6-7bdea76f3f98",
       "c365a660-8e6a-4554-bca3-a856f5060abe",
@@ -77827,7 +77828,6 @@
       "e8020692-8cd7-4125-a1e5-3fb616e58209",
       "ea2e212b-298a-4edb-93b6-3cbe6030b570",
       "eb2bb2c1-ff9c-452b-b9b7-e4ba574c02d9",
-      "eb76bd82-91cb-4240-bfb3-a8a0777478a5",
       "f43aa149-154f-41b9-a154-f9482e499a9f",
       "f716b542-be91-43b1-b015-0a3ce2d9ee3e",
       "fdde99e0-d805-4c36-987b-4d90c2dc913f"
