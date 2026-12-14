@@ -35133,7 +35133,6 @@
     "slug": "kb5122878-windows-10-21h2-22h2-security-update",
     "url": "https://support.microsoft.com/help/5122878",
     "uuid_arm64": [
-      "32b87c4f-f665-42a3-8947-8ad0e638b494",
       "fa59b2dc-025c-4e44-ace0-64b9c6034640"
     ],
     "uuid_x64": [
@@ -38355,14 +38354,11 @@
     "url": "https://support.microsoft.com/help/5126052",
     "uuid_arm64": [
       "0456077b-814c-4cc5-a171-5405af28335c",
-      "3bffb023-6b74-4f07-9144-125d4a835224",
-      "7cbb0afd-fa3b-43ca-bca3-494cda4baebb",
-      "d1431088-e9e7-45c7-8b67-f0bfd0b2f527"
+      "7cbb0afd-fa3b-43ca-bca3-494cda4baebb"
     ],
     "uuid_x64": [
       "2bcb5934-1515-44d3-898f-fcfe55ce3824",
-      "d7afc73d-c48b-4e9a-8811-080241c5b8bc",
-      "f3bfe0d5-fae9-4257-89b5-0062ddceac06"
+      "d7afc73d-c48b-4e9a-8811-080241c5b8bc"
     ]
   },
   "5126050": {
@@ -89433,5 +89429,47 @@
     "uuid": "42a5c971-bf8f-f99f-a4fc-3e2fdc5edd7b",
     "slug": "description-of-the-security-update-for-the-elevation-of-privilege-vulnerability-in-microsoft-visual-studio-2015-update-3-january-12-2021-42a5c971-bf8f-f99f-a4fc-3e2fdc5edd7b",
     "url": "https://support.microsoft.com/help/4584787"
+  },
+  "4561600": {
+    "date": "2020-06-09",
+    "uuid": "078ce44b-a119-58a2-849b-d356c9cfb4ae",
+    "slug": "security-update-for-adobe-flash-player-june-9-2020-078ce44b-a119-58a2-849b-d356c9cfb4ae",
+    "url": "https://support.microsoft.com/help/4561600"
+  },
+  "4499386": {
+    "date": "2019-05-14",
+    "uuid": "edd1d10a-cc0b-50e7-7a31-18a90c91ba51",
+    "slug": "description-of-the-security-update-for-the-security-feature-bypass-vulnerability-in-microsoft-dynamics-crm-2015-on-premises-version-7-0-may-14-2019-edd1d10a-cc0b-50e7-7a31-18a90c91ba51",
+    "url": "https://support.microsoft.com/help/4499386"
+  },
+  "4498363": {
+    "date": "2019-05-14",
+    "uuid": "7da2c9e0-f198-38d7-e3a4-adc6fa0f033e",
+    "slug": "description-of-the-security-update-for-the-security-feature-bypass-vulnerability-in-microsoft-dynamics-365-on-premises-version-9-0-may-14-2019-7da2c9e0-f198-38d7-e3a4-adc6fa0f033e",
+    "url": "https://support.microsoft.com/help/4498363"
+  },
+  "4497932": {
+    "date": "2019-05-14",
+    "uuid": "9e0a648d-884b-2f7a-f46b-fa88fde47006",
+    "slug": "security-update-for-adobe-flash-player-may-14-2019-9e0a648d-884b-2f7a-f46b-fa88fde47006",
+    "url": "https://support.microsoft.com/help/4497932"
+  },
+  "4486730": {
+    "date": "2013-11-10",
+    "uuid": "bd029fcf-1ee1-7b57-47b4-81ff3395702d",
+    "slug": "description-of-the-security-update-for-word-2013-november-10-2020-bd029fcf-1ee1-7b57-47b4-81ff3395702d",
+    "url": "https://support.microsoft.com/help/4486730"
+  },
+  "4486725": {
+    "date": "2013-11-10",
+    "uuid": "4f97d3bf-fae0-9c7c-59cb-52afd8078a15",
+    "slug": "description-of-the-security-update-for-office-2013-november-10-2020-4f97d3bf-fae0-9c7c-59cb-52afd8078a15",
+    "url": "https://support.microsoft.com/help/4486725"
+  },
+  "4486706": {
+    "date": "2010-11-10",
+    "uuid": "aca4b114-3d69-5084-e89c-bfdb336ba5ec",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-november-10-2020-aca4b114-3d69-5084-e89c-bfdb336ba5ec",
+    "url": "https://support.microsoft.com/help/4486706"
   }
 }
