@@ -89950,5 +89950,23 @@
     "uuid": null,
     "slug": "4493478",
     "url": "https://support.microsoft.com/help/4493478"
+  },
+  "4484258": {
+    "date": "2016-04-14",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-april-14-2020-1",
+    "url": "https://support.microsoft.com/help/4484258"
+  },
+  "4484256": {
+    "date": "2016-02-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-excel-2016-february-11-2020",
+    "url": "https://support.microsoft.com/help/4484256"
+  },
+  "4484250": {
+    "date": "2016-02-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-outlook-2016-february-11-2020",
+    "url": "https://support.microsoft.com/help/4484250"
   }
 }
