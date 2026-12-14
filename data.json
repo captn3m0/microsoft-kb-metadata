@@ -89734,5 +89734,95 @@
     "uuid": "7b2b9a1d-1e84-be87-f444-cb37bc777ee8",
     "slug": "security-update-for-adobe-flash-player-october-13-2020-7b2b9a1d-1e84-be87-f444-cb37bc777ee8",
     "url": "https://support.microsoft.com/help/4580325"
+  },
+  "4484525": {
+    "date": "2020-09-08",
+    "uuid": null,
+    "slug": "4484525",
+    "url": "https://support.microsoft.com/help/4484525"
+  },
+  "4484524": {
+    "date": "2013-10-13",
+    "uuid": "46078209-bbb3-193b-3eb7-5ea6a95d9fb9",
+    "slug": "description-of-the-security-update-for-outlook-2013-october-13-2020-46078209-bbb3-193b-3eb7-5ea6a95d9fb9",
+    "url": "https://support.microsoft.com/help/4484524"
+  },
+  "4484518": {
+    "date": "2013-09-08",
+    "uuid": "1cc2344a-c1db-a8f2-6114-9001cc94b73c",
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-september-8-2020-1cc2344a-c1db-a8f2-6114-9001cc94b73c",
+    "url": "https://support.microsoft.com/help/4484518"
+  },
+  "4484517": {
+    "date": "2013-09-08",
+    "uuid": "3de29030-2945-707a-7cb0-1901dae107d4",
+    "slug": "description-of-the-security-update-for-office-2013-september-8-2020-3de29030-2945-707a-7cb0-1901dae107d4",
+    "url": "https://support.microsoft.com/help/4484517"
+  },
+  "4484515": {
+    "date": "2013-09-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-september-8-2020-1",
+    "url": "https://support.microsoft.com/help/4484515"
+  },
+  "4484513": {
+    "date": "2016-09-08",
+    "uuid": "a85dd2e2-e2d1-b1f0-8344-c70165b4e607",
+    "slug": "description-of-the-security-update-for-office-2016-september-8-2020-a85dd2e2-e2d1-b1f0-8344-c70165b4e607",
+    "url": "https://support.microsoft.com/help/4484513"
+  },
+  "4484510": {
+    "date": "2016-09-08",
+    "uuid": "a44bacf7-13e1-ef96-5eb6-25a72bf4ff19",
+    "slug": "description-of-the-security-update-for-word-2016-september-8-2020-a44bacf7-13e1-ef96-5eb6-25a72bf4ff19",
+    "url": "https://support.microsoft.com/help/4484510"
+  },
+  "4484507": {
+    "date": "2016-09-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-excel-2016-september-8-2020",
+    "url": "https://support.microsoft.com/help/4484507"
+  },
+  "4484498": {
+    "date": "2020-08-11",
+    "uuid": null,
+    "slug": "4484498",
+    "url": "https://support.microsoft.com/help/4484498"
+  },
+  "4484481": {
+    "date": "2013-08-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-august-11-2020",
+    "url": "https://support.microsoft.com/help/4484481"
+  },
+  "4484479": {
+    "date": "2013-08-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-august-11-2020-2",
+    "url": "https://support.microsoft.com/help/4484479"
+  },
+  "4484478": {
+    "date": "2013-08-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-august-11-2020",
+    "url": "https://support.microsoft.com/help/4484478"
+  },
+  "4484475": {
+    "date": "2016-08-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-outlook-2016-august-11-2020",
+    "url": "https://support.microsoft.com/help/4484475"
+  },
+  "4484466": {
+    "date": "2016-09-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-september-8-2020-1",
+    "url": "https://support.microsoft.com/help/4484466"
+  },
+  "4484465": {
+    "date": "2016-08-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-excel-2016-august-11-2020",
+    "url": "https://support.microsoft.com/help/4484465"
   }
 }
