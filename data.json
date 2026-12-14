@@ -89427,5 +89427,11 @@
     "uuid": null,
     "slug": "description-of-the-security-update-for-office-2016-october-13-2020",
     "url": "https://support.microsoft.com/help/4486682"
+  },
+  "4584787": {
+    "date": "2021-01-12",
+    "uuid": "42a5c971-bf8f-f99f-a4fc-3e2fdc5edd7b",
+    "slug": "description-of-the-security-update-for-the-elevation-of-privilege-vulnerability-in-microsoft-visual-studio-2015-update-3-january-12-2021-42a5c971-bf8f-f99f-a4fc-3e2fdc5edd7b",
+    "url": "https://support.microsoft.com/help/4584787"
   }
 }
