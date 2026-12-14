@@ -89489,5 +89489,11 @@
     "uuid": null,
     "slug": "description-of-the-security-update-for-outlook-2016-october-13-2020",
     "url": "https://support.microsoft.com/help/4486671"
+  },
+  "4486692": {
+    "date": "2013-10-13",
+    "uuid": "4f399151-7e21-4fae-645b-ab8bbc13fbd4",
+    "slug": "description-of-the-security-update-for-word-2013-october-13-2020-4f399151-7e21-4fae-645b-ab8bbc13fbd4",
+    "url": "https://support.microsoft.com/help/4486692"
   }
 }
