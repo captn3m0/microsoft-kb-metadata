@@ -90016,5 +90016,65 @@
     "uuid": "bf8b5373-a121-8e60-807b-64943ed41085",
     "slug": "description-of-the-security-update-for-sharepoint-server-2010-office-web-apps-december-8-2020-bf8b5373-a121-8e60-807b-64943ed41085",
     "url": "https://support.microsoft.com/help/4486704"
+  },
+  "4493238": {
+    "date": "2013-03-09",
+    "uuid": "6187428e-2f03-fa0b-e172-b401bae3d0b3",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-march-9-2021-kb4493238-6187428e-2f03-fa0b-e172-b401bae3d0b3",
+    "url": "https://support.microsoft.com/help/4493238"
+  },
+  "4493228": {
+    "date": "2013-03-09",
+    "uuid": "1840e415-f0b4-004b-e879-463f3d756627",
+    "slug": "description-of-the-security-update-for-office-2013-march-9-2021-kb4493228-1840e415-f0b4-004b-e879-463f3d756627",
+    "url": "https://support.microsoft.com/help/4493228"
+  },
+  "4493210": {
+    "date": "2013-02-09",
+    "uuid": "acb52a51-bd4f-e06d-3d93-0016e7d4c6bb",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-february-9-2021-kb4493210-acb52a51-bd4f-e06d-3d93-0016e7d4c6bb",
+    "url": "https://support.microsoft.com/help/4493210"
+  },
+  "4493203": {
+    "date": "2013-03-09",
+    "uuid": "8104cb2b-210d-16a4-465d-935659c364ec",
+    "slug": "description-of-the-security-update-for-office-2013-march-9-2021-kb4493203-8104cb2b-210d-16a4-465d-935659c364ec",
+    "url": "https://support.microsoft.com/help/4493203"
+  },
+  "4493176": {
+    "date": "2013-01-12",
+    "uuid": "3aea9353-77b0-3880-3a1f-c23f42ef89d7",
+    "slug": "description-of-the-security-update-for-excel-2013-january-12-2021-3aea9353-77b0-3880-3a1f-c23f42ef89d7",
+    "url": "https://support.microsoft.com/help/4493176"
+  },
+  "4493175": {
+    "date": "2013-01-12",
+    "uuid": "1e6928f7-d503-b1db-b413-a6a92ff6d55c",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-january-12-2021-1e6928f7-d503-b1db-b413-a6a92ff6d55c",
+    "url": "https://support.microsoft.com/help/4493175"
+  },
+  "4493139": {
+    "date": "2013-12-08",
+    "uuid": "e1743ea2-4854-a2a1-9da6-cd6a1c0ccfd4",
+    "slug": "description-of-the-security-update-for-excel-2013-december-8-2020-e1743ea2-4854-a2a1-9da6-cd6a1c0ccfd4",
+    "url": "https://support.microsoft.com/help/4493139"
+  },
+  "4493138": {
+    "date": "2013-12-08",
+    "uuid": "1ca9c890-affe-0e0c-8913-918be0e510a7",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-december-8-2020-1ca9c890-affe-0e0c-8913-918be0e510a7",
+    "url": "https://support.microsoft.com/help/4493138"
+  },
+  "4484264": {
+    "date": "2013-02-11",
+    "uuid": "8fe51c75-6d02-8683-0d81-c8e813b93360",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-february-11-2020-8fe51c75-6d02-8683-0d81-c8e813b93360",
+    "url": "https://support.microsoft.com/help/4484264"
+  },
+  "4484260": {
+    "date": "2013-04-14",
+    "uuid": "a32ce893-a970-be62-6dd7-da12d9872b2f",
+    "slug": "description-of-the-security-update-for-office-2013-april-14-2020-a32ce893-a970-be62-6dd7-da12d9872b2f",
+    "url": "https://support.microsoft.com/help/4484260"
   }
 }
