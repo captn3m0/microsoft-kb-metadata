@@ -90173,5 +90173,23 @@
     "uuid": null,
     "slug": "description-of-the-security-update-for-excel-2016-october-8-2019",
     "url": "https://support.microsoft.com/help/4484112"
+  },
+  "4562053": {
+    "date": "2020-06-09",
+    "uuid": "959b23ea-3f8b-46b7-a33e-b600105fd139",
+    "slug": "description-of-the-security-update-for-the-elevation-of-privilege-vulnerability-in-microsoft-visual-studio-2015-update-3-june-9-2020-959b23ea-3f8b-46b7-a33e-b600105fd139",
+    "url": "https://support.microsoft.com/help/4562053"
+  },
+  "4484488": {
+    "date": "2013-09-08",
+    "uuid": "046a1eae-e6dc-baef-9963-11eebf57d384",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-september-8-2020-046a1eae-e6dc-baef-9963-11eebf57d384",
+    "url": "https://support.microsoft.com/help/4484488"
+  },
+  "4484487": {
+    "date": "2020-08-11",
+    "uuid": null,
+    "slug": "4484487",
+    "url": "https://support.microsoft.com/help/4484487"
   }
 }
