@@ -90149,5 +90149,29 @@
     "uuid": null,
     "slug": "description-of-the-security-update-for-excel-2016-november-12-2019",
     "url": "https://support.microsoft.com/help/4484144"
+  },
+  "4484381": {
+    "date": "2020-07-14",
+    "uuid": "e535bf72-9bbb-ea80-b6a2-a55dde4d114d",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-office-web-apps-july-14-2020-e535bf72-9bbb-ea80-b6a2-a55dde4d114d",
+    "url": "https://support.microsoft.com/help/4484381"
+  },
+  "4484374": {
+    "date": "2010-07-14",
+    "uuid": "c4386e82-4e45-4a84-0958-a007e6e630f3",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-july-14-2020-c4386e82-4e45-4a84-0958-a007e6e630f3",
+    "url": "https://support.microsoft.com/help/4484374"
+  },
+  "4484113": {
+    "date": "2016-11-12",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-november-12-2019-1",
+    "url": "https://support.microsoft.com/help/4484113"
+  },
+  "4484112": {
+    "date": "2016-10-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-excel-2016-october-8-2019",
+    "url": "https://support.microsoft.com/help/4484112"
   }
 }
