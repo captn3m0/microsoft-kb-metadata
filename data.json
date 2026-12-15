@@ -90238,5 +90238,53 @@
     "uuid": "a4778d59-5ac5-87ac-7773-d1128d0f4813",
     "slug": "description-of-the-security-update-for-excel-2013-march-9-2021-kb4493239-a4778d59-5ac5-87ac-7773-d1128d0f4813",
     "url": "https://support.microsoft.com/help/4493239"
+  },
+  "4484363": {
+    "date": "2013-07-14",
+    "uuid": "d0ccf0cc-1343-6564-4a25-5686ee1681b4",
+    "slug": "description-of-the-security-update-for-outlook-2013-july-14-2020-d0ccf0cc-1343-6564-4a25-5686ee1681b4",
+    "url": "https://support.microsoft.com/help/4484363"
+  },
+  "4484361": {
+    "date": "2013-06-09",
+    "uuid": "28262439-59f4-2a2d-b41a-024af17f5124",
+    "slug": "description-of-the-security-update-for-word-2013-june-9-2020-28262439-59f4-2a2d-b41a-024af17f5124",
+    "url": "https://support.microsoft.com/help/4484361"
+  },
+  "4484359": {
+    "date": "2020-08-11",
+    "uuid": null,
+    "slug": "4484359",
+    "url": "https://support.microsoft.com/help/4484359"
+  },
+  "4484354": {
+    "date": "2020-08-11",
+    "uuid": null,
+    "slug": "4484354",
+    "url": "https://support.microsoft.com/help/4484354"
+  },
+  "4484351": {
+    "date": "2013-06-09",
+    "uuid": "104d66f9-a406-9847-bf9b-2b6980c7668d",
+    "slug": "description-of-the-security-update-for-office-2013-june-9-2020-104d66f9-a406-9847-bf9b-2b6980c7668d",
+    "url": "https://support.microsoft.com/help/4484351"
+  },
+  "4484322": {
+    "date": "2013-04-14",
+    "uuid": "2178c1da-0f1d-145f-b099-52a768940f5e",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-april-14-2020-2178c1da-0f1d-145f-b099-52a768940f5e",
+    "url": "https://support.microsoft.com/help/4484322"
+  },
+  "4484321": {
+    "date": "2013-04-14",
+    "uuid": "9495ec61-88c9-0eca-f4b1-848b46d21efe",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-april-14-2020-9495ec61-88c9-0eca-f4b1-848b46d21efe",
+    "url": "https://support.microsoft.com/help/4484321"
+  },
+  "4484319": {
+    "date": "2013-04-14",
+    "uuid": "7f190dc5-4145-fda4-cf64-5706a56485e4",
+    "slug": "description-of-the-security-update-for-word-2013-april-14-2020-7f190dc5-4145-fda4-cf64-5706a56485e4",
+    "url": "https://support.microsoft.com/help/4484319"
   }
 }
