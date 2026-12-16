@@ -90329,5 +90329,11 @@
     "uuid": "73e1ecb9-8942-8826-bf10-edb2daf2b4d8",
     "slug": "description-of-the-security-update-for-word-2013-july-14-2020-73e1ecb9-8942-8826-bf10-edb2daf2b4d8",
     "url": "https://support.microsoft.com/help/4484446"
+  },
+  "4493211": {
+    "date": "2013-02-09",
+    "uuid": "d7481d05-31c1-4568-1a09-f2bc4721bf38",
+    "slug": "description-of-the-security-update-for-excel-2013-february-9-2021-kb4493211-d7481d05-31c1-4568-1a09-f2bc4721bf38",
+    "url": "https://support.microsoft.com/help/4493211"
   }
 }
