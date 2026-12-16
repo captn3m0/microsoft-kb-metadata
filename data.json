@@ -90286,5 +90286,17 @@
     "uuid": "7f190dc5-4145-fda4-cf64-5706a56485e4",
     "slug": "description-of-the-security-update-for-word-2013-april-14-2020-7f190dc5-4145-fda4-cf64-5706a56485e4",
     "url": "https://support.microsoft.com/help/4484319"
+  },
+  "4484099": {
+    "date": "2013-09-10",
+    "uuid": "612f454a-d058-9df0-ed0e-1671a71718ce",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-september-10-2019-612f454a-d058-9df0-ed0e-1671a71718ce",
+    "url": "https://support.microsoft.com/help/4484099"
+  },
+  "4484098": {
+    "date": "2013-09-10",
+    "uuid": "b109587b-7438-eede-c3ae-2bb0be58c2df",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-september-10-2019-b109587b-7438-eede-c3ae-2bb0be58c2df",
+    "url": "https://support.microsoft.com/help/4484098"
   }
 }
