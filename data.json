@@ -90472,5 +90472,11 @@
     "uuid": "b9234841-e52e-b87f-f77d-d10305ca285a",
     "slug": "description-of-the-security-update-for-office-2013-november-12-2019-b9234841-e52e-b87f-f77d-d10305ca285a",
     "url": "https://support.microsoft.com/help/4484152"
+  },
+  "4484410": {
+    "date": "2013-06-09",
+    "uuid": "23efecd4-b8b6-e6ee-acad-d41298dc001c",
+    "slug": "description-of-the-security-update-for-excel-2013-june-9-2020-23efecd4-b8b6-e6ee-acad-d41298dc001c",
+    "url": "https://support.microsoft.com/help/4484410"
   }
 }
