@@ -38353,11 +38353,9 @@
     "slug": "september-8-2026-kb5126052-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-11-version",
     "url": "https://support.microsoft.com/help/5126052",
     "uuid_arm64": [
-      "0456077b-814c-4cc5-a171-5405af28335c",
       "7cbb0afd-fa3b-43ca-bca3-494cda4baebb"
     ],
     "uuid_x64": [
-      "2bcb5934-1515-44d3-898f-fcfe55ce3824",
       "d7afc73d-c48b-4e9a-8811-080241c5b8bc"
     ]
   },
@@ -39012,7 +39010,6 @@
     "slug": "kb5099542-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-july-14-2026",
     "url": "https://support.microsoft.com/help/5099542",
     "uuid_x64": [
-      "27f8c7c1-52c2-4395-bf75-0adfca3d854c",
       "55062eed-b099-4162-8912-2ec8fffc0a8c"
     ],
     "uuid_x86": [
@@ -39034,7 +39031,6 @@
     "slug": "kb5094141-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-june-9-2026-0fbc1ccd-8a30-46b5-9202-d3dd1b112526",
     "url": "https://support.microsoft.com/help/5094141",
     "uuid_x64": [
-      "a5501aa9-aad8-4dc4-922b-23b02e4fe0bf",
       "c095b8d9-f249-47ed-bbda-72d3ef0f0d5c"
     ],
     "uuid_x86": [
@@ -39086,7 +39082,6 @@
     "slug": "kb5082089-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-april-14-2026-0b8e5a40-7904-4462-9790-68599077e583",
     "url": "https://support.microsoft.com/help/5082089",
     "uuid_x64": [
-      "0158fc31-9969-4b98-abee-140001b85e6b",
       "af9f9fe0-6990-416e-8bf5-fe71f7c8d202"
     ],
     "uuid_x86": [
@@ -39153,7 +39148,6 @@
     "slug": "kb5075902-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-february-10-2026-55aac2aa-95c3-43d7-9e1e-e9be5c28dd5c",
     "url": "https://support.microsoft.com/help/5075902",
     "uuid_x64": [
-      "064da798-e482-4953-820d-c824e8b6f93e",
       "a03b4ebb-74d5-4f2b-beee-62f685b94c8b"
     ],
     "uuid_x86": [
