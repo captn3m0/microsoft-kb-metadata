@@ -90376,5 +90376,59 @@
     "uuid": "50923f46-9d11-772d-bb6b-abd2effa97c8",
     "slug": "description-of-the-security-update-for-excel-2013-february-11-2020-50923f46-9d11-772d-bb6b-abd2effa97c8",
     "url": "https://support.microsoft.com/help/4484265"
+  },
+  "4484383": {
+    "date": "2010-05-12",
+    "uuid": "8a7fa066-884b-7b25-9276-254c81d86c7d",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-may-12-2020-8a7fa066-884b-7b25-9276-254c81d86c7d",
+    "url": "https://support.microsoft.com/help/4484383"
+  },
+  "4484365": {
+    "date": "2013-05-12",
+    "uuid": "bcde2ec0-9cef-52db-2b0d-bf317e546eb8",
+    "slug": "description-of-the-security-update-for-excel-2013-may-12-2020-bcde2ec0-9cef-52db-2b0d-bf317e546eb8",
+    "url": "https://support.microsoft.com/help/4484365"
+  },
+  "4484300": {
+    "date": "2016-04-14",
+    "uuid": "b0af74cc-d5fc-4144-1d4d-06c4db0e5ba5",
+    "slug": "description-of-the-security-update-for-word-2016-april-14-2020-b0af74cc-d5fc-4144-1d4d-06c4db0e5ba5",
+    "url": "https://support.microsoft.com/help/4484300"
+  },
+  "4484297": {
+    "date": "2010-04-14",
+    "uuid": "74407f08-0d41-bebe-3307-66dec5028b30",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-april-14-2020-74407f08-0d41-bebe-3307-66dec5028b30",
+    "url": "https://support.microsoft.com/help/4484297"
+  },
+  "4484283": {
+    "date": "2013-04-14",
+    "uuid": "11dd9d10-034c-6270-85b1-9580930c08a5",
+    "slug": "description-of-the-security-update-for-excel-2013-april-14-2020-11dd9d10-034c-6270-85b1-9580930c08a5",
+    "url": "https://support.microsoft.com/help/4484283"
+  },
+  "4484282": {
+    "date": "2013-03-10",
+    "uuid": "e36d7c32-c6eb-e922-6248-c7265250ef38",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-march-10-2020-e36d7c32-c6eb-e922-6248-c7265250ef38",
+    "url": "https://support.microsoft.com/help/4484282"
+  },
+  "4484242": {
+    "date": "2010-03-10",
+    "uuid": "b44cfce4-63d1-ccbe-2cd3-44eb919fb57b",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-march-10-2020-b44cfce4-63d1-ccbe-2cd3-44eb919fb57b",
+    "url": "https://support.microsoft.com/help/4484242"
+  },
+  "4484234": {
+    "date": "2013-01-14",
+    "uuid": "d8ef8d50-5423-e722-9e69-ce4142d5a826",
+    "slug": "description-of-the-security-update-for-excel-2013-january-14-2020-d8ef8d50-5423-e722-9e69-ce4142d5a826",
+    "url": "https://support.microsoft.com/help/4484234"
+  },
+  "4484229": {
+    "date": "2013-04-14",
+    "uuid": "1e5e1696-d644-a451-07c5-9d3018f413ee",
+    "slug": "description-of-the-security-update-for-office-2013-april-14-2020-1e5e1696-d644-a451-07c5-9d3018f413ee",
+    "url": "https://support.microsoft.com/help/4484229"
   }
 }
