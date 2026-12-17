@@ -90364,5 +90364,17 @@
     "uuid": "c8359743-7042-bb9c-65ef-d537b50e89fb",
     "slug": "security-update-for-adobe-flash-player-march-12-2019-c8359743-7042-bb9c-65ef-d537b50e89fb",
     "url": "https://support.microsoft.com/help/4489907"
+  },
+  "4484268": {
+    "date": "2016-03-10",
+    "uuid": "b0368f8b-4049-f5b4-3e97-ee88e8171dfa",
+    "slug": "description-of-the-security-update-for-word-2016-march-10-2020-b0368f8b-4049-f5b4-3e97-ee88e8171dfa",
+    "url": "https://support.microsoft.com/help/4484268"
+  },
+  "4484265": {
+    "date": "2013-02-11",
+    "uuid": "50923f46-9d11-772d-bb6b-abd2effa97c8",
+    "slug": "description-of-the-security-update-for-excel-2013-february-11-2020-50923f46-9d11-772d-bb6b-abd2effa97c8",
+    "url": "https://support.microsoft.com/help/4484265"
   }
 }
