@@ -57325,6 +57325,7 @@
     "slug": "kb5005260-servicing-stack-update-for-windows-10-version-2004-20h2-and-21h1-august-10-2021-ec4c5daa-2cec-4b06-be93-037f150fe3ba",
     "url": "https://support.microsoft.com/help/5005260",
     "uuid_arm64": [
+      "2058577f-59d5-4ee7-8e97-6f5d2e4eb838",
       "f07d7cab-4e02-4d23-af2b-06ae6a6eb540"
     ],
     "uuid_x64": [
@@ -57724,10 +57725,10 @@
     "slug": "servicing-stack-update-for-windows-10-version-2004-and-20h2-january-12-2021-c8a86bf7-6d49-b7fe-4369-44b1429b33cf",
     "url": "https://support.microsoft.com/help/4598481",
     "uuid_arm64": [
+      "c9c0ef8b-c6ba-4641-9d68-a4b84419ebe4",
       "cde129e3-71d4-47f8-845f-50eb556e056a"
     ],
     "uuid_x64": [
-      "21d537db-933e-4f33-a50a-19fab7dd624c",
       "63805296-e2c1-4ccc-ab70-1b5e1e487cbf"
     ],
     "uuid_x86": [
@@ -59803,7 +59804,8 @@
       "c3ec2e6a-e806-459c-a277-e6a46b7f125d"
     ],
     "uuid_x64": [
-      "970f2eb9-a396-42be-9252-3b50f9d7c174"
+      "970f2eb9-a396-42be-9252-3b50f9d7c174",
+      "a5631487-d6ea-4989-aa1b-72c2cdfb9780"
     ],
     "uuid_x86": [
       "20314e1f-9ed1-458d-815d-a873cfa0b875",
@@ -61231,11 +61233,11 @@
     "slug": "servicing-stack-update-for-windows-10-version-1903-and-1909-october-13-2020-f006dd0b-2d56-90f2-3a31-d0ee7b59dc27",
     "url": "https://support.microsoft.com/help/4577670",
     "uuid_arm64": [
+      "cf13c08c-6fd4-4f37-8fbe-9ac4ec7b8d6a",
       "f543be31-8dd3-4bd1-ba24-ad5c5b2f8824"
     ],
     "uuid_x64": [
-      "3d95c338-2392-4700-9f1e-3042198b41d2",
-      "3dc6679d-308d-4eca-88f7-a9b93c1e297f"
+      "3d95c338-2392-4700-9f1e-3042198b41d2"
     ],
     "uuid_x86": [
       "7ec30df6-d084-48e4-9bae-681f9c713afd",
@@ -61500,7 +61502,8 @@
       "f5f99fee-3872-4597-a62e-552c58479aae"
     ],
     "uuid_x64": [
-      "a6eb569f-6dc0-4753-a9af-094eef0a8904"
+      "a6eb569f-6dc0-4753-a9af-094eef0a8904",
+      "d26a5563-e55c-4885-809c-1a729ab17e71"
     ],
     "uuid_x86": [
       "0f7b833c-c87e-47b0-8d74-4cc80d08af8d",
@@ -61820,6 +61823,7 @@
       "ec3ac391-53b3-4991-8d34-3145d2f76d92"
     ],
     "uuid_x64": [
+      "245a4e34-3286-4386-a9e6-4b30771451cc",
       "762fe85d-e528-4bc4-95fb-799b7c60f427"
     ],
     "uuid_x86": [
