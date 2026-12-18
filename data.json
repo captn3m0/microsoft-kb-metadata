@@ -90567,5 +90567,29 @@
     "uuid": "408b7b88-8b3d-092b-a321-5917c1a92502",
     "slug": "description-of-the-security-update-for-excel-2013-november-12-2019-408b7b88-8b3d-092b-a321-5917c1a92502",
     "url": "https://support.microsoft.com/help/4484158"
+  },
+  "4475607": {
+    "date": "2013-09-10",
+    "uuid": "0d171ba2-2eba-a2ca-a54d-c0f568de6bcc",
+    "slug": "description-of-the-security-update-for-office-2013-september-10-2019-0d171ba2-2eba-a2ca-a54d-c0f568de6bcc",
+    "url": "https://support.microsoft.com/help/4475607"
+  },
+  "4475602": {
+    "date": "2020-03-10",
+    "uuid": "9e6841a3-f102-9f21-230c-efa05a10f0ec",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-office-web-apps-march-10-2020-9e6841a3-f102-9f21-230c-efa05a10f0ec",
+    "url": "https://support.microsoft.com/help/4475602"
+  },
+  "4475538": {
+    "date": "2016-08-13",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-august-13-2019",
+    "url": "https://support.microsoft.com/help/4475538"
+  },
+  "4475522": {
+    "date": "2013-07-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-july-9-2019",
+    "url": "https://support.microsoft.com/help/4475522"
   }
 }
