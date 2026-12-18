@@ -90526,5 +90526,41 @@
     "uuid": null,
     "slug": "description-of-the-security-update-for-outlook-2016-august-13-2019",
     "url": "https://support.microsoft.com/help/4475553"
+  },
+  "4484227": {
+    "date": "2013-01-14",
+    "uuid": "48bcd9e4-09ee-0fc9-62dc-2d74bd0fe192",
+    "slug": "description-of-the-security-update-for-office-2013-january-14-2020-48bcd9e4-09ee-0fc9-62dc-2d74bd0fe192",
+    "url": "https://support.microsoft.com/help/4484227"
+  },
+  "4484190": {
+    "date": "2013-12-10",
+    "uuid": "a798acf6-1cf5-cd5a-741d-5044d04075f5",
+    "slug": "description-of-the-security-update-for-excel-2013-december-10-2019-a798acf6-1cf5-cd5a-741d-5044d04075f5",
+    "url": "https://support.microsoft.com/help/4484190"
+  },
+  "4484186": {
+    "date": "2013-12-10",
+    "uuid": "1336a96e-a965-d598-80e9-85d70a9b9474",
+    "slug": "description-of-the-security-update-for-office-2013-december-10-2019-1336a96e-a965-d598-80e9-85d70a9b9474",
+    "url": "https://support.microsoft.com/help/4484186"
+  },
+  "4484184": {
+    "date": "2013-12-10",
+    "uuid": "d700a784-570e-28a8-36d7-71846e935a60",
+    "slug": "description-of-the-security-update-for-office-2013-december-10-2019-d700a784-570e-28a8-36d7-71846e935a60",
+    "url": "https://support.microsoft.com/help/4484184"
+  },
+  "4484169": {
+    "date": "2016-12-10",
+    "uuid": "1e0ea0e6-9347-3552-fee9-a6822cc7fad1",
+    "slug": "description-of-the-security-update-for-word-2016-december-10-2019-1e0ea0e6-9347-3552-fee9-a6822cc7fad1",
+    "url": "https://support.microsoft.com/help/4484169"
+  },
+  "4484158": {
+    "date": "2013-11-12",
+    "uuid": "408b7b88-8b3d-092b-a321-5917c1a92502",
+    "slug": "description-of-the-security-update-for-excel-2013-november-12-2019-408b7b88-8b3d-092b-a321-5917c1a92502",
+    "url": "https://support.microsoft.com/help/4484158"
   }
 }
