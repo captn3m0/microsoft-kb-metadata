@@ -90602,5 +90602,35 @@
     "uuid": null,
     "slug": "description-of-the-security-update-for-excel-2016-july-9-2019",
     "url": "https://support.microsoft.com/help/4475513"
+  },
+  "4486694": {
+    "date": "2013-10-13",
+    "uuid": "beb79c46-debe-8f76-4179-7e5dffd7ee3e",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-october-13-2020-beb79c46-debe-8f76-4179-7e5dffd7ee3e",
+    "url": "https://support.microsoft.com/help/4486694"
+  },
+  "4486688": {
+    "date": "2020-10-13",
+    "uuid": null,
+    "slug": "4486688",
+    "url": "https://support.microsoft.com/help/4486688"
+  },
+  "4486664": {
+    "date": "2010-09-08",
+    "uuid": "0790c360-bd50-2629-1685-ccb66109c997",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-september-8-2020-0790c360-bd50-2629-1685-ccb66109c997",
+    "url": "https://support.microsoft.com/help/4486664"
+  },
+  "4486661": {
+    "date": "2020-09-08",
+    "uuid": "89d3fce2-0077-227e-fa8c-da79b4bae62f",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-office-web-apps-september-8-2020-89d3fce2-0077-227e-fa8c-da79b4bae62f",
+    "url": "https://support.microsoft.com/help/4486661"
+  },
+  "4484449": {
+    "date": "2020-08-11",
+    "uuid": null,
+    "slug": "4484449",
+    "url": "https://support.microsoft.com/help/4484449"
   }
 }
