@@ -90633,5 +90633,11 @@
     "uuid": null,
     "slug": "4484449",
     "url": "https://support.microsoft.com/help/4484449"
+  },
+  "4519337": {
+    "date": "2019-10-08",
+    "uuid": "146da8c8-efba-af54-ec7d-f16312331eef",
+    "slug": "compatibility-update-for-installing-windows-10-version-1809-october-8-2019-146da8c8-efba-af54-ec7d-f16312331eef",
+    "url": "https://support.microsoft.com/help/4519337"
   }
 }
