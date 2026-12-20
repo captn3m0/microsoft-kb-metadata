@@ -90644,5 +90644,47 @@
     "uuid": "1f95e126-04ad-575d-713c-7211b65346e4",
     "slug": "description-of-the-security-update-for-word-2016-july-14-2020-1f95e126-04ad-575d-713c-7211b65346e4",
     "url": "https://support.microsoft.com/help/4484438"
+  },
+  "4484411": {
+    "date": "2013-07-14",
+    "uuid": "b5725123-e680-b09a-0bc1-6485bd8c9742",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-july-14-2020-b5725123-e680-b09a-0bc1-6485bd8c9742",
+    "url": "https://support.microsoft.com/help/4484411"
+  },
+  "4484409": {
+    "date": "2013-06-09",
+    "uuid": "d8ca1686-98ec-c5aa-bdaf-faa8bdd4b286",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-june-9-2020-d8ca1686-98ec-c5aa-bdaf-faa8bdd4b286",
+    "url": "https://support.microsoft.com/help/4484409"
+  },
+  "4484396": {
+    "date": "2016-06-09",
+    "uuid": "5191776b-cfb2-8810-5e4b-2fa0179e0352",
+    "slug": "description-of-the-security-update-for-word-2016-june-9-2020-5191776b-cfb2-8810-5e4b-2fa0179e0352",
+    "url": "https://support.microsoft.com/help/4484396"
+  },
+  "4484364": {
+    "date": "2013-05-12",
+    "uuid": "af5ca20c-6a1a-bf4e-2656-b88ae29f46ac",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-may-12-2020-af5ca20c-6a1a-bf4e-2656-b88ae29f46ac",
+    "url": "https://support.microsoft.com/help/4484364"
+  },
+  "4484296": {
+    "date": "2020-04-14",
+    "uuid": "9a35a3fd-11b9-bcea-d0a3-1b8646c3f434",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-office-web-apps-april-14-2020-9a35a3fd-11b9-bcea-d0a3-1b8646c3f434",
+    "url": "https://support.microsoft.com/help/4484296"
+  },
+  "4484231": {
+    "date": "2013-03-10",
+    "uuid": "8280cb67-670b-060c-77ff-a4b1c7c00324",
+    "slug": "description-of-the-security-update-for-word-2013-march-10-2020-8280cb67-670b-060c-77ff-a4b1c7c00324",
+    "url": "https://support.microsoft.com/help/4484231"
+  },
+  "4484122": {
+    "date": "2019-10-08",
+    "uuid": null,
+    "slug": "4484122",
+    "url": "https://support.microsoft.com/help/4484122"
   }
 }
