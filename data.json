@@ -19292,7 +19292,8 @@
       "85e7379e-80f7-4259-9986-6bdbc48e5f4f"
     ],
     "uuid_x64": [
-      "88b49b93-5dd4-40a1-9ee6-f6423e271903"
+      "88b49b93-5dd4-40a1-9ee6-f6423e271903",
+      "c2625bb5-0968-42dd-9510-36e0ba6763ed"
     ]
   },
   "3138327": {
@@ -21755,7 +21756,8 @@
     "slug": "ms12-072-vulnerabilities-in-windows-shell-could-allow-remote-code-execution-november-13-2012-22bc1276-1c12-f19e-7271-4b8fed192454",
     "url": "https://support.microsoft.com/help/2727528",
     "uuid_any": [
-      "086a5afb-72d8-40e6-8685-94f37a73914c"
+      "086a5afb-72d8-40e6-8685-94f37a73914c",
+      "1eb507be-2040-4eeb-803d-abc55700b715"
     ]
   },
   "2733829": {
@@ -22061,8 +22063,7 @@
     "slug": "ms13-027-vulnerabilities-in-kernel-mode-drivers-could-allow-elevation-of-privilege-march-12-2013-2e746e79-4451-7686-5f79-365dcffeb1bf",
     "url": "https://support.microsoft.com/help/2807986",
     "uuid_any": [
-      "bec67f2f-7a02-489d-814c-08f385be0e62",
-      "fd51679a-fe56-4ca0-a4ac-cabf2d3f44be"
+      "bec67f2f-7a02-489d-814c-08f385be0e62"
     ]
   },
   "2817183": {
@@ -24684,8 +24685,7 @@
     "slug": "ms12-043-description-of-the-security-update-for-xml-core-services-4-0-july-10-2012-9a26f9cd-be7a-37cd-5b24-bfd7dca4c092",
     "url": "https://support.microsoft.com/help/2721691",
     "uuid_any": [
-      "28afb215-0cd3-471a-8b2d-03dc50474c04",
-      "759f0039-ef07-4c2d-bf6f-daf5e084ddf8"
+      "28afb215-0cd3-471a-8b2d-03dc50474c04"
     ],
     "uuid_ia64": [
       "8786e1f0-a18f-40a4-ad52-920ca9d4ba4a"
@@ -25971,7 +25971,6 @@
     "slug": "ms10-083-description-of-the-security-update-for-windows-shell-october-12-2010-7d9e84e5-cae5-45f1-409b-8f8004687e81",
     "url": "https://support.microsoft.com/help/979688",
     "uuid_ia64": [
-      "477abbba-d30e-4c82-9871-8c6348f83478",
       "9da8e0e2-1dcb-4cb5-9cbf-867e3051bb08"
     ]
   },
@@ -84446,9 +84445,7 @@
     "slug": "ms10-033-description-of-the-security-update-for-asycfilt-dll-com-component-june-8-2010-ac9ad4b2-4289-33d3-5796-fbfaab0a274f",
     "url": "https://support.microsoft.com/help/979482",
     "uuid_ia64": [
-      "30b9cea6-6c37-4be0-b36b-467e893838f4",
-      "8156143d-818f-49e5-8e6b-b5951afa8bea",
-      "d532d837-bb1c-4754-8a62-1d800c43ad62"
+      "30b9cea6-6c37-4be0-b36b-467e893838f4"
     ]
   },
   "980218": {
@@ -84996,7 +84993,8 @@
       "c875469f-7dc4-4841-8b9a-a4c28be4f06d"
     ],
     "uuid_ia64": [
-      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9"
+      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9",
+      "9267dc0d-a85c-458f-866a-98e5bdd53bdd"
     ],
     "uuid_x64": [
       "ee106fca-ca29-4a90-976d-4efb22c5efe8"
@@ -85008,6 +85006,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/958644",
     "uuid_ia64": [
+      "0b8bea98-be70-41f8-9861-e924dd7d0071",
       "1e806ffe-574e-4ea5-b274-e22d63a5fbef"
     ],
     "uuid_x64": [
@@ -85068,7 +85067,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/927978",
     "uuid_any": [
-      "95a13763-d07b-4bd1-9a31-b38435ce259d"
+      "3dc8aa5a-f09e-4c2b-9b7d-589561dac2ec"
     ]
   },
   "911280": {
