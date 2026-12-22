@@ -90726,5 +90726,17 @@
     "uuid": "d259b47d-debe-b5cc-4c47-5c364ed9ed03",
     "slug": "description-of-the-security-update-for-outlook-2013-april-14-2020-d259b47d-debe-b5cc-4c47-5c364ed9ed03",
     "url": "https://support.microsoft.com/help/4484281"
+  },
+  "4486696": {
+    "date": "2013-12-08",
+    "uuid": "3c103524-010a-74ff-1390-e3055db89b07",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-december-8-2020-3c103524-010a-74ff-1390-e3055db89b07",
+    "url": "https://support.microsoft.com/help/4486696"
+  },
+  "4475527": {
+    "date": "2019-07-09",
+    "uuid": null,
+    "slug": "4475527",
+    "url": "https://support.microsoft.com/help/4475527"
   }
 }
