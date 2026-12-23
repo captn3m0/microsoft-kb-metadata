@@ -90750,5 +90750,11 @@
     "uuid": "11fbf063-0fab-ce22-18de-911c518ac1c2",
     "slug": "description-of-the-security-update-for-sharepoint-server-2010-june-9-2020-11fbf063-0fab-ce22-18de-911c518ac1c2",
     "url": "https://support.microsoft.com/help/4484414"
+  },
+  "4464597": {
+    "date": "2013-06-11",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-june-11-2019",
+    "url": "https://support.microsoft.com/help/4464597"
   }
 }
