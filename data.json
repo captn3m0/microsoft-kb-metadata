@@ -90735,5 +90735,11 @@
     "uuid": null,
     "slug": "4475527",
     "url": "https://support.microsoft.com/help/4475527"
+  },
+  "4464599": {
+    "date": "2013-08-13",
+    "uuid": "4f03662a-15df-9589-eb2b-a1111d8da918",
+    "slug": "description-of-the-security-update-for-office-2013-august-13-2019-4f03662a-15df-9589-eb2b-a1111d8da918",
+    "url": "https://support.microsoft.com/help/4464599"
   }
 }
