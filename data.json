@@ -90849,5 +90849,17 @@
     "uuid": "da53b292-c6ac-35a1-d889-a5435cfec106",
     "slug": "description-of-the-security-update-for-outlook-2013-august-13-2019-da53b292-c6ac-35a1-d889-a5435cfec106",
     "url": "https://support.microsoft.com/help/4475563"
+  },
+  "4475558": {
+    "date": "2013-10-08",
+    "uuid": "6df6a482-cd18-c444-f560-2801fa47b3e2",
+    "slug": "description-of-the-security-update-for-office-2013-october-8-2019-6df6a482-cd18-c444-f560-2801fa47b3e2",
+    "url": "https://support.microsoft.com/help/4475558"
+  },
+  "4475540": {
+    "date": "2016-08-13",
+    "uuid": "b2c6749f-920f-7c6d-1693-e92cd9ee00ee",
+    "slug": "description-of-the-security-update-for-word-2016-august-13-2019-b2c6749f-920f-7c6d-1693-e92cd9ee00ee",
+    "url": "https://support.microsoft.com/help/4475540"
   }
 }
