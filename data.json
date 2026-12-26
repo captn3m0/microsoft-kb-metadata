@@ -90762,5 +90762,77 @@
     "uuid": null,
     "slug": "description-of-the-security-update-for-office-2016-may-14-2019",
     "url": "https://support.microsoft.com/help/4464551"
+  },
+  "4464511": {
+    "date": "2013-04-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-april-9-2019",
+    "url": "https://support.microsoft.com/help/4464511"
+  },
+  "4462242": {
+    "date": "2016-04-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-april-9-2019-1",
+    "url": "https://support.microsoft.com/help/4462242"
+  },
+  "4462236": {
+    "date": "2016-04-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-excel-2016-april-9-2019",
+    "url": "https://support.microsoft.com/help/4462236"
+  },
+  "4462216": {
+    "date": "2013-08-13",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-web-apps-server-2013-august-13-2019",
+    "url": "https://support.microsoft.com/help/4462216"
+  },
+  "4462215": {
+    "date": "2013-10-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-october-8-2019-1",
+    "url": "https://support.microsoft.com/help/4462215"
+  },
+  "4462213": {
+    "date": "2016-04-09",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-april-9-2019",
+    "url": "https://support.microsoft.com/help/4462213"
+  },
+  "4462202": {
+    "date": "2013-03-12",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-march-12-2019",
+    "url": "https://support.microsoft.com/help/4462202"
+  },
+  "4462146": {
+    "date": "2016-02-12",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-office-2016-february-12-2019",
+    "url": "https://support.microsoft.com/help/4462146"
+  },
+  "4462139": {
+    "date": "2013-02-12",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-february-12-2019",
+    "url": "https://support.microsoft.com/help/4462139"
+  },
+  "4462137": {
+    "date": "2013-08-13",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-sharepoint-enterprise-server-2013-august-13-2019-1",
+    "url": "https://support.microsoft.com/help/4462137"
+  },
+  "4462115": {
+    "date": "2016-02-12",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-excel-2016-february-12-2019",
+    "url": "https://support.microsoft.com/help/4462115"
+  },
+  "4462112": {
+    "date": "2019-01-08",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-word-viewer-january-8-2019-1",
+    "url": "https://support.microsoft.com/help/4462112"
   }
 }
