@@ -90885,5 +90885,11 @@
     "uuid": "91c1d721-5167-5828-3220-ce69cb7b7159",
     "slug": "description-of-the-security-update-for-sharepoint-server-2010-june-11-2019-91c1d721-5167-5828-3220-ce69cb7b7159",
     "url": "https://support.microsoft.com/help/4464571"
+  },
+  "4475547": {
+    "date": "2013-08-13",
+    "uuid": "5f679411-7284-4e11-5dd0-714f83046497",
+    "slug": "description-of-the-security-update-for-word-2013-august-13-2019-5f679411-7284-4e11-5dd0-714f83046497",
+    "url": "https://support.microsoft.com/help/4475547"
   }
 }
