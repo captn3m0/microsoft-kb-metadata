@@ -90864,5 +90864,11 @@
     "uuid": "3fcd4dcb-3342-1124-28af-c68ecfac109c",
     "slug": "description-of-the-security-update-for-excel-2013-october-13-2020-3fcd4dcb-3342-1124-28af-c68ecfac109c",
     "url": "https://support.microsoft.com/help/4486695"
+  },
+  "4475534": {
+    "date": "2019-08-13",
+    "uuid": "56ab1094-5876-f106-191c-711504221261",
+    "slug": "description-of-the-security-update-for-sharepoint-server-2010-office-web-apps-august-13-2019-56ab1094-5876-f106-191c-711504221261",
+    "url": "https://support.microsoft.com/help/4475534"
   }
 }
