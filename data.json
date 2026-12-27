@@ -90858,5 +90858,11 @@
     "uuid": "b2c6749f-920f-7c6d-1693-e92cd9ee00ee",
     "slug": "description-of-the-security-update-for-word-2016-august-13-2019-b2c6749f-920f-7c6d-1693-e92cd9ee00ee",
     "url": "https://support.microsoft.com/help/4475540"
+  },
+  "4486695": {
+    "date": "2013-10-13",
+    "uuid": "3fcd4dcb-3342-1124-28af-c68ecfac109c",
+    "slug": "description-of-the-security-update-for-excel-2013-october-13-2020-3fcd4dcb-3342-1124-28af-c68ecfac109c",
+    "url": "https://support.microsoft.com/help/4486695"
   }
 }
