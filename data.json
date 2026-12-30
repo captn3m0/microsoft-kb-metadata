@@ -90886,5 +90886,23 @@
     "uuid": "5f679411-7284-4e11-5dd0-714f83046497",
     "slug": "description-of-the-security-update-for-word-2013-august-13-2019-5f679411-7284-4e11-5dd0-714f83046497",
     "url": "https://support.microsoft.com/help/4475547"
+  },
+  "4465660": {
+    "date": "2018-11-13",
+    "uuid": "9595c146-c05f-a346-d98b-3e51197f1d27",
+    "slug": "servicing-stack-update-for-windows-10-version-1703-november-13-2018-9595c146-c05f-a346-d98b-3e51197f1d27",
+    "url": "https://support.microsoft.com/help/4465660"
+  },
+  "4464602": {
+    "date": "2013-06-11",
+    "uuid": "e5f72d43-db20-6837-a3b9-8f2170a6f529",
+    "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-june-11-2019-e5f72d43-db20-6837-a3b9-8f2170a6f529",
+    "url": "https://support.microsoft.com/help/4464602"
+  },
+  "4464592": {
+    "date": "2019-07-09",
+    "uuid": null,
+    "slug": "4464592",
+    "url": "https://support.microsoft.com/help/4464592"
   }
 }
