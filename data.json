@@ -11517,8 +11517,8 @@
     "url": "https://support.microsoft.com/help/5019758",
     "uuid_any": [
       "0b574ac1-21fe-47fc-ad43-fbbba90e6833",
+      "0fa25141-1e48-4990-b537-c84d269cb4e2",
       "41f54fca-884d-4e86-9509-341106689a34",
-      "4741cd4e-9e08-4879-a56b-b70263aeb8a9",
       "755e1d90-a77d-4609-8b8e-139198367bac"
     ]
   },
@@ -44510,8 +44510,7 @@
     "slug": "january-14-2025-kb5049617-cumulative-update-for-net-framework-3-5-and-4-8-for-windows-server-2022-fad22808-2252-4ff7-84f8-d0c23f04a867",
     "url": "https://support.microsoft.com/help/5049617",
     "uuid_x64": [
-      "89c8c968-867b-4694-9e8b-b442b852da80",
-      "f965e950-b407-4134-98e0-41136550feaf"
+      "89c8c968-867b-4694-9e8b-b442b852da80"
     ]
   },
   "5050187": {
@@ -44529,7 +44528,7 @@
     "slug": "january-14-2025-kb5049625-cumulative-update-for-net-framework-3-5-and-4-8-1-for-windows-server-2022-e8295731-34a4-4712-abca-1b01134479d8",
     "url": "https://support.microsoft.com/help/5049625",
     "uuid_x64": [
-      "6fcb3d37-e34e-4868-ab3d-180f751b0bf2"
+      "fb18aede-7e22-451f-95b2-0cf9c721acd2"
     ]
   },
   "5050004": {
@@ -51243,7 +51242,6 @@
     "slug": "kb5022923-servicing-stack-update-for-windows-server-2012-february-14-2023-e784c5fa-17f7-44b8-b350-9f39c7fface7",
     "url": "https://support.microsoft.com/help/5022923",
     "uuid_x64": [
-      "445785d1-8456-4942-801d-833efeb7e3da",
       "4be6ab03-0038-4323-9160-c309f530c673"
     ],
     "uuid_x86": [
@@ -57326,8 +57324,7 @@
       "f07d7cab-4e02-4d23-af2b-06ae6a6eb540"
     ],
     "uuid_x64": [
-      "3348f659-8f9f-4fa1-925a-72418ed3648f",
-      "389107ad-d49e-4725-9ce5-93f3cd89e216"
+      "3348f659-8f9f-4fa1-925a-72418ed3648f"
     ],
     "uuid_x86": [
       "4f76850c-d487-4e53-a6e5-2ecf2ba54199",
@@ -57723,6 +57720,7 @@
     "slug": "servicing-stack-update-for-windows-10-version-2004-and-20h2-january-12-2021-c8a86bf7-6d49-b7fe-4369-44b1429b33cf",
     "url": "https://support.microsoft.com/help/4598481",
     "uuid_arm64": [
+      "c9c0ef8b-c6ba-4641-9d68-a4b84419ebe4",
       "cde129e3-71d4-47f8-845f-50eb556e056a"
     ],
     "uuid_x64": [
@@ -59801,7 +59799,8 @@
       "c3ec2e6a-e806-459c-a277-e6a46b7f125d"
     ],
     "uuid_x64": [
-      "970f2eb9-a396-42be-9252-3b50f9d7c174"
+      "970f2eb9-a396-42be-9252-3b50f9d7c174",
+      "a5631487-d6ea-4989-aa1b-72c2cdfb9780"
     ],
     "uuid_x86": [
       "20314e1f-9ed1-458d-815d-a873cfa0b875",
@@ -66061,7 +66060,6 @@
     "slug": "servicing-stack-update-for-windows-server-2012-windows-8-1-and-windows-server-2012-r2-july-9-2019-2318f25f-5860-9201-5530-c1aaaf0a37e0",
     "url": "https://support.microsoft.com/help/4504418",
     "uuid_x64": [
-      "03eb6475-ce34-4e09-a0ac-feac7689c7d0",
       "b3a09f88-37ea-4b63-bc8e-753eaf07e7b1"
     ],
     "uuid_x86": [
@@ -77783,7 +77781,6 @@
       "89bc1215-8f47-4c9f-b8bb-000568ca75e2",
       "8bae51e1-29b4-4ea7-a000-1e5617164ff8",
       "8bd36587-36f0-4234-87e4-c297249911db",
-      "926fb77c-1cf8-4f7f-8239-9b0a4f5f75a5",
       "aec68d11-caf4-4ea5-b3dd-198eaec7eee5",
       "b58b4776-109d-4c15-88e6-7bdea76f3f98",
       "c365a660-8e6a-4554-bca3-a856f5060abe",
@@ -77816,6 +77813,7 @@
       "e8020692-8cd7-4125-a1e5-3fb616e58209",
       "ea2e212b-298a-4edb-93b6-3cbe6030b570",
       "eb2bb2c1-ff9c-452b-b9b7-e4ba574c02d9",
+      "eb76bd82-91cb-4240-bfb3-a8a0777478a5",
       "f43aa149-154f-41b9-a154-f9482e499a9f",
       "f716b542-be91-43b1-b015-0a3ce2d9ee3e",
       "fdde99e0-d805-4c36-987b-4d90c2dc913f"

@@ -127,6 +127,7 @@
   "Cumulative Update 2026-10",
   "Cumulative Update 2026-11",
   "Cumulative Update 2026-12",
+  "Cumulative Update 2027-01",
   "Cumulative Update for SQL Server",
   "Cumulative Update for SQL Server 2007",
   "Cumulative Update for SQL Server 2010",
@@ -261,6 +262,7 @@
   "Security Monthly Quality Rollup 2026-10",
   "Security Monthly Quality Rollup 2026-11",
   "Security Monthly Quality Rollup 2026-12",
+  "Security Monthly Quality Rollup 2027-01",
   "Security Only Quality Update 2016-06",
   "Security Only Quality Update 2016-07",
   "Security Only Quality Update 2016-08",
@@ -388,6 +390,7 @@
   "Security Only Quality Update 2026-10",
   "Security Only Quality Update 2026-11",
   "Security Only Quality Update 2026-12",
+  "Security Only Quality Update 2027-01",
   "Security Update for Exchange Server",
   "Security Update for Exchange Server 2007",
   "Security Update for Exchange Server 2010",
@@ -587,6 +590,7 @@
   "Servicing Stack Update 2026-10",
   "Servicing Stack Update 2026-11",
   "Servicing Stack Update 2026-12",
+  "Servicing Stack Update 2027-01",
   "Update for Windows Defender Antivirus",
   "Windows Malicious Software Removal Tool"
  ]
