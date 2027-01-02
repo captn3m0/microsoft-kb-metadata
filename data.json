@@ -39178,7 +39178,8 @@
     "slug": "kb5073447-servicing-stack-update-for-windows-10-version-1607-and-windows-server-2016-january-13-2026-09ae048c-0dcf-464c-b97c-11dedcee9660",
     "url": "https://support.microsoft.com/help/5073447",
     "uuid_x64": [
-      "9d21f637-e8b6-4222-95f4-8573342fde3d"
+      "9d21f637-e8b6-4222-95f4-8573342fde3d",
+      "fcf68132-4409-490f-b632-6a724d3e9b78"
     ],
     "uuid_x86": [
       "fe482a6d-4ed8-4b7f-8cae-1450c8987435"
@@ -91040,5 +91041,17 @@
     "uuid": null,
     "slug": "description-of-the-security-update-for-excel-2016-november-13-2018",
     "url": "https://support.microsoft.com/help/4461503"
+  },
+  "4464548": {
+    "date": "2013-09-10",
+    "uuid": "f646fda4-f5cb-7acf-a222-b0678ab6f983",
+    "slug": "description-of-the-security-update-for-project-2013-september-10-2019-f646fda4-f5cb-7acf-a222-b0678ab6f983",
+    "url": "https://support.microsoft.com/help/4464548"
+  },
+  "4464536": {
+    "date": "2016-05-14",
+    "uuid": "fa1eef51-48bb-b21a-8171-d148c20fb9c4",
+    "slug": "description-of-the-security-update-for-word-2016-may-14-2019-fa1eef51-48bb-b21a-8171-d148c20fb9c4",
+    "url": "https://support.microsoft.com/help/4464536"
   }
 }
