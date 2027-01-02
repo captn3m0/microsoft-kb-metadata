@@ -91050,5 +91050,17 @@
     "uuid": "fa1eef51-48bb-b21a-8171-d148c20fb9c4",
     "slug": "description-of-the-security-update-for-word-2016-may-14-2019-fa1eef51-48bb-b21a-8171-d148c20fb9c4",
     "url": "https://support.microsoft.com/help/4464536"
+  },
+  "4464565": {
+    "date": "2019-07-09",
+    "uuid": null,
+    "slug": "4464565",
+    "url": "https://support.microsoft.com/help/4464565"
+  },
+  "4464558": {
+    "date": "2019-07-09",
+    "uuid": null,
+    "slug": "4464558",
+    "url": "https://support.microsoft.com/help/4464558"
   }
 }
