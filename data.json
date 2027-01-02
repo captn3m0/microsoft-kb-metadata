@@ -91028,5 +91028,17 @@
     "uuid": "ee1e6b6f-0217-bfdd-9f2c-cf4748f7adcd",
     "slug": "description-of-the-security-update-for-sharepoint-foundation-2013-february-12-2019-ee1e6b6f-0217-bfdd-9f2c-cf4748f7adcd",
     "url": "https://support.microsoft.com/help/4462143"
+  },
+  "4461506": {
+    "date": "2016-11-13",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-outlook-2016-november-13-2018",
+    "url": "https://support.microsoft.com/help/4461506"
+  },
+  "4461503": {
+    "date": "2016-11-13",
+    "uuid": null,
+    "slug": "description-of-the-security-update-for-excel-2016-november-13-2018",
+    "url": "https://support.microsoft.com/help/4461503"
   }
 }
