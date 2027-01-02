@@ -19293,7 +19293,8 @@
       "85e7379e-80f7-4259-9986-6bdbc48e5f4f"
     ],
     "uuid_x64": [
-      "88b49b93-5dd4-40a1-9ee6-f6423e271903"
+      "88b49b93-5dd4-40a1-9ee6-f6423e271903",
+      "c2625bb5-0968-42dd-9510-36e0ba6763ed"
     ]
   },
   "3138327": {
@@ -21765,7 +21766,8 @@
     "slug": "ms12-072-vulnerabilities-in-windows-shell-could-allow-remote-code-execution-november-13-2012-22bc1276-1c12-f19e-7271-4b8fed192454",
     "url": "https://support.microsoft.com/help/2727528",
     "uuid_any": [
-      "086a5afb-72d8-40e6-8685-94f37a73914c"
+      "086a5afb-72d8-40e6-8685-94f37a73914c",
+      "1eb507be-2040-4eeb-803d-abc55700b715"
     ]
   },
   "2733829": {
@@ -22071,8 +22073,7 @@
     "slug": "ms13-027-vulnerabilities-in-kernel-mode-drivers-could-allow-elevation-of-privilege-march-12-2013-2e746e79-4451-7686-5f79-365dcffeb1bf",
     "url": "https://support.microsoft.com/help/2807986",
     "uuid_any": [
-      "bec67f2f-7a02-489d-814c-08f385be0e62",
-      "fd51679a-fe56-4ca0-a4ac-cabf2d3f44be"
+      "bec67f2f-7a02-489d-814c-08f385be0e62"
     ]
   },
   "2817183": {
@@ -24694,8 +24695,7 @@
     "slug": "ms12-043-description-of-the-security-update-for-xml-core-services-4-0-july-10-2012-9a26f9cd-be7a-37cd-5b24-bfd7dca4c092",
     "url": "https://support.microsoft.com/help/2721691",
     "uuid_any": [
-      "28afb215-0cd3-471a-8b2d-03dc50474c04",
-      "759f0039-ef07-4c2d-bf6f-daf5e084ddf8"
+      "28afb215-0cd3-471a-8b2d-03dc50474c04"
     ],
     "uuid_ia64": [
       "8786e1f0-a18f-40a4-ad52-920ca9d4ba4a"
@@ -25981,7 +25981,6 @@
     "slug": "ms10-083-description-of-the-security-update-for-windows-shell-october-12-2010-7d9e84e5-cae5-45f1-409b-8f8004687e81",
     "url": "https://support.microsoft.com/help/979688",
     "uuid_ia64": [
-      "477abbba-d30e-4c82-9871-8c6348f83478",
       "9da8e0e2-1dcb-4cb5-9cbf-867e3051bb08"
     ]
   },
@@ -53868,8 +53867,7 @@
     "slug": "kb5018922-servicing-stack-update-for-windows-8-1-rt-8-1-and-server-2012-r2-october-11-2022-09580d87-aa4c-4528-835a-0e1ececcc3bb",
     "url": "https://support.microsoft.com/help/5018922",
     "uuid_x64": [
-      "90cfc203-672c-4a16-a69b-b045083d32b0",
-      "ab1275ca-75ca-4974-8a3b-ee576e54ea24"
+      "90cfc203-672c-4a16-a69b-b045083d32b0"
     ],
     "uuid_x86": [
       "6a202383-a0ba-473f-9160-072e34705114"
@@ -54479,8 +54477,7 @@
     "slug": "kb5016264-servicing-stack-update-for-windows-8-1-rt-8-1-and-server-2012-r2-july-12-2022-3d08ad01-6d15-4507-b413-b8d4d4dc9614",
     "url": "https://support.microsoft.com/help/5016264",
     "uuid_x64": [
-      "1f442c97-5276-44ba-b758-a6d343c843af",
-      "f301f4a6-71be-4071-bea6-d847820bdb65"
+      "1f442c97-5276-44ba-b758-a6d343c843af"
     ],
     "uuid_x86": [
       "26657b97-8316-456b-a8b3-6b53e83f6854"
@@ -57322,10 +57319,12 @@
     "slug": "kb5005260-servicing-stack-update-for-windows-10-version-2004-20h2-and-21h1-august-10-2021-ec4c5daa-2cec-4b06-be93-037f150fe3ba",
     "url": "https://support.microsoft.com/help/5005260",
     "uuid_arm64": [
+      "2058577f-59d5-4ee7-8e97-6f5d2e4eb838",
       "f07d7cab-4e02-4d23-af2b-06ae6a6eb540"
     ],
     "uuid_x64": [
-      "3348f659-8f9f-4fa1-925a-72418ed3648f"
+      "3348f659-8f9f-4fa1-925a-72418ed3648f",
+      "389107ad-d49e-4725-9ce5-93f3cd89e216"
     ],
     "uuid_x86": [
       "4f76850c-d487-4e53-a6e5-2ecf2ba54199",
@@ -57725,7 +57724,6 @@
       "cde129e3-71d4-47f8-845f-50eb556e056a"
     ],
     "uuid_x64": [
-      "21d537db-933e-4f33-a50a-19fab7dd624c",
       "63805296-e2c1-4ccc-ab70-1b5e1e487cbf"
     ],
     "uuid_x86": [
@@ -59797,6 +59795,7 @@
     "slug": "servicing-stack-update-for-windows-10-version-2004-and-20h2-november-10-2020-be4e72aa-e81d-18cb-a396-6eb7646175be",
     "url": "https://support.microsoft.com/help/4586864",
     "uuid_arm64": [
+      "4fd5881f-0632-4d79-ba0b-f8c90e814737",
       "c3ec2e6a-e806-459c-a277-e6a46b7f125d"
     ],
     "uuid_x64": [
@@ -61232,8 +61231,7 @@
       "f543be31-8dd3-4bd1-ba24-ad5c5b2f8824"
     ],
     "uuid_x64": [
-      "3d95c338-2392-4700-9f1e-3042198b41d2",
-      "3dc6679d-308d-4eca-88f7-a9b93c1e297f"
+      "3d95c338-2392-4700-9f1e-3042198b41d2"
     ],
     "uuid_x86": [
       "7ec30df6-d084-48e4-9bae-681f9c713afd",
@@ -61408,7 +61406,8 @@
       "5c04d86b-f0be-4e64-8f41-f3df46f64188"
     ],
     "uuid_x64": [
-      "33c87d17-cb13-482d-9462-7f013d7cbeaf"
+      "33c87d17-cb13-482d-9462-7f013d7cbeaf",
+      "f17732c8-4027-4884-be3a-c7b93621ab77"
     ],
     "uuid_x86": [
       "b398d3bd-c99e-462f-a52a-5e5818c1d788",
@@ -61493,10 +61492,12 @@
     "slug": "servicing-stack-update-for-windows-10-version-1903-and-1909-july-14-2020-ffa0aa55-f690-9fc7-4379-c48c2930b539",
     "url": "https://support.microsoft.com/help/4565554",
     "uuid_arm64": [
+      "c09e889c-651b-4f4a-aa02-9865faa68766",
       "f5f99fee-3872-4597-a62e-552c58479aae"
     ],
     "uuid_x64": [
-      "a6eb569f-6dc0-4753-a9af-094eef0a8904"
+      "a6eb569f-6dc0-4753-a9af-094eef0a8904",
+      "d26a5563-e55c-4885-809c-1a729ab17e71"
     ],
     "uuid_x86": [
       "0f7b833c-c87e-47b0-8d74-4cc80d08af8d",
@@ -84994,7 +84995,8 @@
       "c875469f-7dc4-4841-8b9a-a4c28be4f06d"
     ],
     "uuid_ia64": [
-      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9"
+      "5a3a8740-ee0a-4cc4-bb2f-1b4210c57df9",
+      "9267dc0d-a85c-458f-866a-98e5bdd53bdd"
     ],
     "uuid_x64": [
       "ee106fca-ca29-4a90-976d-4efb22c5efe8"
@@ -85006,6 +85008,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/958644",
     "uuid_ia64": [
+      "0b8bea98-be70-41f8-9861-e924dd7d0071",
       "1e806ffe-574e-4ea5-b274-e22d63a5fbef"
     ],
     "uuid_x64": [
@@ -85069,7 +85072,7 @@
     "slug": null,
     "url": "https://support.microsoft.com/help/927978",
     "uuid_any": [
-      "95a13763-d07b-4bd1-9a31-b38435ce259d"
+      "3dc8aa5a-f09e-4c2b-9b7d-589561dac2ec"
     ]
   },
   "911280": {
@@ -91065,5 +91068,14 @@
     "uuid": null,
     "slug": "4464558",
     "url": "https://support.microsoft.com/help/4464558"
+  },
+  "2345304": {
+    "date": "2010-10-13",
+    "uuid": "67dc0ad5-36bb-4811-ad4c-56aac5f7849c",
+    "slug": null,
+    "url": "https://support.microsoft.com/help/2345304",
+    "uuid_any": [
+      "67dc0ad5-36bb-4811-ad4c-56aac5f7849c"
+    ]
   }
 }
